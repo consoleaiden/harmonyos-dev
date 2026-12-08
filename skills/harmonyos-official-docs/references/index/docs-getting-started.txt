@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-06T20:01:03.707535524Z
+update_time: 2026-12-07T20:01:05.890623021Z
 
 # Docs
 - [开发与测试-入门与准备-应用开发准备-管理账户](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-account-0000002270829385.md):管理账户

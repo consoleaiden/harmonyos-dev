@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-05T20:00:04.556889251Z
+update_time: 2026-12-07T20:00:05.029105965Z
 
 # Docs
 - [开发与测试-元服务开发-元服务指南-ArkTS开发元服务-元服务开发指导-经营履约能力开发-账号-开发准备-配置Client ID](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/account-atomic-client-id.md):配置Client ID
@@ -255,7 +255,7 @@ update_time: 2026-12-05T20:00:04.556889251Z
 - [开发与测试-元服务开发-元服务指南-ArkTS开发元服务-元服务开发指导-基础能力开发-网络-网络管理-MDNS管理](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-net-mdns.md):MDNS管理
 - [开发与测试-元服务开发-元服务指南-ArkTS开发元服务-元服务开发指导-基础能力开发-网络-网络管理-网络管理开发概述](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-net-mgmt-overview.md):网络管理开发概述
 - [开发与测试-元服务开发-元服务指南-ArkTS开发元服务-元服务开发指导-基础能力开发-网络](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-network.md):网络
-- [开发与测试-元服务开发-元服务指南-ArkTS开发元服务-元服务开发指导-基础能力开发-网络-网络管理加速服务](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-network-boost-service.md):网络管理加速服务
+- [开发与测试-元服务开发-元服务指南-ArkTS开发元服务-元服务开发指导-基础能力开发-网络-网络加速服务](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-network-boost-service.md):网络加速服务
 - [开发与测试-元服务开发-元服务指南-ArkTS开发元服务-元服务开发指导-基础能力开发-网络-网络管理](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-network-development.md):网络管理
 - [开发与测试-元服务开发-元服务指南-ArkTS开发元服务-元服务开发指导-基础能力开发-基础通信-NFC](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-nfc.md):NFC
 - [开发与测试-元服务开发-元服务指南-ArkTS开发元服务-元服务开发指导-基础能力开发-基础通信-NFC-HCE卡模拟开发指南](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-nfc-hce-guide.md):HCE卡模拟开发指南
