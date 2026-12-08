@@ -1,0 +1,346 @@
+# HarmonyOS Developer Documentation
+update_time: 2026-12-06T20:00:56.388530022Z
+
+# Docs
+- [上架分发与运营-分发-应用市场-应用分类-鸿蒙元服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/ability-1.md):鸿蒙元服务
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-互动管理-AI助手回复](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/ai_assistant-0000002675227619.md):AI助手回复
+- [上架分发与运营-分发-华为服务号-开放能力](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/apis-0000002508827075.md):开放能力
+- [上架分发与运营-分发-华为服务号-开放能力-发布文章](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/apis_graphic_message-0000002686384746.md):发布文章
+- [上架分发与运营-分发-华为服务号-开放能力-关注/取消关注通知](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/apis_subscribe-0000002715904523.md):关注/取消关注通知
+- [上架分发与运营-分发-华为服务号-开放能力-发送模板消息](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/apis_template-0000002511491845.md):发送模板消息
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-应用推广（已隐藏）](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/app-promotion-0000002369902837.md):应用推广（已隐藏）
+- [上架分发与运营-分发-AirTouch-附录](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/appebdices-0000002140931469.md):附录
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-内容预约](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/appointment-content-0000002625212312.md):内容预约
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-预约发布](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/appointment-release-0000002304487177.md):预约发布
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-内容管理-发布文章](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/article-0000002508827071.md):发布文章
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务管理-配置关联元服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/association_service-0000002508947051.md):配置关联元服务
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务管理-元服务管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/atomicservice-0000002650275250.md):元服务管理
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-互动管理-配置收到消息回复](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/atuo_message-0000002476875974.md):配置收到消息回复
+- [上架分发与运营-分发-智慧助手·今天-品牌专区](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/brand-section-0000002505499078.md):品牌专区
+- [上架分发与运营-分发-智慧助手·今天-品牌专区-功能简介](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/brand-section-introduction-0000002537459053.md):功能简介
+- [上架分发与运营-分发-智慧助手·今天-品牌专区-配置指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/brand-section-settings-0000002505659156.md):配置指南
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-数字商品接入流程](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/business-activation-0000001958955081.md):数字商品接入流程
+- [上架分发与运营-分发-智慧助手·今天-业务介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/business-introduction-0000002493694390.md):业务介绍
+- [上架分发与运营-分发-AirTouch-附录-参数回调接口](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/callback-0000002148323061.md):参数回调接口
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-配置数字商品服务-管理服务端密钥-撤销密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/cancel-0000001931995696.md):撤销密钥
+- [上架分发与运营-分发-华为服务号-华为服务号接入指南-认证服务号与权益](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/certified_service-0000002668317330.md):认证服务号与权益
+- [上架分发与运营-分发-应用市场-应用分类](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/classification.md):应用分类
+- [上架分发与运营-分发-应用市场-应用分类-鸿蒙应用](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/classify-1.md):鸿蒙应用
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-评论与评分](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/comment-management-0000002246992933.md):评论与评分
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-内容管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/content_mgt-0000002651749734.md):内容管理
+- [上架分发与运营-分发-华为服务号-华为服务号规范-服务号入驻规范](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/content_specification-0000001053325353.md):服务号入驻规范
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-换算规则描述-用户支付价格（含税）换算规则](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/conversion-0000001931995728.md):用户支付价格（含税）换算规则
+- [上架分发与运营-分发-华为服务号-咨询与合作](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/cooperation-0000001053724051.md):咨询与合作
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-换算规则描述-币种美化/更正规则](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/correct-0000001931836348.md):币种美化/更正规则
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-商品管理国家/地区、语言、币种表](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/countries-overview-0000002071714318.md):商品管理国家/地区、语言、币种表
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-创建数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/create-digital-products-0000001958955105.md):创建数字商品
+- [上架分发与运营-分发-AirTouch-创建服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/create-service-0000002105172798.md):创建服务
+- [上架分发与运营-分发-华为服务号-华为服务号接入指南-查询服务号审核状态](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/create_service_account-0000002508942747.md):查询服务号审核状态
+- [上架分发与运营-分发-AirTouch-预览界面定义](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/custom-setting-0000002140771881.md):预览界面定义
+- [上架分发与运营-分发-AirTouch-预览界面定义-HarmonyOS 3.1/4.0及以下](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/custom-setting-1-0000002111894556.md):HarmonyOS 3.1/4.0及以下
+- [上架分发与运营-分发-AirTouch-预览界面定义-HarmonyOS 5.0及以上](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/custom-setting-2-0000002147612981.md):HarmonyOS 5.0及以上
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-分析数据](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/data-analysis-0000001959074913.md):分析数据
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-删除/还原数字商品-删除数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/delete-0000001959074905.md):删除数字商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-删除/还原数字商品-前提条件](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/delete-prerequisites-0000001931836340.md):前提条件
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-换算规则描述](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/describe-0000001958955133.md):换算规则描述
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-设置与开发-配置开发者信息](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/developer_information-0000002633581712.md):配置开发者信息
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-付费下载应用](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/digital-moneyproducts-0000002217376126.md):付费下载应用
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-数字商品服务-内容推荐](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/digital-preview-0000002629403314.md):内容推荐
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-数字商品服务-推广分析](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/digital-product-analysis-0000002656440320.md):推广分析
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-数据分析](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/digital-product-data-0000002535724528.md):数据分析
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-数字商品服务-推广管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/digital-product-manage-0000002686519893.md):推广管理
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-数字商品服务-私域推广](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/digital-product-promotion-0000002270335466.md):私域推广
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-数字商品服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/digital-product-services-0000002684442655.md):数字商品服务
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-创建数字商品-前提条件](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/digital-products-0000001931995700.md):前提条件
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/digital-products-0000002005836556.md):数字商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/digital-products-manage-0000001959074881.md):管理数字商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-配置数字商品服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/digital-products-serve-0000001931836308.md):配置数字商品服务
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-数字商品推广](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/digital-promotion-0000002509639981.md):数字商品推广
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务号的发现与关注](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/discovery_follow-0000001053724049.md):服务号的发现与关注
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-配置数字商品服务-管理服务端密钥-下载密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/download-0000001958955101.md):下载密钥
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-提交数字商品审核-提交已生效类型的数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/effective-digital-products-for-review-0000002107756845.md):提交已生效类型的数字商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-企业应用（已隐藏）](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/enterprise-application-0000002044410936.md):企业应用（已隐藏）
+- [上架分发与运营-分发-华为服务号-FAQ](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/faq-0000001053844042.md):FAQ
+- [上架分发与运营-分发-AirTouch-FAQ](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/faq-0000002105172802.md):FAQ
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/faq-0000002417214845.md):常见问题
+- [上架分发与运营-分发-智慧助手·今天-FAQ](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/faq-0000002536245863.md):FAQ
+- [上架分发与运营-分发-智慧助手·今天-FAQ-卡片分发](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/faq-card-distribution-0000002536248275.md):卡片分发
+- [上架分发与运营-分发-智慧助手·今天-FAQ-商家券对接](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/faq-merchant-coupons-0000002504448462.md):商家券对接
+- [上架分发与运营-分发-智慧助手·今天-FAQ-平台券对接](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/faq-platform-coupons-0000002504608300.md):平台券对接
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-财务结算](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/financial-settlement-0000001931995732.md):财务结算
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-提交数字商品审核-首次提交数字商品或新增数字商品类型](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/first-digital-products-for-review-0000002071877226.md):首次提交数字商品或新增数字商品类型
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务号的发现与关注-APP/元服务内接入一键关注组件](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/follow_component-0000002508827073.md):APP/元服务内接入一键关注组件
+- [上架分发与运营-分发-AirTouch-制作标签-AirTouch格式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/format-description-0000002112248816.md):AirTouch格式说明
+- [上架分发与运营-分发-游戏中心-游戏维护-删除应用](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-delete-0000002629889476.md):删除应用
+- [上架分发与运营-分发-游戏中心-游戏接入](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-access-app-0000002228929237.md):游戏接入
+- [上架分发与运营-分发-游戏中心-游戏运营-游戏分析-质量分析](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-anaiyze-app-quality-0000002660208695.md):质量分析
+- [上架分发与运营-分发-游戏中心-游戏运营-游戏分析-运营分析](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-anaiyze-app-sale-0000002630049412.md):运营分析
+- [上架分发与运营-分发-游戏中心-游戏运营-游戏分析-分发分析](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-anaiyze-app-usage-0000002660168751.md):分发分析
+- [上架分发与运营-分发-游戏中心-游戏运营-游戏分析-应用分析总览](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-anaiyze-overview-0000002629889512.md):应用分析总览
+- [上架分发与运营-分发-游戏中心-附录-关联账号组](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-associated-group-0000002521616574.md):关联账号组
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营-游戏大事件](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-big-event-all-0000002630049404.md):游戏大事件
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营-游戏大事件-首发](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-big-event-first-applyfor-0000002660168745.md):首发
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营-游戏大事件-首曝](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-big-event-first-exposure-0000002630049406.md):首曝
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营-游戏大事件-管理游戏大事件](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-big-event-management-0000002630049410.md):管理游戏大事件
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营-游戏大事件-概述](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-big-event-overview-0000002660208685.md):概述
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营-游戏大事件-定档](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-big-event-scheduling-0000002660208689.md):定档
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营-游戏大事件-特别活动](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-big-event-special-events-0000002629889508.md):特别活动
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营-游戏大事件-测试（内测）](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-big-event-special-test-0000002660168749.md):测试（内测）
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营-游戏大事件-大版本更新](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-big-event-version-update-0000002629889506.md):大版本更新
+- [上架分发与运营-分发-游戏中心-游戏运营-圈子运营](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-circle-0000002660208659.md):圈子运营
+- [上架分发与运营-分发-游戏中心-游戏运营-圈子运营-圈子管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-circle-operation-0000002629889478.md):圈子管理
+- [上架分发与运营-分发-游戏中心-游戏运营-畅游](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-cloud-game-0000002629889514.md):畅游
+- [上架分发与运营-分发-游戏中心-游戏运营-圈子运营-内容创作管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-column-operation-app-0000002660168719.md):内容创作管理
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-content-operation-app-0000002629889460.md):内容运营
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营-在玩服务-在玩服务魔方创意](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-creatives-ideas-0000001429732169.md):在玩服务魔方创意
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营-数据运营](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-data-0000002745392548.md):数据运营
+- [上架分发与运营-分发-游戏中心-游戏运营-游戏分析](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-data-operation-0000002660208691.md):游戏分析
+- [上架分发与运营-分发-游戏中心-附录-开发者群组使用细则](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-developer-group-0000002534833595.md):开发者群组使用细则
+- [上架分发与运营-分发-游戏中心-游戏内测](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-early-access-app-0000002310746377.md):游戏内测
+- [上架分发与运营-分发-游戏中心-游戏发布-版署实名认证申请](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-identification-applyfor-0000002660208647.md):版署实名认证申请
+- [上架分发与运营-分发-游戏中心-政策宣导-独立游戏](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-independency-app-0000002660168703.md):独立游戏
+- [上架分发与运营-分发-游戏中心-游戏运营-用户运营-互动评论](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-interaction-comments-app-0000002629889462.md):互动评论
+- [上架分发与运营-分发-游戏中心-游戏中心介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-introduction-0000001193266912.md):游戏中心介绍
+- [上架分发与运营-分发-游戏中心-游戏维护](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-maintain-0000002660168709.md):游戏维护
+- [上架分发与运营-分发-游戏中心-附录](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-materials-next-0000002660208643.md):附录
+- [上架分发与运营-分发-游戏中心-附录-游戏侵权投诉方案](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-next-infringement-0000002764431398.md):游戏侵权投诉方案
+- [上架分发与运营-分发-游戏中心-游戏运营](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-operation-app-0000002660168697.md):游戏运营
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营-在玩服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-playing-app-0000002729388075.md):在玩服务
+- [上架分发与运营-分发-游戏中心-游戏运营-内容运营-在玩服务-在玩服务管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-playing-operation-harmonyos-0000002006382961.md):在玩服务管理
+- [上架分发与运营-分发-游戏中心-政策宣导](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-policy-app-0000002660168699.md):政策宣导
+- [上架分发与运营-分发-游戏中心-游戏预约](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-pre-order-app-0000002053113676.md):游戏预约
+- [上架分发与运营-分发-游戏中心-准备工作](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-preparation-app-0000002660208637.md):准备工作
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-product-operation-app-0000002660208641.md):产品运营
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-products-manage-0000002660208661.md):数字商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-游戏道具商城](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-prop-mall-0000002629897766.md):游戏道具商城
+- [上架分发与运营-分发-游戏中心-问卷服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-questionnaire-app-0000002660168755.md):问卷服务
+- [上架分发与运营-分发-游戏中心-游戏发布-上架前自检](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-release-checklist-0000002629889466.md):上架前自检
+- [上架分发与运营-分发-游戏中心-游戏发布-准备工作](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-release-preparation-work-0000002660168705.md):准备工作
+- [上架分发与运营-分发-游戏中心-游戏发布-提交上架](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-release-sumbit-0000002630049368.md):提交上架
+- [上架分发与运营-分发-游戏中心-游戏发布](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-relesase-appgallery-0000002630049364.md):游戏发布
+- [上架分发与运营-分发-游戏中心-游戏运营-活动运营](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-setup-activities-app-0000002111387918.md):活动运营
+- [上架分发与运营-分发-游戏中心-游戏运营-活动运营-创建活动](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-setup-activities-app-create-0000002182557856.md):创建活动
+- [上架分发与运营-分发-游戏中心-游戏运营-活动运营-参数说明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-setup-activities-app-param-0000002217355041.md):参数说明
+- [上架分发与运营-分发-游戏中心-游戏运营-用户运营](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-user-operation-app-0000002630049358.md):用户运营
+- [上架分发与运营-分发-游戏中心-游戏运营-圈子运营-攻略站](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-walkthrough-0000002630049380.md):攻略站
+- [上架分发与运营-分发-游戏中心-游戏发布-催促/加急/撤销审核](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-push-0000002660208649.md):催促/加急/撤销审核
+- [上架分发与运营-分发-游戏中心-游戏维护-下架应用](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-remove-0000002660208655.md):下架应用
+- [上架分发与运营-分发-游戏中心-游戏维护-回退版本](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-rollback-0000002629889472.md):回退版本
+- [上架分发与运营-分发-游戏中心-游戏维护-分阶段发布（仅支持应用市场）](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-stage-releasing-0000002660168713.md):分阶段发布（仅支持应用市场）
+- [上架分发与运营-分发-游戏中心-游戏维护-转移应用](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-transfer-0000002660168715.md):转移应用
+- [上架分发与运营-分发-游戏中心-游戏维护-更新应用信息](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-upgrade-detail-0000002630049370.md):更新应用信息
+- [上架分发与运营-分发-游戏中心-游戏维护-升级版本](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-upgrade-version-0000002660208653.md):升级版本
+- [上架分发与运营-分发-游戏中心-游戏维护-查看版本历史记录](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-version-history-0000002630049376.md):查看版本历史记录
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-换算规则描述-用户支付价格（含税）换算规则](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-conversion-0000002630049400.md):用户支付价格（含税）换算规则
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-换算规则描述-币种美化/更正规则](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-correct-0000002660208683.md):币种美化/更正规则
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-商品管理国家/地区、语言、币种表](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-countries-overview-0000002629889502.md):商品管理国家/地区、语言、币种表
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-创建数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-create-digital-products-0000002629889482.md):创建数字商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-删除/还原数字商品-删除数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-delete-0000002660208679.md):删除数字商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-删除/还原数字商品-前提条件](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-delete-prerequisites-0000002630049398.md):前提条件
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-换算规则描述](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-describe-0000002660168739.md):换算规则描述
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-创建数字商品-前提条件](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-digital-products-pre-0000002660168721.md):前提条件
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-提交数字商品审核-提交已生效类型的数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-effective-digital-products-for-review-0000002660168727.md):提交已生效类型的数字商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-提交数字商品审核-首次提交数字商品或新增数字商品类型](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-first-digital-products-for-review-0000002629889488.md):首次提交数字商品或新增数字商品类型
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-创建数字商品-批量添加商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-import-0000002660168723.md):批量添加商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-修改数字商品-常见错误说明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-mistakes-0000002660168733.md):常见错误说明
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-创建数字商品-新增单个数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-new-0000002630049382.md):新增单个数字商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-创建数字商品-新增单个数字商品-消耗型/非消耗型/非续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-non-subscription-0000002660208665.md):消耗型/非消耗型/非续期订阅商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-提交数字商品审核-前提条件](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-prerequisites-for-review-0000002660208667.md):前提条件
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-products-faq-0000002660168743.md):常见问题
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-设置促销价格-消耗型/非消耗型/非续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-promotion-non-subscription-0000002660208677.md):消耗型/非消耗型/非续期订阅商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-设置促销价格-自动续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-promotion-renewal-0000002629889496.md):自动续期订阅商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-删除/还原数字商品-还原数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-reset-0000002629889500.md):还原数字商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-删除/还原数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-restore-0000002660168735.md):删除/还原数字商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-修改数字商品-批量修改商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-revise-0000002629889494.md):批量修改商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-修改数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-revise-digital-products-0000002660208671.md):修改数字商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-修改数字商品-修改单个商品-消耗型/非消耗型/非续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-revise-non-subscription-0000002630049392.md):消耗型/非消耗型/非续期订阅商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-修改数字商品-前提条件](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-revise-products-0000002629889490.md):前提条件
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-修改数字商品-修改单个商品-自动续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-revise-renewal-0000002660208673.md):自动续期订阅商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-设置促销价格](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-set-0000002630049394.md):设置促销价格
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-下架/重新上架数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-set-digital-products-off-shelf-0000002630049388.md):下架/重新上架数字商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-修改数字商品-修改单个商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-single-0000002660168729.md):修改单个商品
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-提交数字商品审核](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-submit-digital-products-for-review-0000002630049386.md):提交数字商品审核
+- [上架分发与运营-分发-游戏中心-游戏运营-产品运营-数字商品-创建数字商品-新增单个数字商品-自动续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/games-center-subscription-0000002629889484.md):自动续期订阅商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/growth-platform-0000002271422160.md):应用推广引擎
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/guidance-document-0000001933094208.md):开发者指导文档
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-内容管理-装修服务号主页](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/homepage_decoration-0000002476707102.md):装修服务号主页
+- [上架分发与运营-分发-华为服务号-华为服务号介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/huawei_business_touch-0000001054309149.md):华为服务号介绍
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-创建数字商品-批量添加商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/import-0000001931995704.md):批量添加商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-0000002408393520.md):服务直达支持元服务
+- [上架分发与运营-分发-智慧助手·今天-服务直达](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-0000002723010274.md):服务直达
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-入门指引-配置接口访问凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-access-credentials-0000002438476396.md):配置接口访问凭证
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-apis-0000002468616985.md):服务直达API接入指南
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-0000002520277886.md):服务直达支持应用
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-gui-0000002552245895.md):通过界面接入服务直达
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-概览](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-gui-overview-0000002520278072.md):概览
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-子服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-items-0000002551117897.md):子服务
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-子服务-创建子服务及个性化设置](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-items-create-pers-0000002519957892.md):创建子服务及个性化设置
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-子服务-新增个性化设置](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-items-pers-add-0000002519957894.md):新增个性化设置
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-子服务-下架个性化设置](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-items-pers-delist-0000002551117899.md):下架个性化设置
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-子服务-更新个性化设置](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-items-pers-update-0000002520277888.md):更新个性化设置
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-子服务-预览子服务卡](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-items-preview-0000002521184878.md):预览子服务卡
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-子服务-更新子服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-items-update-0000002551397889.md):更新子服务
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-offerings-0000002551117903.md):商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-商品-批量新建商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-offerings-batch-create-0000002519957898.md):批量新建商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-商品-批量删除商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-offerings-batch-delete-0000002519957900.md):批量删除商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-商品-批量下架商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-offerings-batch-delist-0000002551117905.md):批量下架商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-商品-批量导出商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-offerings-batch-export-0000002520277894.md):批量导出商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-商品-批量变更商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-offerings-batch-update-0000002551397895.md):批量变更商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-角色权限](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-role-permissions-0000002571714183.md):角色权限
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-store-0000002551397891.md):门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-门店-批量创建门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-store-batch-create-0000002520277890.md):批量创建门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-门店-批量删除门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-store-batch-delete-0000002520277892.md):批量删除门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-门店-批量导出门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-store-batch-export-0000002551117901.md):批量导出门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-门店-批量任务管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-store-batch-tasks-0000002551397893.md):批量任务管理
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持应用-通过界面接入服务直达-门店-批量变更门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-app-store-batch-update-0000002519957896.md):批量变更门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-服务卡片规范](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-card-spec-0000002490360038.md):服务卡片规范
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-API错误码说明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-error-code-0000002479210393.md):API错误码说明
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-服务卡片（FormKit）](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-formkit-0000002534124174.md):服务卡片（FormKit）
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-服务卡片（FormKit）-创建服务卡片（FormKit）](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-formkit-create-0000002565208139.md):创建服务卡片（FormKit）
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-服务卡片（FormKit）-预览服务卡片（FormKit）](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-formkit-preview-0000002534248322.md):预览服务卡片（FormKit）
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-服务卡片（FormKit）-下架服务卡片（FormKit）](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-formkit-remove-0000002565288153.md):下架服务卡片（FormKit）
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-服务卡片（FormKit）-更新服务卡片（FormKit）](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-formkit-update-0000002534408254.md):更新服务卡片（FormKit）
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-入门指引](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-getting-started-0000002471137865.md):入门指引
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-gui-0000002435018676.md):通过界面接入服务直达
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-图片管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-image-management-0000002471058017.md):图片管理
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-图片管理-上传图片](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-image-upload-0000002437556310.md):上传图片
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-元服务商品及服务收录规范](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-inclusion-0000002437151114.md):元服务商品及服务收录规范
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-子服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-items-0000002474500518.md):子服务
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-子服务-批量新建子服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-items-batch-create-0000002534248230.md):批量新建子服务
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-子服务-批量变更子服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-items-batch-update-0000002534408158.md):批量变更子服务
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-子服务-创建子服务及个性化设置](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-items-create-pers-0000002474502238.md):创建子服务及个性化设置
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-子服务-新增个性化设置](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-items-pers-add-0000002474503172.md):新增个性化设置
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-子服务-下架个性化设置](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-items-pers-delist-0000002506543137.md):下架个性化设置
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-子服务-更新个性化设置](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-items-pers-update-0000002506583193.md):更新个性化设置
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-子服务-更新子服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-items-update-0000002474343246.md):更新子服务
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-获取跳转链接](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-jump-link-0000002513193656.md):获取跳转链接
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-获取跳转链接-获取want参数](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-jump-link-want-0000002544873559.md):获取want参数
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-入门指引-配置接口访问凭证-商家直接接入鉴权方式](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-merchant-authentication-0000002439148286.md):商家直接接入鉴权方式
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-入门指引-商家直接接入服务直达](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-merchants-0000002439725306.md):商家直接接入服务直达
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-0000002429628269.md):商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-商品管理-商品属性说明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-attributes-0000002471058033.md):商品属性说明
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-商品-批量新建商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-batch-create-0000002510352935.md):批量新建商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-商品-批量删除商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-batch-delete-0000002510232969.md):批量删除商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-商品-批量下架商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-batch-delist-0000002510352939.md):批量下架商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-商品-批量导出商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-batch-export-0000002478392996.md):批量导出商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-商品-批量变更商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-batch-update-0000002510232965.md):批量变更商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-商品管理-创建商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-create-0000002471074693.md):创建商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-商品管理-删除商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-delete-0000002472362329.md):删除商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-商品管理-下架商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-delist-0000002437556314.md):下架商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-商品管理-免审更新商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-direct-update-0000002438882452.md):免审更新商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-商品管理-查询商品列表](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-list-0000002472202517.md):查询商品列表
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-商品管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-management-0000002437699462.md):商品管理
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-商品管理-商品管理流程说明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-process-0000002437716146.md):商品管理流程说明
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-商品管理-查询商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-query-0000002472362325.md):查询商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-商品管理-撤回商品审核](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-terminate-review-0000002439042352.md):撤回商品审核
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-商品管理-更新商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-offerings-update-0000002472202513.md):更新商品
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-概览](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-overview-0000002393979976.md):概览
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-入门指引-配置接口访问凭证-服务商接入鉴权方式](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-provider-authentication-0000002439308154.md):服务商接入鉴权方式
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-角色权限](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-role-permissions-0000002540952436.md):角色权限
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-入门指引-服务商接入服务直达](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-service-providers-0000002439565410.md):服务商接入服务直达
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-0000002429214029.md):门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-门店-批量创建门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-batch-create-0000002478392990.md):批量创建门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-门店-批量删除门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-batch-delete-0000002478392994.md):批量删除门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-门店-批量导出门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-batch-export-0000002478233016.md):批量导出门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-门店-批量任务管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-batch-tasks-0000002478392998.md):批量任务管理
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-门店-批量变更门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-batch-update-0000002510352931.md):批量变更门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-门店-门店头图管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-cover-management-0000002510232961.md):门店头图管理
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-门店管理-创建门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-create-0000002471173277.md):创建门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-门店管理-删除门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-delete-0000002438999590.md):删除门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-门店管理-查询门店列表](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-list-0000002472319617.md):查询门店列表
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-门店管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-management-0000002437539606.md):门店管理
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-门店管理-门店管理流程说明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-process-0000002471154561.md):门店管理流程说明
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-门店管理-查询门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-query-0000002471213409.md):查询门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达API接入指南-门店管理-更新门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-update-0000002438839686.md):更新门店
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-元服务货仓审核规范](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-warehouse-review-0000002470669545.md):元服务货仓审核规范
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-互动管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/interactive-0000002651909622.md):互动管理
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/intermodal-transport-services-0000001933253576.md):数字商品及联运服务
+- [上架分发与运营-分发-AirTouch-业务介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/introduction-0000002140926573.md):业务介绍
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-联运游戏开发-接入要求](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/joint-operation-access-0000002024211358.md):接入要求
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-联运游戏开发-文档导读](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/joint-operation-catalogue-0000002166620313.md):文档导读
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-联运游戏开发-测试与上架-开发后自检](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/joint-operation-check-0000002085218705.md):开发后自检
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-联运游戏开发-错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/joint-operation-error-0000002024369574.md):错误码
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-联运游戏开发-FAQ](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/joint-operation-faq-0000002024211370.md):FAQ
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-联运游戏开发](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/joint-operation-game-0000002024369570.md):联运游戏开发
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-联运游戏开发-基础游戏服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/joint-operation-login-0000002060409757.md):基础游戏服务
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-联运游戏开发-应用内支付服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/joint-operation-pay-0000002060488817.md):应用内支付服务
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-联运游戏开发-测试与上架-提交上架](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/joint-operation-release-0000002085260129.md):提交上架
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-联运游戏开发-技术支持](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/joint-operation-support-0000002060488833.md):技术支持
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-联运游戏开发-测试与上架-应用测试](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/joint-operation-test-0000002049101240.md):应用测试
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-联运游戏开发-测试与上架](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/joint-operation-test-release-0000002024211366.md):测试与上架
+- [上架分发与运营-分发-AirTouch-跳转分发](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/jump-0000002105332614.md):跳转分发
+- [上架分发与运营-分发-AirTouch-跳转分发-HarmonyOS 3.1/4.0及以下](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/jump-1-0000002112254990.md):HarmonyOS 3.1/4.0及以下
+- [上架分发与运营-分发-AirTouch-跳转分发-HarmonyOS 5.0及以上](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/jump-2-0000002112095246.md):HarmonyOS 5.0及以上
+- [上架分发与运营-分发-AirTouch-跳转分发-HarmonyOS 5.0及以上-AppLinking跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/jump-applinking-0000002521479036.md):AppLinking跳转
+- [上架分发与运营-分发-AirTouch-跳转分发-能力简介](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/jump-desc-0000002552632529.md):能力简介
+- [上架分发与运营-分发-AirTouch-跳转分发-HarmonyOS 5.0及以上-普通链接跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/jump-normal-0000002552678999.md):普通链接跳转
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-设置与开发-跳转配置](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/jump_configuration-0000002503821730.md):跳转配置
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-配置数字商品服务-管理服务端密钥-创建密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/key-0000001959074877.md):创建密钥
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-配置数字商品服务-管理服务端密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/key-management-0000001931836312.md):管理服务端密钥
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-配置数字商品服务-管理服务端密钥-公钥查询](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/lnquire-0000001931836316.md):公钥查询
+- [上架分发与运营-分发-AirTouch-制作标签-制作标签](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/make-0000002148047737.md):制作标签
+- [上架分发与运营-分发-AirTouch-制作标签](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/make-label-0000002140931465.md):制作标签
+- [上架分发与运营-分发-AirTouch-制作标签-标签烧录工具](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/make-tool-0000002563220571.md):标签烧录工具
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-营销工具](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/marketing-tools-0000002211952994.md):营销工具
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务号的发现与关注-会员卡增加关注服务号入口](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/membership_card_subscribe-0000002762866970.md):会员卡增加关注服务号入口
+- [上架分发与运营-分发-华为服务号-华为服务号接入指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/merchants_enter_process-0000001053604051.md):华为服务号接入指南
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-修改数字商品-常见错误说明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/mistakes-0000001958955121.md):常见错误说明
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-设置与开发-修改服务号基本信息](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/modify_information-0000002508947055.md):修改服务号基本信息
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-创建数字商品-新增单个数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/new-0000001931836320.md):新增单个数字商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-创建数字商品-新增单个数字商品-自动续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/non-subscription-0000001958955109.md):自动续期订阅商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-创建数字商品-新增单个数字商品-消耗型/非消耗型/非续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/non-subscription-0000001959074885.md):消耗型/非消耗型/非续期订阅商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-配置数字商品服务-开通商户服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/open-0000001959074873.md):开通商户服务
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-技术操作指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/operation-guide-0000002381879945.md):技术操作指南
+- [上架分发与运营-分发-华为服务号-华为服务号规范-服务号运营规范](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/operation_rules-0000002686583994.md):服务号运营规范
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/operationguide-0000001263024771.md):华为服务号商家经营指南
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-配置数字商品服务-激活服务和配置事件通知](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/parameters-0000001931995692.md):激活服务和配置事件通知
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务号的发现与关注-支付成功页增加关注服务号入口](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/payment_subscribe-0000002792087965.md):支付成功页增加关注服务号入口
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-登录指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/platform-introduction-0000002306078829.md):登录指南
+- [上架分发与运营-分发-华为服务号-华为服务号规范-服务号主页素材规范](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/portal_rules-0000001057117474.md):服务号主页素材规范
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-提交数字商品审核-前提条件](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/prerequisites-for-review-0000002072037042.md):前提条件
+- [上架分发与运营-分发-智慧助手·今天-服务直达-服务直达支持元服务-通过界面接入服务直达-子服务-预览子服务卡](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/preview-sub-service-card-0000002521347854.md):预览子服务卡
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-互动管理-私信回复](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/private_message-0000002633127922.md):私信回复
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-内容推广](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/promotion-content-0000002655651655.md):内容推广
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-设置促销价格-消耗型/非消耗型/非续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/promotion-non-subscription-0000001931836332.md):消耗型/非消耗型/非续期订阅商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-设置促销价格-自动续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/promotion-renewal-0000001959074897.md):自动续期订阅商品
+- [上架分发与运营-分发-智慧助手·今天-推广任务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/promotion-tasks-0000002504446028.md):推广任务
+- [上架分发与运营-分发-智慧助手·今天-推广任务-功能简介](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/promotion-tasks-introduction-0000002505723642.md):功能简介
+- [上架分发与运营-分发-智慧助手·今天-推广任务-配置指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/promotion-tasks-settings-0000002537523401.md):配置指南
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务号的发现与关注-推广服务号主页](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/promotion_service-0000002476867092.md):推广服务号主页
+- [上架分发与运营-分发-华为服务号-华为服务号接入指南-开通服务号](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/real_name_authentication-0000002476702796.md):开通服务号
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-技术操作指南-获取对账结算数据](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/reconciliation-data-0000002348239424.md):获取对账结算数据
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-退款管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/refund-management-0000002084083100.md):退款管理
+- [上架分发与运营-分发-华为服务号-华为服务号接入指南-注册开发者账号](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/register_account-0000002508822779.md):注册开发者账号
+- [上架分发与运营-分发-华为服务号-华为服务号规范-服务号基本信息规范](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/registration_rules-0000001058075206.md):服务号基本信息规范
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-数据分析](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/reports-0000002501533916.md):数据分析
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-删除/还原数字商品-还原数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/reset-0000001958955129.md):还原数字商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-删除/还原数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/restore-0000001931995720.md):删除/还原数字商品
+- [上架分发与运营-分发-AirTouch-业务介绍-受限说明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/restricted-0000002105332610.md):受限说明
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-修改数字商品-批量修改商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/revise-0000001958955117.md):批量修改商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-修改数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/revise-digital-products-0000001959074889.md):修改数字商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-修改数字商品-修改单个商品-消耗型/非消耗型/非续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/revise-non-subscription-0000001931836328.md):消耗型/非消耗型/非续期订阅商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-修改数字商品-前提条件](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/revise-products-0000001958955113.md):前提条件
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-修改数字商品-修改单个商品-自动续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/revise-renewal-0000001959074893.md):自动续期订阅商品
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-搜索优化服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/search-0000002414572264.md):搜索优化服务
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-服务与支持](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/service-0000001959074917.md):服务与支持
+- [上架分发与运营-分发-智慧助手·今天-服务特点简介](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/service-highlights-0000002493534406.md):服务特点简介
+- [上架分发与运营-分发-智慧助手·今天-服务特点简介-功能简介](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/service-highlights-introduction-0000002505489674.md):功能简介
+- [上架分发与运营-分发-智慧助手·今天-服务特点简介-配置指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/service-highlights-settings-0000002537329447.md):配置指南
+- [上架分发与运营-分发-AirTouch-业务介绍-业务简介](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/service-overview-0000002140771877.md):业务简介
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-内容管理-配置服务菜单](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/servicer_menu-0000002508947049.md):配置服务菜单
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/services-0000002681949409.md):服务管理
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-服务概览](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/services-overview-0000002335984612.md):服务概览
+- [上架分发与运营-分发-华为服务号-服务条款](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/serviceterms-0000002518840813.md):服务条款
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-设置促销价格](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/set-0000001931995712.md):设置促销价格
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-下架/重新上架数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/set-digital-products-off-shelf-0000002107836877.md):下架/重新上架数字商品
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-设置与开发](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/settings-0000002682109229.md):设置与开发
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-修改数字商品-修改单个商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/single-0000001931995708.md):修改单个商品
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务号的发现与关注-短信信息贴尾增加关注服务号入口](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/sms_subscribe-0000002762849300.md):短信信息贴尾增加关注服务号入口
+- [上架分发与运营-分发-华为服务号-华为服务号规范](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/specification-0000001053205318.md):华为服务号规范
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-应用推广引擎-关于应用推广引擎与隐私的声明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/statement-0000002338840754.md):关于应用推广引擎与隐私的声明
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-提交数字商品审核](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/submit-digital-products-for-review-0000002107823817.md):提交数字商品审核
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-数字商品及联运服务-数字商品-开发者指导文档-配置数字商品服务-打开应用内购买服务API开关](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/switch-0000001958955097.md):打开应用内购买服务API开关
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-设置与开发-管理团队账号与成员账号](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/team-0000002476725124.md):管理团队账号与成员账号
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务管理-模板消息](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/template_message-0000002684115189.md):模板消息
+- [上架分发与运营-分发-应用服务（HarmonyOS 5及以上）-企业应用（已隐藏）-非公开发布（已隐藏）](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/uad-release-0000002044216404.md):非公开发布（已隐藏）
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-互动管理-欢迎消息介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/welcome_message-0000002476867088.md):欢迎消息介绍

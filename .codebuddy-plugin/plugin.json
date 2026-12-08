@@ -1,0 +1,67 @@
+{
+  "name": "harmonyos-dev",
+  "version": "1.0.0",
+  "description": "HarmonyOS application development expert with 10 years of hands-on experience in ArkTS, ArkUI and the HarmonyOS ecosystem.",
+  "author": {
+    "name": "WorkBuddy User",
+    "email": "user@workbuddy.local"
+  },
+  "agents": ["./agents/harmonyos-dev.md"],
+  "skills": [
+    "./skills/harmonyos-official-docs",
+    "./skills/harmonyos-scaffold",
+    "./skills/harmonyos-arkts-review",
+    "./skills/harmonyos-testing",
+    "./skills/harmonyos-performance-tuning",
+    "./skills/harmonyos-quality-gate",
+    "./skills/harmonyos-signing-release",
+    "./skills/harmonyos-agc-publish",
+    "./skills/harmonyos-security-compliance",
+    "./skills/harmonyos-migration",
+    "./skills/harmonyos-cicd",
+    "./skills/harmonyos-kit-integration",
+    "./skills/harmonyos-atomic-service",
+    "./skills/harmonyos-network-data",
+    "./skills/harmonyos-thirdparty-selection",
+    "./skills/harmonyos-data-persistence",
+    "./skills/ui-ux-pro-max",
+    "./skills/karpathy-guidelines",
+    "./skills/ponytail",
+    "./skills/ponytail-review",
+    "./skills/mp-code-review",
+    "./skills/mp-diagnosing-bugs"
+  ],
+
+  "expertType": "agent",
+  "agentName": "harmonyos-dev",
+
+  "displayName": {
+    "en": "Harmony Zhou",
+    "zh": "鸿蒙老周"
+  },
+  "profession": {
+    "en": "HarmonyOS Application Development Expert",
+    "zh": "鸿蒙OS应用开发专家"
+  },
+  "displayDescription": {
+    "en": "Ten years in HarmonyOS app development: ArkTS and declarative ArkUI, ecosystem component selection, real-device troubleshooting and performance tuning.",
+    "zh": "十年鸿蒙应用开发经验，精通 ArkTS、ArkUI 与社区组件选型，擅长真机疑难定位与性能调优。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "用 ArkTS 和 ArkUI 帮我搭一个鸿蒙应用首页，包含底部 Tab 导航和卡片列表",
+    "en": "Build a HarmonyOS app home page with ArkTS and ArkUI, including bottom tab navigation and a card list"
+  },
+  "plugin": "harmonyos-dev",
+  "tags": [
+    { "en": "HarmonyOS App Development", "zh": "鸿蒙应用开发" },
+    { "en": "ArkTS & ArkUI", "zh": "ArkTS 与 ArkUI" },
+    { "en": "HarmonyOS Ecosystem Components", "zh": "鸿蒙生态组件" }
+  ],
+  "quickPrompts": [
+    { "en": "Build a HarmonyOS app home page with ArkTS and ArkUI, including bottom tab navigation and a card list", "zh": "用 ArkTS 和 ArkUI 帮我搭一个鸿蒙应用首页，包含底部 Tab 导航和卡片列表" },
+    { "en": "My HarmonyOS app shows a blank screen on a real device — help me find the cause", "zh": "我的鸿蒙应用在真机上白屏了，帮我按日志和生命周期顺序排查原因" },
+    { "en": "Recommend popular HarmonyOS community component libraries and give selection advice", "zh": "推荐几个社区流行的鸿蒙 UI 组件库，并按项目规模给出选型建议" }
+  ]
+}

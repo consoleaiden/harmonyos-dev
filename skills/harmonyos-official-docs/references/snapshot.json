@@ -1,0 +1,136 @@
+{
+  "snapshot_date": "2026-12-08",
+  "staleness_days": 30,
+  "total_docs": 20278,
+  "collections": 25,
+  "source": "https://developer.huawei.com/config/llms.txt",
+  "mcp_endpoint": "https://connect-api.cloud.huawei.com/api/developerknowledge/mcp",
+  "note": "snapshot_date 为本地索引抓取日期；source_update 为官网该文档集自身的更新时间。超过 staleness_days 天应提醒用户刷新。",
+  "details": [
+    {
+      "collection": "docs-release-notes",
+      "docs": 1330,
+      "source_update": "2026-12-05"
+    },
+    {
+      "collection": "docs-deveco-studio",
+      "docs": 1285,
+      "source_update": "2026-12-05"
+    },
+    {
+      "collection": "docs-ux-design",
+      "docs": 167,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-capabilities",
+      "docs": 4157,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-references",
+      "docs": 4851,
+      "source_update": "2026-12-05"
+    },
+    {
+      "collection": "docs-getting-started",
+      "docs": 198,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-architecture",
+      "docs": 74,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-celia",
+      "docs": 225,
+      "source_update": "2026-12-05"
+    },
+    {
+      "collection": "docs-atomic-service",
+      "docs": 568,
+      "source_update": "2026-12-05"
+    },
+    {
+      "collection": "docs-games",
+      "docs": 1314,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-testing",
+      "docs": 61,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-submission",
+      "docs": 307,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-distribution",
+      "docs": 342,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-operations",
+      "docs": 288,
+      "source_update": "2026-12-05"
+    },
+    {
+      "collection": "docs-tools-faq",
+      "docs": 622,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-dev-faq",
+      "docs": 3900,
+      "source_update": "2026-12-05"
+    },
+    {
+      "collection": "docs-advanced-features",
+      "docs": 42,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-multi-device",
+      "docs": 62,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-scenario",
+      "docs": 35,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-app-security",
+      "docs": 4,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-app-quality",
+      "docs": 275,
+      "source_update": "2026-12-05"
+    },
+    {
+      "collection": "docs-ui-dev",
+      "docs": 10,
+      "source_update": "2026-12-05"
+    },
+    {
+      "collection": "docs-feature-dev",
+      "docs": 48,
+      "source_update": "2026-12-06"
+    },
+    {
+      "collection": "docs-engineering-tools",
+      "docs": 3,
+      "source_update": "2026-12-07"
+    },
+    {
+      "collection": "docs-industry-solutions",
+      "docs": 110,
+      "source_update": "2026-12-06"
+    }
+  ]
+}
