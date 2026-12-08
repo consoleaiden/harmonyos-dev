@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-06T20:00:01.572727935Z
+update_time: 2026-12-07T20:00:02.309957566Z
 
 # Docs
 - [开发与测试-方案设计-应用体验建议-应用功耗体验建议](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/app-power-experience-standards.md):应用功耗体验建议

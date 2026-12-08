@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-05T20:00:28.573727672Z
+update_time: 2026-12-06T20:00:26.857314511Z
 
 # Docs
 - [开发与测试-小艺开放平台-小艺开放平台-云A2A模式Agent-能力介绍-A2A基础配置](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/a2a-basic-configuration-0000002746111014.md):A2A基础配置

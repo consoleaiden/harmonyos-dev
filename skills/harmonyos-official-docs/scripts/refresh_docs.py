@@ -1,25 +1,32 @@
 #!/usr/bin/env python3
-"""refresh_docs.py - 刷新鸿蒙官方文档本地索引，并更新快照日期。
+"""refresh_docs.py - 刷新鸿蒙官方文档本地索引（增量、并发、最小 diff）。
 
 用法:
-    python refresh_docs.py --check          # 只看是否过期，不下载
-    python refresh_docs.py                  # 刷新 25 个文档集索引 + snapshot.json
-    python refresh_docs.py --core           # 同时重新抓取 core/ 里的核心原文
-    python refresh_docs.py --core --core-limit 5   # 只抓前 5 篇核心文档（试跑）
+    python refresh_docs.py --check            # 只看是否过期，不联网
+    python refresh_docs.py --dry-run          # 联网探测，但一个字节都不写
+    python refresh_docs.py                    # 增量刷新 25 个文档集索引 + 快照
+    python refresh_docs.py --force            # 忽略缓存，强制全量重下
+    python refresh_docs.py --core             # 同时重抓 core/ 核心原文
+    python refresh_docs.py --core --core-limit 5
 
-设计原则:
-    - 索引（index/*.txt）是导航层，随官网滚动更新，直接覆盖。
-    - core/*.md 是原文快照，体积大、抓取慢，默认不刷新。
-    - 任何一步失败都不写 snapshot.json，避免"日期更新了但内容没更新"。
+三项优化（相对逐条 curl）:
+    1. 条件请求：带 ETag / Last-Modified，官网没变就返回 304，不下载正文。
+    2. 并发下载：25 个文档集并行拉取，串行改并行后通常 3-5 倍提速。
+    3. 内容比对：字节完全一致就不落盘，git 里不会出现"只改了 mtime"的空 diff。
+
+保护:
+    - 全部失败 → 不写 snapshot.json（避免"日期新、内容旧"）。
+    - 单个文档集失败 → 跳过并保留旧文件，其余照常更新。
+    - 总索引解析不出链接 → 立即中止（官网结构变了，需人工看）。
 """
 import argparse
 import datetime as dt
 import json
 import re
 import sys
-import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 SKILL_DIR = Path(__file__).resolve().parent.parent
@@ -28,41 +35,100 @@ INDEX = REF / "index"
 CORE = REF / "core"
 SNAPSHOT = REF / "snapshot.json"
 MASTER = REF / "llms-master.txt"
+CACHE = SKILL_DIR / ".cache" / "http-cache.json"
 
 LLMS = "https://developer.huawei.com/config/llms.txt"
 DOC_BASE = "https://developer.huawei.com/consumer/cn/doc/"
-UA = {"User-Agent": "Mozilla/5.0 (compatible; harmonyos-docs-refresh)"}
+UA = "Mozilla/5.0 (compatible; harmonyos-docs-refresh/2.0)"
+TIMEOUT = 60
+WORKERS = 6
 
 
-def fetch(url: str, timeout: int = 120) -> bytes:
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+def load_cache() -> dict:
+    if not CACHE.exists():
+        return {}
+    try:
+        return json.loads(CACHE.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def save_cache(cache: dict) -> None:
+    CACHE.parent.mkdir(parents=True, exist_ok=True)
+    CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def fetch(url: str, cache: dict, force: bool = False):
+    """返回 (内容 或 None 表示未变化, 状态码, 是否 304)。"""
+    headers = {"User-Agent": UA}
+    meta = cache.get(url, {})
+    if not force:
+        if meta.get("etag"):
+            headers["If-None-Match"] = meta["etag"]
+        if meta.get("last_modified"):
+            headers["If-Modified-Since"] = meta["last_modified"]
+
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            data = r.read()
+            cache[url] = {
+                "etag": r.headers.get("ETag"),
+                "last_modified": r.headers.get("Last-Modified"),
+            }
+            return data, "200", False
+    except urllib.error.HTTPError as e:
+        if e.code == 304:
+            return None, "304", True
+        raise
+
+
+def write_if_changed(path: Path, data: bytes) -> bool:
+    """内容相同则不写，避免无意义 diff 与 mtime 变化。"""
+    if path.exists():
+        old = path.read_bytes()
+        if old == data:
+            return False
+        if old.replace(b"\r\n", b"\n") == data.replace(b"\r\n", b"\n"):
+            return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+    return True
+
+
+def count_docs(data: bytes) -> int:
+    return len(re.findall(r"^- \[", data.decode("utf-8", errors="replace"), re.M))
+
+
+def source_update(data: bytes) -> str:
+    for ln in data.decode("utf-8", errors="replace").splitlines():
+        if ln.strip().startswith("update_time"):
+            return ln.split(":", 1)[1].strip()[:10]
+    return ""
 
 
 def load_snapshot() -> dict:
     if not SNAPSHOT.exists():
         return {}
-    return json.loads(SNAPSHOT.read_text(encoding="utf-8"))
-
-
-def days_since(date_str: str) -> int:
     try:
-        d = dt.date.fromisoformat(date_str)
+        return json.loads(SNAPSHOT.read_text(encoding="utf-8"))
     except Exception:
-        return -1
-    return (dt.date.today() - d).days
+        return {}
 
 
 def cmd_check() -> int:
     snap = load_snapshot()
     if not snap:
-        print("未找到 snapshot.json，视为未知状态，建议刷新。")
+        print("未找到 snapshot.json，建议执行一次刷新。")
         return 1
     limit = snap.get("staleness_days", 30)
-    age = days_since(snap.get("snapshot_date", ""))
-    status = "过期" if age > limit else "新鲜"
-    print(f"快照日期: {snap.get('snapshot_date')}  已过 {age} 天  阈值 {limit} 天  → {status}")
+    try:
+        age = (dt.date.today() - dt.date.fromisoformat(snap.get("snapshot_date", ""))).days
+    except Exception:
+        print("snapshot_date 格式异常，建议重新刷新。")
+        return 1
+    state = "过期" if age > limit else "新鲜"
+    print(f"快照日期: {snap.get('snapshot_date')}  已过 {age} 天  阈值 {limit} 天  → {state}")
     print(f"收录: {snap.get('total_docs')} 篇 / {snap.get('collections')} 个文档集")
     if age > limit:
         print("\n建议执行: python scripts/refresh_docs.py")
@@ -70,79 +136,11 @@ def cmd_check() -> int:
     return 0
 
 
-def refresh_indexes() -> tuple[int, list[dict]]:
-    print("下载总索引 llms.txt ...")
-    master = fetch(LLMS)
-    MASTER.write_bytes(master)
-
-    urls = re.findall(
-        r"\((https://developer\.huawei\.com/consumer/cn/llms/[^)]+\.txt)\)",
-        master.decode("utf-8", errors="replace"),
-    )
-    if not urls:
-        raise RuntimeError("总索引里没解析出任何文档集链接，官网结构可能变了，已中止")
-
-    INDEX.mkdir(parents=True, exist_ok=True)
-    details, total = [], 0
-    for i, u in enumerate(urls, 1):
-        name = u.rsplit("/", 1)[-1]
-        try:
-            data = fetch(u)
-            if len(data) < 200:
-                print(f"  [{i}/{len(urls)}] {name} 内容过短，跳过")
-                continue
-            (INDEX / name).write_bytes(data)
-            text = data.decode("utf-8", errors="replace")
-            n = len(re.findall(r"^- \[", text, re.M))
-            total += n
-            src = ""
-            for ln in text.splitlines():
-                if ln.strip().startswith("update_time"):
-                    src = ln.split(":", 1)[1].strip()[:10]
-                    break
-            details.append({"collection": name[:-4], "docs": n, "source_update": src})
-            print(f"  [{i}/{len(urls)}] {name:34s} {n:>6d} 篇  ({src})")
-        except (urllib.error.URLError, TimeoutError) as e:
-            print(f"  [{i}/{len(urls)}] {name} 失败: {e}")
-        time.sleep(0.2)
-
-    if total == 0:
-        raise RuntimeError("所有文档集都下载失败，已中止，未修改 snapshot.json")
-    return total, details
-
-
-def refresh_core(limit: int | None) -> None:
-    """从 index 里重新解析 core/ 对应文档的最新 URL 并重抓。"""
-    core_files = sorted(CORE.glob("*.md"))
-    if limit:
-        core_files = core_files[:limit]
-    # 用 core 文件名反查索引中的 URL：按标题关键词匹配成本高，
-    # 这里改为保留原 URL 映射文件（若存在），否则跳过。
-    mapping_file = CORE / ".urls.json"
-    if not mapping_file.exists():
-        print("  core/.urls.json 不存在，跳过核心语料刷新（只更新索引）")
-        return
-    mapping = json.loads(mapping_file.read_text(encoding="utf-8"))
-    for f in core_files:
-        url = mapping.get(f.name)
-        if not url:
-            print(f"  {f.name} 无 URL 记录，跳过")
-            continue
-        try:
-            data = fetch(DOC_BASE + url + ".md")
-            if len(data) > 500:
-                f.write_bytes(data)
-                print(f"  {f.name:44s} {len(data):>8,d}")
-            else:
-                print(f"  {f.name} 返回内容过短，跳过")
-        except Exception as e:
-            print(f"  {f.name} 失败: {e}")
-        time.sleep(0.3)
-
-
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--check", action="store_true", help="只检查是否过期")
+    ap.add_argument("--check", action="store_true", help="只检查是否过期，不联网")
+    ap.add_argument("--dry-run", action="store_true", help="联网探测但不写文件")
+    ap.add_argument("--force", action="store_true", help="忽略 ETag 缓存，强制重下")
     ap.add_argument("--core", action="store_true", help="同时刷新核心语料")
     ap.add_argument("--core-limit", type=int, default=None, help="核心语料只刷前 N 篇")
     args = ap.parse_args()
@@ -150,23 +148,124 @@ def main() -> None:
     if args.check:
         sys.exit(cmd_check())
 
-    total, details = refresh_indexes()
-    if args.core:
+    cache = load_cache()
+
+    print("探测总索引 ...")
+    try:
+        master, _, _ = fetch(LLMS, cache, args.force)
+    except Exception as e:
+        sys.exit(f"总索引下载失败，已中止: {e}")
+    if master is None:
+        master = MASTER.read_bytes() if MASTER.exists() else b""
+    urls = re.findall(
+        r"\((https://developer\.huawei\.com/consumer/cn/llms/[^)]+\.txt)\)",
+        master.decode("utf-8", errors="replace"),
+    )
+    if not urls:
+        sys.exit("总索引里没解析出文档集链接，官网结构可能变了，已中止")
+    if not args.dry_run:
+        write_if_changed(MASTER, master)
+
+    print(f"并发拉取 {len(urls)} 个文档集（{WORKERS} 线程）...")
+    results, failures = {}, []
+
+    def job(u: str):
+        return u, fetch(u, cache, args.force)
+
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futures = {pool.submit(job, u): u for u in urls}
+        for fut in as_completed(futures):
+            u = futures[fut]
+            name = u.rsplit("/", 1)[-1]
+            try:
+                _, (data, status, not_modified) = fut.result()
+                if not_modified:
+                    p = INDEX / name
+                    if p.exists():
+                        results[name] = (p.read_bytes(), False, "304")
+                    else:
+                        data, status, _ = fetch(u, cache, True)
+                        results[name] = (data, True, "200")
+                else:
+                    results[name] = (data, True, status)
+            except Exception as e:
+                failures.append((name, str(e)))
+
+    changed, unchanged, details, total = [], [], [], 0
+    for name, (data, fetched, status) in sorted(results.items()):
+        if len(data) < 200:
+            failures.append((name, "内容过短"))
+            continue
+        n = count_docs(data)
+        total += n
+        details.append({"collection": name[:-4], "docs": n, "source_update": source_update(data)})
+        if args.dry_run:
+            print(f"  {name:34s} {n:>6d} 篇  ({status})")
+            continue
+        if write_if_changed(INDEX / name, data):
+            changed.append(name)
+            print(f"  [变更] {name:32s} {n:>6d} 篇")
+        else:
+            unchanged.append(name)
+
+    save_cache(cache)
+
+    if failures:
+        print("\n以下文档集失败（已保留旧文件）：")
+        for n, e in failures:
+            print(f"  {n}: {e}")
+    if total == 0:
+        sys.exit("\n全部失败，未修改 snapshot.json")
+
+    if args.core and not args.dry_run:
         print("\n刷新核心语料 ...")
-        refresh_core(args.core_limit)
+        mapping_file = CORE / ".urls.json"
+        if not mapping_file.exists():
+            print("  core/.urls.json 不存在，跳过")
+        else:
+            mapping = json.loads(mapping_file.read_text(encoding="utf-8"))
+            core_files = sorted(CORE.glob("*.md"))
+            if args.core_limit:
+                core_files = core_files[: args.core_limit]
+            for f in core_files:
+                rel = mapping.get(f.name)
+                if not rel:
+                    continue
+                try:
+                    data, _, _ = fetch(DOC_BASE + rel + ".md", cache, args.force)
+                    if data is None:
+                        print(f"  [未变] {f.name}")
+                    elif len(data) > 500:
+                        if write_if_changed(f, data):
+                            print(f"  [变更] {f.name}")
+                except Exception as e:
+                    print(f"  {f.name} 失败: {e}")
+
+    if args.dry_run:
+        print("\n[dry-run] 未写入任何文件")
+        return
 
     snap = {
         "snapshot_date": dt.date.today().isoformat(),
-        "staleness_days": (load_snapshot() or {}).get("staleness_days", 30),
+        "staleness_days": load_snapshot().get("staleness_days", 30),
         "total_docs": total,
         "collections": len(details),
         "source": LLMS,
         "mcp_endpoint": "https://connect-api.cloud.huawei.com/api/developerknowledge/mcp",
-        "note": "snapshot_date 为本地索引抓取日期；source_update 为官网该文档集自身的更新时间。超过 staleness_days 天应提醒用户刷新。",
+        "note": "snapshot_date 为最近一次确认与官网一致的日期；source_update 为官网该文档集自身的更新时间。超过 staleness_days 天应提醒用户刷新。",
         "details": details,
     }
-    SNAPSHOT.write_text(json.dumps(snap, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"\n完成: {total} 篇 / {len(details)} 个文档集，快照日期更新为 {snap['snapshot_date']}")
+    SNAPSHOT.write_text(json.dumps(snap, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    print(f"\n完成: {total} 篇 / {len(details)} 个文档集")
+    print(f"  变更 {len(changed)} 个，未变 {len(unchanged)} 个，失败 {len(failures)} 个")
+    print(f"  快照日期更新为 {snap['snapshot_date']}")
+    if changed:
+        print("\n建议提交信息:")
+        print(f"  docs: 刷新官方文档索引（{len(changed)} 个文档集变更，共 {total} 篇）")
+        print("  变更集: " + ", ".join(c.replace("docs-", "").replace(".txt", "") for c in changed[:8]))
+    else:
+        print("  官网内容无变化，无需提交。")
 
 
 if __name__ == "__main__":

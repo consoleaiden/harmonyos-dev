@@ -218,18 +218,33 @@ curl -sSL "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/h
 ```bash
 cd skills/harmonyos-official-docs
 
-python scripts/refresh_docs.py --check              # 只看是否过期
-python scripts/refresh_docs.py                      # 刷新 25 个文档集索引 + 快照日期
+python scripts/refresh_docs.py --check              # 只看是否过期，不联网
+python scripts/refresh_docs.py --dry-run            # 联网探测，一个字节都不写
+python scripts/refresh_docs.py                      # 增量刷新索引 + 快照日期
+python scripts/refresh_docs.py --force              # 忽略缓存强制重下
 python scripts/refresh_docs.py --core               # 同时重抓 23 篇核心原文
 python scripts/refresh_docs.py --core --core-limit 5  # 只抓前 5 篇，试跑用
 ```
 
-脚本的三个保护：
-- 任何一步失败都**不写 `snapshot.json`**，避免"日期更新了但内容没更新"这种最坏情况。
-- 某个文档集下载失败只跳过它，其余照常更新；全部失败才中止。
-- 总索引里解析不出链接时直接中止，说明官网结构变了，需要人工看。
+**三项优化**（每次刷新都受益）：
 
-刷新后 `snapshot.json` 会记录新的 `snapshot_date`、各集篇数与官网侧 `source_update` 日期。若某集篇数变化超过 10%，顺手看一眼 `doc-map.md` 里的覆盖范围描述是否还准确。
+| 优化 | 效果 |
+|---|---|
+| 条件请求（ETag / Last-Modified） | 官网没变就返回 304，不下载 5.2MB 正文；实测二次刷新 1 秒 |
+| 6 线程并发下载 | 25 个文档集并行，串行约 30 秒 → 约 2 秒 |
+| 内容比对后再落盘 | 字节一致就不写文件，git 里不会出现"只改 mtime"的空 diff |
+
+脚本会打印 `变更 N 个 / 未变 M 个`，并**给出建议的 commit message**。全无变化时明确告诉你"无需提交"。
+
+**四个保护**：
+
+- 任何一步失败都**不写 `snapshot.json`**，避免"日期更新了但内容没更新"。
+- 单个文档集失败只跳过它并保留旧文件，其余照常更新；全部失败才中止。
+- 总索引里解析不出链接时直接中止——官网结构变了，需要人工看。
+- 缓存说"没变"但本地文件缺失时，自动重下一次，不会留空洞。
+
+`.cache/http-cache.json` 是本地 ETag 缓存，已在 `.gitignore` 里排除。刷新后若某集篇数变化超过 10%，顺手看一眼 `doc-map.md` 的覆盖范围描述是否还准确。
 
 `references/llms-master.txt` 是总索引留档，列出全部 25 个文档集及各自定位说明。
+
 

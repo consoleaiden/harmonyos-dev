@@ -1,0 +1,4 @@
+# 刷新脚本的本地 HTTP 缓存（ETag / Last-Modified），不参与版本管理
+.cache/
+__pycache__/
+*.pyc
