@@ -191,20 +191,35 @@ def main() -> None:
             except Exception as e:
                 failures.append((name, str(e)))
 
-    changed, unchanged, details, total = [], [], [], 0
+    changed, unchanged, details, total, regressed = [], [], [], 0, []
     for name, (data, fetched, status) in sorted(results.items()):
         if len(data) < 200:
             failures.append((name, "内容过短"))
             continue
         n = count_docs(data)
+        new_upd = source_update(data)
+        p = INDEX / name
+
+        # 防回退：官网 CDN 不同边缘节点可能短时返回不同版本。
+        # 若线上版本比本地旧，跳过写入，避免把索引"降级"。
+        if p.exists():
+            old_upd = source_update(p.read_bytes())
+            if old_upd and new_upd and new_upd < old_upd:
+                regressed.append((name, old_upd, new_upd))
+                n = count_docs(p.read_bytes())
+                total += n
+                details.append({"collection": name[:-4], "docs": n, "source_update": old_upd})
+                unchanged.append(name)
+                continue
+
         total += n
-        details.append({"collection": name[:-4], "docs": n, "source_update": source_update(data)})
+        details.append({"collection": name[:-4], "docs": n, "source_update": new_upd})
         if args.dry_run:
             print(f"  {name:34s} {n:>6d} 篇  ({status})")
             continue
-        if write_if_changed(INDEX / name, data):
+        if write_if_changed(p, data):
             changed.append(name)
-            print(f"  [变更] {name:32s} {n:>6d} 篇")
+            print(f"  [变更] {name:32s} {n:>6d} 篇  ({new_upd})")
         else:
             unchanged.append(name)
 
@@ -214,6 +229,10 @@ def main() -> None:
         print("\n以下文档集失败（已保留旧文件）：")
         for n, e in failures:
             print(f"  {n}: {e}")
+    if regressed:
+        print("\n以下文档集线上版本比本地旧，已跳过（CDN 版本回退）：")
+        for n, old, new in regressed:
+            print(f"  {n}: 本地 {old} > 线上 {new}")
     if total == 0:
         sys.exit("\n全部失败，未修改 snapshot.json")
 
@@ -245,9 +264,24 @@ def main() -> None:
         print("\n[dry-run] 未写入任何文件")
         return
 
+    # 日期策略：内容有变化、或快照即将触及过期阈值时才更新日期。
+    # 目的：内容稳定的时期不产生每日空提交，同时保证日期不会旧到误报"过期"。
+    prev = load_snapshot()
+    limit = prev.get("staleness_days", 30)
+    try:
+        age = (dt.date.today() - dt.date.fromisoformat(prev.get("snapshot_date", ""))).days
+    except Exception:
+        age = limit + 1  # 日期缺失或异常，直接重写
+    need_stamp = bool(changed) or age >= max(limit - 5, 1)
+
+    if not need_stamp and not args.force:
+        print(f"\n完成: {total} 篇 / {len(details)} 个文档集")
+        print(f"  变更 0 个，内容与快照日期均无需更新（当前 {age} 天，{limit - 5} 天后自动重打时间戳）")
+        return
+
     snap = {
         "snapshot_date": dt.date.today().isoformat(),
-        "staleness_days": load_snapshot().get("staleness_days", 30),
+        "staleness_days": limit,
         "total_docs": total,
         "collections": len(details),
         "source": LLMS,

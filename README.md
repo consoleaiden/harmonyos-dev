@@ -63,6 +63,15 @@ Agent 型（单个 AI 专家）
 
 MCP 已写入 `~/.workbuddy-ai/mcp.json`，需在连接器管理页点「信任」后生效。
 
+### 自动更新
+
+仓库配了 GitHub Actions（`.github/workflows/refresh-docs.yml`），**每天北京时间 0 点**自动刷新官方文档索引并提交变更。所以 `git clone` / `git pull` 拿到的索引始终是最新的。
+
+- 手动触发：Actions 页面 → refresh-harmonyos-docs → Run workflow
+- 本地刷新：`python skills/harmonyos-official-docs/scripts/refresh_docs.py`（增量，通常 1-2 秒）
+- 无变化时不产生提交，内容稳定期不会污染历史
+
+
 ## 头像
 
 头像已自动生成在 `avatars/` 目录下。如需替换为自定义头像，要求：
