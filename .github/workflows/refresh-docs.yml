@@ -1,0 +1,54 @@
+name: refresh-harmonyos-docs
+
+on:
+  schedule:
+    # GitHub Actions 的 cron 一律按 UTC 解释。
+    # UTC 16:00 = 北京时间次日 00:00（东八区）。
+    - cron: "0 16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-docs
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 刷新官方文档索引
+        working-directory: skills/harmonyos-official-docs
+        run: python scripts/refresh_docs.py
+
+      - name: 有变更则提交并推送
+        run: |
+          set -e
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "::notice::官网内容无变化，跳过提交"
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          CHANGED=$(git status --porcelain | grep -c "references/index/" || true)
+          TOTAL=$(python -c "import json;print(json.load(open('skills/harmonyos-official-docs/references/snapshot.json'))['total_docs'])")
+
+          git add -A
+          git commit -m "chore(docs): 每日校验官方文档快照 $(date -u +%F)
+
+          收录 ${TOTAL} 篇；本次 ${CHANGED} 个文档集索引有更新。
+          由 .github/workflows/refresh-docs.yml 自动执行。"
+          git push
