@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-07T20:01:41.013479040Z
+update_time: 2026-12-08T20:01:40.310534046Z
 
 # Docs
 - [版本说明-HarmonyOS版本-更多版本-26.0.0](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/2600.md):26.0.0
@@ -160,6 +160,7 @@ update_time: 2026-12-07T20:01:41.013479040Z
 - [版本说明-HarmonyOS版本-更多版本-历史版本-5.0.2(14)-OS平台能力-OS平台行为变更说明-UX样式或效果的变更](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-ux-b123sp16.md):UX样式或效果的变更
 - [版本说明-HarmonyOS版本-应用升级适配与兼容性-应用兼容性说明-应用开发中的兼容性场景开发指导-API兼容性保护和告警屏蔽-兼容性告警屏蔽](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/compatibility-warning-suppress.md):兼容性告警屏蔽
 - [版本说明-HarmonyOS版本-更多版本-26.0.0-DevEco Studio（鸿蒙电脑版）-新增和增强特性](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/deveco-studio-hmos-new-features-2600.md):新增和增强特性
+- [版本说明-HarmonyOS版本-最新版本(26.0.1)-26.0.1-DevEco Studio（鸿蒙电脑版）-新增和增强特性](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/deveco-studio-hmos-new-features-2601.md):新增和增强特性
 - [版本说明-HarmonyOS版本-更多版本-历史版本-5.0.5(17)-DevEco Studio](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/deveco-studio-new-features.md):DevEco Studio
 - [版本说明-HarmonyOS版本-更多版本-26.0.0-DevEco Studio（Windows/macOS版）-新增和增强特性](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/deveco-studio-new-features-2600.md):新增和增强特性
 - [版本说明-HarmonyOS版本-最新版本(26.0.1)-26.0.1-DevEco Studio（Windows/macOS版）-新增和增强特性](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/deveco-studio-new-features-2601.md):新增和增强特性
@@ -202,6 +203,7 @@ update_time: 2026-12-07T20:01:41.013479040Z
 - [版本说明-HarmonyOS版本-更多版本-历史版本-5.0.4(16)-DevEco Studio-变更说明](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/ide-changelogs-504-release.md):变更说明
 - [版本说明-HarmonyOS版本-更多版本-6.1.0(23)-DevEco Studio-变更说明](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/ide-changelogs-610.md):变更说明
 - [版本说明-HarmonyOS版本-更多版本-26.0.0-DevEco Studio（鸿蒙电脑版）](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/ide-hmos-overview-releasenote-2600.md):DevEco Studio（鸿蒙电脑版）
+- [版本说明-HarmonyOS版本-最新版本(26.0.1)-26.0.1-DevEco Studio（鸿蒙电脑版）](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/ide-hmos-overview-releasenote-2601.md):DevEco Studio（鸿蒙电脑版）
 - [版本说明-HarmonyOS版本-最新版本(26.0.1)-26.0.1-DevEco Studio（Windows/macOS版）](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/ide-overview-releasenote.md):DevEco Studio（Windows/macOS版）
 - [版本说明-HarmonyOS版本-更多版本-26.0.0-DevEco Studio（Windows/macOS版）](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/ide-overview-releasenote-2600.md):DevEco Studio（Windows/macOS版）
 - [版本说明-HarmonyOS版本-更多版本-历史版本-5.1.0(18)-DevEco Studio](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/ide-overview-releasenote-510.md):DevEco Studio

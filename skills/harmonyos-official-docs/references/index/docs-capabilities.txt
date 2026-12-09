@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-07T20:00:28.210387360Z
+update_time: 2026-12-08T20:00:27.207137158Z
 
 # Docs
 - [指南与API参考-指南-系统-调测调优-Performance Analysis Kit（性能分析服务）-事件订阅-使用HiAppEvent订阅事件-系统事件-24h功耗器件分解统计事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/24-hour-battery-usage-event.md):24h功耗器件分解统计事件
@@ -1057,6 +1057,24 @@ update_time: 2026-12-07T20:00:28.210387360Z
 - [指南与API参考-指南-图形-ArkGraphics 2D（方舟2D图形服务）-图形绘制与显示-画布操作及状态-画布操作及状态处理（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/canvas-operation-state-arkts.md):画布操作及状态处理（ArkTS）
 - [指南与API参考-指南-图形-ArkGraphics 2D（方舟2D图形服务）-图形绘制与显示-画布操作及状态-画布操作及状态处理（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/canvas-operation-state-c.md):画布操作及状态处理（C/C++）
 - [指南与API参考-指南-应用框架-Ability Kit（程序框架服务）-应用模型-进程模型-扩展进程开发指导-子进程开发指导（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/capi-nativechildprocess-development-guideline.md):子进程开发指导（C/C++）
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-管理车机音频-查询硬件音频能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-acs-audio-capability.md):查询硬件音频能力
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-管理车机音频-接入有麦K歌](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-acs-karaoke.md):接入有麦K歌
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-管理车机音频-接入无麦K歌](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-acs-micfree-karaoke.md):接入无麦K歌
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-管理车机音频-设置座舱空间音频](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-acs-spatial-audio.md):设置座舱空间音频
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-实现车机导航流转-地址流转至车机](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-address-hop.md):地址流转至车机
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-管理车机音频](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-audio-control-service.md):管理车机音频
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-车辆状态查询与控制设置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-carcontrol.md):车辆状态查询与控制设置
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-获取HiCar连接状态-主动获取HiCar的连接状态](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-check-application-start.md):主动获取HiCar的连接状态
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-获取HiCar连接状态](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-get-connect-status.md):获取HiCar连接状态
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-实现车机导航流转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-implement-navi-hop.md):实现车机导航流转
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-Car Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-introduction.md):Car Kit简介
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-Car Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-kit-glossary.md):Car Kit术语
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-kit-guide.md):Car Kit（车服务）
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-获取HiCar连接状态-监听HiCar的连接状态](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-listener-connect-status.md):监听HiCar的连接状态
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-实现车机导航流转-导航流转至车机](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-navi-hop.md):导航流转至车机
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-preparations.md):开发准备
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-超级桌面应用接入分布式相机](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-superlauncher-camera-distributed.md):超级桌面应用接入分布式相机
+- [指南与API参考-指南-系统-硬件-Car Kit（车服务）-实现车机导航流转-下车步行导航流转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-walk-navi-hop.md):下车步行导航流转
 - [指南与API参考-指南-系统-调测调优-调试命令-cem工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cem-tool.md):cem工具
 - [指南与API参考-指南-系统-安全-Device Certificate Kit（设备证书服务）-证书算法库框架](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/certificate-framework.md):证书算法库框架
 - [指南与API参考-指南-系统-安全-Device Certificate Kit（设备证书服务）-证书算法库框架-证书算法库框架概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/certificate-framework-overview.md):证书算法库框架概述
@@ -1515,6 +1533,7 @@ update_time: 2026-12-07T20:00:28.210387360Z
 - [指南与API参考-指南-媒体-DRM Kit（数字版权保护服务）-基于AVCodec播放DRM节目(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-avcodec-integration.md):基于AVCodec播放DRM节目(C/C++)
 - [指南与API参考-指南-媒体-DRM Kit（数字版权保护服务）-基于AVPlayer播放DRM节目(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-avplayer-arkts-integration.md):基于AVPlayer播放DRM节目(ArkTS)
 - [指南与API参考-指南-媒体-DRM Kit（数字版权保护服务）-数字版权保护(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-c-dev-guide.md):数字版权保护(C/C++)
+- [指南与API参考-指南-媒体-DRM Kit（数字版权保护服务）-DRM Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-glossary.md):DRM Kit术语
 - [指南与API参考-指南-媒体-DRM Kit（数字版权保护服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-kit.md):DRM Kit（数字版权保护服务）
 - [指南与API参考-指南-媒体-DRM Kit（数字版权保护服务）-DRM Kit 简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-overview.md):DRM Kit 简介
 - [指南与API参考-指南-应用框架-Core File Kit（文件基础服务）-应用文件-应用数据备份恢复-设备升级应用数据迁移适配指导-验证应用数据迁移-端到端验证](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/e2e-verification.md):端到端验证
@@ -1592,16 +1611,16 @@ update_time: 2026-12-07T20:00:28.210387360Z
 - [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-FAST Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-glossary.md):FAST Kit术语
 - [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-FAST Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-introduction.md):FAST Kit简介
 - [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-kit-guide.md):FAST Kit（算法加速服务）
-- [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-数理预测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-math-prediction.md):数理预测
-- [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-数理预测-使用mathPrediction进行数理预测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-math-prediction-mathprediction.md):使用mathPrediction进行数理预测
+- [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-数理预测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-math-predict.md):数理预测
+- [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-数理预测-使用mathPrediction进行数理预测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-math-prediction.md):使用mathPrediction进行数理预测
 - [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-perfHint系统性能优化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization.md):perfHint系统性能优化
 - [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-perfHint系统性能优化-使用perfHint系统性能优化（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization-arkts.md):使用perfHint系统性能优化（ArkTS）
 - [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-perfHint系统性能优化-使用perfHint系统性能优化（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization-c.md):使用perfHint系统性能优化（C/C++）
 - [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-规划求解](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-solver.md):规划求解
 - [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-规划求解-使用PolyRoot求解多项式根](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-solver-polynomial.md):使用PolyRoot求解多项式根
 - [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-规划求解-使用RectPartition求解矩形划分](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-solver-rect-partition.md):使用RectPartition求解矩形划分
-- [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-高性能算法工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-utils-algorithm.md):高性能算法工具
-- [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-高性能算法工具-使用Sort进行通用和自然语言排序](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-utils-algorithm-sort.md):使用Sort进行通用和自然语言排序
+- [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-高性能算法工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-utils.md):高性能算法工具
+- [指南与API参考-指南-系统-基础功能-FAST Kit（算法加速服务）-高性能算法工具-使用Sort进行通用和自然语言排序](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-utils-algorithm.md):使用Sort进行通用和自然语言排序
 - [指南与API参考-指南-系统-调测调优-Performance Analysis Kit（性能分析服务）-故障检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fault-analysis.md):故障检测
 - [指南与API参考-指南-系统-调测调优-Performance Analysis Kit（性能分析服务）-故障检测-简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fault-detection-overview.md):简介
 - [指南与API参考-指南-系统-调测调优-Performance Analysis Kit（性能分析服务）-事件订阅-使用FaultLogExtensionAbility订阅事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fault-log-extension-app-events-arkts.md):使用FaultLogExtensionAbility订阅事件
@@ -2541,7 +2560,7 @@ update_time: 2026-12-07T20:00:28.210387360Z
 - [指南与API参考-指南-系统-基础功能-MDM Kit（企业设备管理服务）-多应用管控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm.md):多应用管控
 - [指南与API参考-指南-系统-基础功能-MDM Kit（企业设备管理服务）-MDM Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-term.md):MDM Kit术语
 - [指南与API参考-指南-系统-基础功能-MDM Kit（企业设备管理服务）-三方自定义身份认证](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-third-party-auth.md):三方自定义身份认证
-- [指南与API参考-指南-系统-硬件-Mechanic Kit（机械设备管理服务）-术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mechanic-glossary.md):术语
+- [指南与API参考-指南-系统-硬件-Mechanic Kit（机械设备管理服务）-Mechanic Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mechanic-glossary.md):Mechanic Kit术语
 - [指南与API参考-指南-系统-硬件-Mechanic Kit（机械设备管理服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mechanic-kit.md):Mechanic Kit（机械设备管理服务）
 - [指南与API参考-指南-系统-硬件-Mechanic Kit（机械设备管理服务）-Mechanic Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mechanic-kit-intro.md):Mechanic Kit简介
 - [指南与API参考-指南-媒体-Media Kit（媒体服务）-媒体开发指导(ArkTS)-媒体开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-development-practices-arkts.md):媒体开发实践
@@ -3394,7 +3413,7 @@ update_time: 2026-12-07T20:00:28.210387360Z
 - [指南与API参考-指南-应用服务-Share Kit（分享服务）-Share Kit体验规范-宿主应用发起分享需使用精细化的utd类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-access-utd.md):宿主应用发起分享需使用精细化的utd类型
 - [指南与API参考-指南-应用服务-Share Kit（分享服务）-系统分享-宿主应用发起分享-自定义配置操作区](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-app-actions.md):自定义配置操作区
 - [指南与API参考-指南-应用框架-Core File Kit（文件基础服务）-应用文件-应用文件分享](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-app-file.md):应用文件分享
-- [指南与API参考-指南-应用框架-Core File Kit（文件基础服务）-应用文件-应用共享目录配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-app-file-configuration.md):应用共享目录配置
+- [指南与API参考-指南-应用框架-Core File Kit（文件基础服务）-应用文件-应用可授权沙箱目录范围配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-app-file-configuration.md):应用可授权沙箱目录范围配置
 - [指南与API参考-指南-应用服务-Share Kit（分享服务）-系统分享-宿主应用发起分享-配置目标应用名单（仅对企业应用开放）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-app-sharing-mode.md):配置目标应用名单（仅对企业应用开放）
 - [指南与API参考-指南-应用框架-ArkData（方舟数据管理）-跨应用数据共享-一对多跨应用数据共享-应用间配置共享 (ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-config.md):应用间配置共享 (ArkTS)
 - [指南与API参考-指南-应用服务-Share Kit（分享服务）-系统分享-目标应用处理分享内容-目标应用设计规范](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-design-specification.md):目标应用设计规范
@@ -4001,6 +4020,8 @@ update_time: 2026-12-07T20:00:28.210387360Z
 - [指南与API参考-指南-应用框架-Ability Kit（程序框架服务）-应用模型-应用组件-信息传递载体Want-Want概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/want-overview.md):Want概述
 - [指南与API参考-指南-系统-硬件-Wear Engine Kit（穿戴服务）-穿戴侧应用开发-应用间消息通信](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/watch_p2p_communication.md):应用间消息通信
 - [指南与API参考-指南-系统-硬件-Wear Engine Kit（穿戴服务）-穿戴侧应用开发-已连接对端设备查询](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/watch_query_connected_devices.md):已连接对端设备查询
+- [指南与API参考-指南-系统-硬件-Wear Engine Kit（穿戴服务）-穿戴侧应用开发-自定义表盘的样式和功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/watchface_customize.md):自定义表盘的样式和功能
+- [指南与API参考-指南-系统-硬件-Wear Engine Kit（穿戴服务）-Wear Engine常见问题-自定义的表盘功能未在表盘指定的卡片中显示](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/watchface_customize_faq.md):自定义的表盘功能未在表盘指定的卡片中显示
 - [指南与API参考-指南-系统-硬件-Wear Engine Kit（穿戴服务）-Wear Engine Kit简介-业务简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/we-business_introduction.md):业务简介
 - [指南与API参考-指南-系统-硬件-Wear Engine Kit（穿戴服务）-手机侧应用开发-应用开发-目标设备选择](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/we-device-selection.md):目标设备选择
 - [指南与API参考-指南-系统-硬件-Wear Engine Kit（穿戴服务）-手机侧应用开发-应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wear-engine-app-development.md):应用开发

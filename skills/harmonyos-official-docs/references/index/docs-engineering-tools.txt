@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-07T20:00:58.854888013Z
+update_time: 2026-12-08T20:00:57.401026762Z
 
 # Docs
 - [最佳实践-工程工具-测试框架-自动化测试框架开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-engineering-tools/bpta-automated-testing-frameworks.md):自动化测试框架开发实践

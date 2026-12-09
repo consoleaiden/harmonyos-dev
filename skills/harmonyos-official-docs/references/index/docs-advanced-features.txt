@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-07T20:00:00.202962004Z
+update_time: 2026-12-08T20:00:00.267716093Z
 
 # Docs
 - [最佳实践-创新特性开发-AI使能-智能体场景开发案例](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-agent.md):智能体场景开发案例
@@ -30,6 +30,7 @@ update_time: 2026-12-07T20:00:00.202962004Z
 - [最佳实践-创新特性开发-AI使能-意图框架习惯推荐场景](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-intent-recommend-practice.md):意图框架习惯推荐场景
 - [最佳实践-创新特性开发-技术创新-多窗-互动卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-live-form-development-practice.md):互动卡片
 - [最佳实践-创新特性开发-技术创新-通讯-弱网直播优化](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-live-streaming-optimization.md):弱网直播优化
+- [最佳实践-创新特性开发-AI使能-内存防劣化分析](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-memory-anti-regression.md):内存防劣化分析
 - [最佳实践-创新特性开发-技术创新-全场景-多端协同](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-multi-device-collaboration.md):多端协同
 - [最佳实践-创新特性开发-技术创新-多窗](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-multi-window.md):多窗
 - [最佳实践-创新特性开发-技术创新-通讯-冷启网络预建链](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-pre-connect.md):冷启网络预建链

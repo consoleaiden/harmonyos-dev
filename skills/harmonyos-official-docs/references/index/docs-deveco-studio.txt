@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-05T20:00:56.554748839Z
+update_time: 2026-12-08T20:00:55.886096299Z
 
 # Docs
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-开发环境搭建-工程创建-模块管理-端云一体化开发-开发准备-注册华为开发者账号并实名认证](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/agc-harmonyos-clouddev-account.md):注册华为开发者账号并实名认证
@@ -673,7 +673,7 @@ update_time: 2026-12-05T20:00:56.554748839Z
 - [工具-开发工具-DevEco Studio（鸿蒙电脑版）-开发环境搭建-工程创建](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-project.md):工程创建
 - [工具-开发工具-DevEco Studio（鸿蒙电脑版）-开发环境搭建-工程创建-工程目录结构介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-project-structure.md):工程目录结构介绍
 - [工具-开发工具-DevEco Studio（鸿蒙电脑版）-编写与调试应用-代码编辑-代码检查-Code Linter代码检查规则-通用规则@typescript-eslint-@typescript-eslint/promise-function-async](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-promise-function-async.md):@typescript-eslint/promise-function-async
-- [工具-开发工具-DevEco Studio（鸿蒙电脑版）-发布应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-publish-app.md):发布应用
+- [工具-开发工具-DevEco Studio（鸿蒙电脑版）-发布应用到AGC](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-publish-app.md):发布应用到AGC
 - [工具-开发工具-DevEco Studio（鸿蒙电脑版）-编写与调试应用-代码编辑-代码检查-Code Linter代码检查规则-通用规则@typescript-eslint-@typescript-eslint/quotes](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-quotes.md):@typescript-eslint/quotes
 - [工具-开发工具-DevEco Studio（鸿蒙电脑版）-编写与调试应用-代码编辑-代码检查-Code Linter代码检查规则-ArkTS代码风格规则@hw-stylistic-@hw-stylistic/quotes](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-quotes-stylistic.md):@hw-stylistic/quotes
 - [工具-开发工具-DevEco Studio（鸿蒙电脑版）-编写与调试应用-代码编辑-代码检查-代码实时检查及快速修复](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-realtime-check.md):代码实时检查及快速修复

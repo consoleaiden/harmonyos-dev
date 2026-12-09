@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-07T20:00:58.814672319Z
+update_time: 2026-12-08T20:00:57.367395296Z
 
 # Docs
 - [上架分发与运营-分发-应用市场-应用分类-鸿蒙元服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/ability-1.md):鸿蒙元服务

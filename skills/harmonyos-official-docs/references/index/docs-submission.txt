@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-07T20:01:42.274960403Z
+update_time: 2026-12-08T20:01:41.536310437Z
 
 # Docs
 - [上架分发与运营-上架-审核政策-审核政策总览](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50000.md):审核政策总览
@@ -171,6 +171,7 @@ update_time: 2026-12-07T20:01:42.274960403Z
 - [上架分发与运营-上架-指定设备发布（原内部测试）-构建Deeplink实现下载应用](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-internal-test-release-app-0000002260691994.md):构建Deeplink实现下载应用
 - [上架分发与运营-上架-邀请测试-FAQ](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-invite-test-faq-0000002363660365.md):FAQ
 - [上架分发与运营-上架-邀请测试-业务介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-invite-test-overview-0000002287701773.md):业务介绍
+- [上架分发与运营-上架-发布应用-发布本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-local-installation-0000002825891543.md):发布本地安装应用
 - [上架分发与运营-上架-维护应用-自定义比例分阶段发布（7天内自动更新）](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-maintain-customphasedrelease-7day-0000002665165831.md):自定义比例分阶段发布（7天内自动更新）
 - [上架分发与运营-上架-维护应用-删除应用/元服务](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-maintain-delete-0000002271413701.md):删除应用/元服务
 - [上架分发与运营-上架-维护应用-分阶段发布](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-maintain-phased-release-0000002271493785.md):分阶段发布

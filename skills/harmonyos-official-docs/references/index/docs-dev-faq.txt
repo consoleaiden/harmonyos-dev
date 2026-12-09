@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-07T20:00:50.941242124Z
+update_time: 2026-12-08T20:00:49.709974088Z
 
 # Docs
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq.md):常见问题

@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-07T20:01:05.890623021Z
+update_time: 2026-12-08T20:01:04.835010111Z
 
 # Docs
 - [开发与测试-入门与准备-应用开发准备-管理账户](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-account-0000002270829385.md):管理账户
@@ -152,6 +152,8 @@ update_time: 2026-12-07T20:01:05.890623021Z
 - [开发与测试-入门与准备-应用开发准备-管理账号-管理协议与声明-协议列表-华为天气服务协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-weatherkit-0000002765488453.md):华为天气服务协议
 - [开发与测试-入门与准备-应用开发准备-管理账号-管理协议与声明-协议列表-WisePlay服务使用协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-wiseplay-0000002765488451.md):WisePlay服务使用协议
 - [开发与测试-入门与准备-应用开发准备-管理凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-credential-0000002723016406.md):管理凭证
+- [开发与测试-入门与准备-应用开发准备-管理证书、指纹-申请Developer ID证书](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-developerid-cert-0000002794640291.md):申请Developer ID证书
+- [开发与测试-入门与准备-应用开发准备-管理Profile-申请Developer ID发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-developerid-profile-0000002765044148.md):申请Developer ID发布Profile
 - [开发与测试-入门与准备-应用开发准备-管理账号-管理开发者账号-开发者信息维护](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-devinfo-modification-0000002763274147.md):开发者信息维护
 - [开发与测试-入门与准备-应用开发准备-注册认证-实名认证-企业开发者实名认证](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-edrna-0000002752527889.md):企业开发者实名认证
 - [开发与测试-入门与准备-应用开发准备-注册认证-实名认证-企业开发者实名认证-对公银行打款认证](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-edrna-cbtransfer-0000002723318818.md):对公银行打款认证
@@ -188,6 +190,7 @@ update_time: 2026-12-07T20:01:05.890623021Z
 - [开发与测试-入门与准备-基础入门-开发基础知识-典型场景的开发指导-集成态HSP](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/integrated-hsp.md):集成态HSP
 - [开发与测试-入门与准备-基础入门-开发基础知识-典型场景的开发指导-配置应用图标和名称](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/layered-image.md):配置应用图标和名称
 - [开发与测试-入门与准备-基础入门-学习ArkTS语言](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/learning-arkts.md):学习ArkTS语言
+- [开发与测试-入门与准备-基础入门-开发基础知识-典型场景的开发指导-本地安装应用开发指导（PC/2in1）](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install.md):本地安装应用开发指导（PC/2in1）
 - [开发与测试-入门与准备-基础入门-开发基础知识-应用配置文件-module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file.md):module.json5配置文件
 - [开发与测试-入门与准备-基础入门-开发基础知识-典型场景的开发指导-创建应用多实例](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/multiinstance.md):创建应用多实例
 - [开发与测试-入门与准备-基础入门-开发基础知识-典型场景的开发指导-Native侧跨HAR/HSP模块接口调用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/native-cross-har-hsp-interface-call.md):Native侧跨HAR/HSP模块接口调用

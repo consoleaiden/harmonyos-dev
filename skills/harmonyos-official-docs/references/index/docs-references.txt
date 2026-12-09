@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-07T20:01:34.799597125Z
+update_time: 2026-12-08T20:01:34.024036372Z
 
 # Docs
 - [指南与API参考-API参考-系统-安全-Online Authentication Kit（在线认证服务）-C API-结构体-AuthenticationExtensionsClientOutputs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_authentication_extensions_client_outputs.md):AuthenticationExtensionsClientOutputs
@@ -2379,6 +2379,13 @@ update_time: 2026-12-07T20:01:34.799597125Z
 - [指南与API参考-API参考-应用服务-Health Service Kit（运动健康服务）-C API-模块-Workout](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-workout.md):Workout
 - [指南与API参考-API参考-应用服务-Health Service Kit（运动健康服务）-C API-头文件-workout_dict_data.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-workout-dict-data-h.md):workout_dict_data.h
 - [指南与API参考-API参考-应用框架-ArkUI（方舟UI框架）-C API-头文件-xcomponent.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-xcomponent-h.md):xcomponent.h
+- [指南与API参考-API参考-系统-硬件-Car Kit（车服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-api.md):Car Kit（车服务）
+- [指南与API参考-API参考-系统-硬件-Car Kit（车服务）-ArkTS API](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-api-references.md):ArkTS API
+- [指南与API参考-API参考-系统-硬件-Car Kit（车服务）-附录](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-appendix.md):附录
+- [指南与API参考-API参考-系统-硬件-Car Kit（车服务）-附录-naviTurnMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-appendix-naviturnmode.md):naviTurnMode
+- [指南与API参考-API参考-系统-硬件-Car Kit（车服务）-附录-trafficLane](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-appendix-trafficlane.md):trafficLane
+- [指南与API参考-API参考-系统-硬件-Car Kit（车服务）-ArkTS API-navigationInfoMgr（导航信息管理）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-navigationinfomgr.md):navigationInfoMgr（导航信息管理）
+- [指南与API参考-API参考-系统-硬件-Car Kit（车服务）-ArkTS API-smartMobilityCommon (智慧出行场景)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-smartmobilitycommon.md):smartMobilityCommon (智慧出行场景)
 - [指南与API参考-API参考-应用框架-ArkUI（方舟UI框架）-JS组件-JS服务卡片UI组件-基础组件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/card-comp-basic-comp.md):基础组件
 - [指南与API参考-API参考-应用框架-ArkUI（方舟UI框架）-JS组件-JS服务卡片UI组件-容器组件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/card-comp-container-comp.md):容器组件
 - [指南与API参考-API参考-应用框架-ArkUI（方舟UI框架）-JS组件-JS服务卡片UI组件-框架说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/card-comp-framework-overview.md):框架说明
@@ -2592,6 +2599,7 @@ update_time: 2026-12-07T20:01:34.799597125Z
 - [指南与API参考-API参考-应用服务-Calendar Kit（日历服务）-错误码-日历服务错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-calendarmanager.md):日历服务错误码
 - [指南与API参考-API参考-媒体-Camera Kit（相机服务）-错误码-Camera错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-camera.md):Camera错误码
 - [指南与API参考-API参考-应用框架-ArkUI（方舟UI框架）-错误码-UI界面-Canvas组件错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-canvas.md):Canvas组件错误码
+- [指南与API参考-API参考-系统-硬件-Car Kit（车服务）-ArkTS API-ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-car.md):ArkTS API错误码
 - [指南与API参考-API参考-系统-安全-Device Certificate Kit（设备证书服务）-错误码-证书错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-cert.md):证书错误码
 - [指南与API参考-API参考-系统-安全-Device Certificate Kit（设备证书服务）-错误码-证书管理错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-certmanager.md):证书管理错误码
 - [指南与API参考-API参考-系统-安全-Device Certificate Kit（设备证书服务）-错误码-证书管理对话框错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-certmanagerdialog.md):证书管理对话框错误码
@@ -3189,6 +3197,8 @@ update_time: 2026-12-07T20:01:34.799597125Z
 - [指南与API参考-API参考-系统-网络-Telephony Kit（蜂窝通信服务）-ArkTS API-@ohos.telephony.call (拨打电话)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-call.md):@ohos.telephony.call (拨打电话)
 - [指南与API参考-API参考-媒体-Camera Kit（相机服务）-ArkTS API-@ohos.multimedia.camera (相机管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-camera.md):@ohos.multimedia.camera (相机管理)
 - [指南与API参考-API参考-媒体-Camera Kit（相机服务）-ArkTS API-@ohos.multimedia.cameraPicker (相机选择器)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-camerapicker.md):@ohos.multimedia.cameraPicker (相机选择器)
+- [指南与API参考-API参考-系统-硬件-Car Kit（车服务）-ArkTS API-@hms.carService.audio (车载音频控制)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-car-service-audio-control.md):@hms.carService.audio (车载音频控制)
+- [指南与API参考-API参考-系统-硬件-Car Kit（车服务）-ArkTS API-@hms.carService.carControl (车辆控制)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-car-service-car-control.md):@hms.carService.carControl (车辆控制)
 - [指南与API参考-API参考-系统-网络-Connectivity Kit（短距通信服务）-ArkTS API-@ohos.nfc.cardEmulation (标准NFC-cardEmulation)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cardemulation.md):@ohos.nfc.cardEmulation (标准NFC-cardEmulation)
 - [指南与API参考-API参考-系统-安全-Device Certificate Kit（设备证书服务）-ArkTS API-@ohos.security.cert (证书模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert.md):@ohos.security.cert (证书模块)
 - [指南与API参考-API参考-系统-安全-Device Certificate Kit（设备证书服务）-ArkTS API-@ohos.security.certManager (证书管理模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanager.md):@ohos.security.certManager (证书管理模块)
@@ -4222,7 +4232,7 @@ update_time: 2026-12-07T20:01:34.799597125Z
 - [指南与API参考-API参考-系统-硬件-Pen Kit（手写笔服务）-C API-模块](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-module.md):模块
 - [指南与API参考-API参考-系统-硬件-Pen Kit（手写笔服务）-ArkTS API-PointPredictor（报点预测功能）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-pointpredictor.md):PointPredictor（报点预测功能）
 - [指南与API参考-API参考-系统-硬件-Pen Kit（手写笔服务）-C API-头文件和结构体-结构体](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-struct.md):结构体
-- [指南与API参考-API参考-系统-硬件-Pen Kit（手写笔服务）-ArkTS API-StylusFrameBoost（手写笔跟手性加速功能）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-stylusframeboost.md):StylusFrameBoost（手写笔跟手性加速功能）
+- [指南与API参考-API参考-系统-硬件-Pen Kit（手写笔服务）-ArkTS API-StylusFrameBoost (跟手性加速功能)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-stylusframeboost.md):StylusFrameBoost (跟手性加速功能)
 - [指南与API参考-API参考-系统-硬件-Pen Kit（手写笔服务）-ArkTS API-stylusInteraction (手写笔交互功能)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-stylusinteraction.md):stylusInteraction (手写笔交互功能)
 - [指南与API参考-API参考-系统-调测调优-Performance Analysis Kit（性能分析服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/performance-analysis-api.md):Performance Analysis Kit（性能分析服务）
 - [指南与API参考-API参考-系统-调测调优-Performance Analysis Kit（性能分析服务）-ArkTS API](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/performance-analysis-arkts.md):ArkTS API

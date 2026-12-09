@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-07T20:01:06.984220290Z
+update_time: 2026-12-08T20:01:05.660581614Z
 
 # Docs
 - [最佳实践-多设备开发-多设备体验进阶-手机](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-cell-phone.md):手机
@@ -7,6 +7,7 @@ update_time: 2026-12-07T20:01:06.984220290Z
 - [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-兼容方案-平行视界](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-easygo-parallel.md):平行视界
 - [最佳实践-多设备开发-多设备体验进阶-手机-双折叠应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-foldable-guide.md):双折叠应用开发
 - [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-特殊界面布局场景-折叠屏悬停态](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-folded-hover.md):折叠屏悬停态
+- [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-弹窗的响应式变化](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-half-modal-responsive.md):弹窗的响应式变化
 - [最佳实践-多设备开发-多设备体验进阶-穿戴-轻量级智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-lite-wearable-guide.md):轻量级智能穿戴应用开发
 - [最佳实践-多设备开发-多设备体验进阶-电脑-折叠电脑应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-mate-book-fold.md):折叠电脑应用开发
 - [最佳实践-多设备开发-多设备体验进阶-智慧屏-智慧屏应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-matetv-guide.md):智慧屏应用开发
