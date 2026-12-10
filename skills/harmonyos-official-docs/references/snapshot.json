@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-09",
+  "snapshot_date": "2026-12-10",
   "staleness_days": 30,
   "total_docs": 20317,
   "collections": 25,
@@ -10,127 +10,127 @@
     {
       "collection": "docs-advanced-features",
       "docs": 43,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-app-quality",
       "docs": 275,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-app-security",
       "docs": 4,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-architecture",
       "docs": 74,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-atomic-service",
       "docs": 568,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-capabilities",
       "docs": 4178,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-celia",
       "docs": 225,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-dev-faq",
       "docs": 3900,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-deveco-studio",
       "docs": 1285,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-distribution",
       "docs": 342,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-engineering-tools",
       "docs": 3,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-feature-dev",
       "docs": 48,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-games",
       "docs": 1314,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-getting-started",
       "docs": 201,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-industry-solutions",
       "docs": 110,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-multi-device",
       "docs": 63,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-operations",
       "docs": 288,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-references",
       "docs": 4861,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-release-notes",
       "docs": 1332,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-scenario",
       "docs": 35,
-      "source_update": "2026-12-07"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-submission",
       "docs": 308,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-testing",
       "docs": 61,
-      "source_update": "2026-12-07"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-tools-faq",
       "docs": 622,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-ui-dev",
       "docs": 10,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     },
     {
       "collection": "docs-ux-design",
       "docs": 167,
-      "source_update": "2026-12-08"
+      "source_update": "2026-12-09"
     }
   ]
 }

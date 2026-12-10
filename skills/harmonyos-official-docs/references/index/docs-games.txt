@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-08T20:01:03.753013014Z
+update_time: 2026-12-09T20:01:06.468666486Z
 
 # Docs
 - [开发与测试-游戏开发-游戏指南-HarmonyOS APP游戏专区-集成华为服务-多人联机-联机对战-HarmonyOS 开发者中心准备](https://developer.huawei.com/consumer/cn/doc/doccenter-games/agc-console-0000002361510556.md):HarmonyOS 开发者中心准备

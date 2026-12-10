@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-08T20:01:05.660581614Z
+update_time: 2026-12-09T20:01:08.320558783Z
 
 # Docs
 - [最佳实践-多设备开发-多设备体验进阶-手机](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-cell-phone.md):手机

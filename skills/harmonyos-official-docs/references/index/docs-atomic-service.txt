@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-08T20:00:04.811158941Z
+update_time: 2026-12-09T20:00:04.659901870Z
 
 # Docs
 - [开发与测试-元服务开发-元服务指南-ArkTS开发元服务-元服务开发指导-经营履约能力开发-账号-开发准备-配置Client ID](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/account-atomic-client-id.md):配置Client ID
