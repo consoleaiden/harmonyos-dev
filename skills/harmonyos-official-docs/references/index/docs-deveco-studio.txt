@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-09T20:00:57.963718814Z
+update_time: 2026-12-10T20:00:56.650686207Z
 
 # Docs
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-开发环境搭建-工程创建-模块管理-端云一体化开发-开发准备-注册华为开发者账号并实名认证](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/agc-harmonyos-clouddev-account.md):注册华为开发者账号并实名认证

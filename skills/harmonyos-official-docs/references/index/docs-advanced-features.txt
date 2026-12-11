@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-09T20:00:00.249132726Z
+update_time: 2026-12-10T20:00:00.275620553Z
 
 # Docs
 - [最佳实践-创新特性开发-AI使能-智能体场景开发案例](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-agent.md):智能体场景开发案例

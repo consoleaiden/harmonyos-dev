@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-09T20:01:48.255355381Z
+update_time: 2026-12-10T20:01:45.297450071Z
 
 # Docs
 - [设计-应用设计-针对多设备设计-电脑](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/2in1-0000001777531700.md):电脑
