@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-10T20:01:06.045854534Z
+update_time: 2026-12-11T20:01:04.964326782Z
 
 # Docs
 - [行业解决方案-行业分类-公共关键技术方案-关键场景示例-应用间跳转解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/appjump-0000002791352650.md):应用间跳转解决方案

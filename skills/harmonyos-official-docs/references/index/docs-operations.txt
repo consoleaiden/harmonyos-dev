@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-10T20:01:07.771893992Z
+update_time: 2026-12-11T20:01:06.501751303Z
 
 # Docs
 - [上架分发与运营-运营-运营应用-活动运营](https://developer.huawei.com/consumer/cn/doc/doccenter-operations/agc-help-activities-operation-0000002392270805.md):活动运营
