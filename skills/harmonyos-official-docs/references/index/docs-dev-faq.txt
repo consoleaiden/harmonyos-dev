@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-13T20:00:49.743966127Z
+update_time: 2026-12-14T20:00:50.088209822Z
 
 # Docs
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq.md):常见问题
@@ -35,7 +35,7 @@ update_time: 2026-12-13T20:00:49.743966127Z
 - [问题处理与运维-开发与测试问题-应用服务开发-应用市场服务（AppGallery Kit）-常见问题-私有云部署应用备案配置常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0004.md):私有云部署应用备案配置常见问题
 - [问题处理与运维-开发与测试问题-应用服务开发-应用市场服务（AppGallery Kit）-常见问题-HarmonyOS 开发者中心软件包上传与打包签名常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0005.md):HarmonyOS 开发者中心软件包上传与打包签名常见问题
 - [问题处理与运维-开发与测试问题-应用服务开发-应用市场服务（AppGallery Kit）-常见问题-应用内版本更新实现与问题排查FAQ](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0006.md):应用内版本更新实现与问题排查FAQ
-- [问题处理与运维-开发与测试问题-应用服务开发-应用市场服务（AppGallery Kit）-常见问题-企业主体能否多个开发者账号实名认证](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0007.md):企业主体能否多个开发者账号实名认证
+- [问题处理与运维-开发与测试问题-应用服务开发-应用市场服务（AppGallery Kit）-常见问题-企业主体多个开发者账号实名认证及重复认证处理](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0007.md):企业主体多个开发者账号实名认证及重复认证处理
 - [问题处理与运维-开发与测试问题-应用服务开发-应用市场服务（AppGallery Kit）-常见问题-应用内支付商品类型与ID配置常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0008.md):应用内支付商品类型与ID配置常见问题
 - [问题处理与运维-开发与测试问题-应用服务开发-应用市场服务（AppGallery Kit）-常见问题-应用上架审核稳定性驳回日志获取问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0009.md):应用上架审核稳定性驳回日志获取问题排查
 - [问题处理与运维-开发与测试问题-应用服务开发-应用市场服务（AppGallery Kit）-常见问题-HarmonyOS 开发者中心应用信息与图标配置常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0010.md):HarmonyOS 开发者中心应用信息与图标配置常见问题
@@ -3774,10 +3774,10 @@ update_time: 2026-12-13T20:00:49.743966127Z
 - [问题处理与运维-开发与测试问题-应用服务开发-应用内支付服务（IAP Kit）-故障排查-应用内支付常见错误码和解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/iap-kit-troubleshooting-0001.md):应用内支付常见错误码和解决方案
 - [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq.md):常见问题
 - [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题-图片压缩常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0001.md):图片压缩常见问题
-- [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题-ArkUI-Image图片数据转换与显示常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0002.md):ArkUI-Image图片数据转换与显示常见问题
+- [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题-ArkUI图片数据转换与显示问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0002.md):ArkUI图片数据转换与显示问题排查
 - [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题-PixelMap图片处理与转换常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0003.md):PixelMap图片处理与转换常见问题
 - [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题-如何读取相册中的图片](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0004.md):如何读取相册中的图片
-- [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题-图片数据处理与转换常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0005.md):图片数据处理与转换常见问题
+- [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题-图片压缩转换与Base64处理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0005.md):图片压缩转换与Base64处理常见问题
 - [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-troubleshooting.md):故障排查
 - [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-故障排查-PixelMap创建崩溃问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-troubleshooting-0001.md):PixelMap创建崩溃问题定位
 - [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-故障排查-系统相册大图加载与解码报错问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-troubleshooting-0002.md):系统相册大图加载与解码报错问题定位
@@ -3788,7 +3788,7 @@ update_time: 2026-12-13T20:00:49.743966127Z
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-进程间通信（IPC）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ipc-kit-faq.md):常见问题
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-进程间通信（IPC）-常见问题-IPC跨进程异步返回数据](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ipc-kit-faq-0001.md):IPC跨进程异步返回数据
 - [问题处理与运维-开发与测试问题-应用服务开发-应用链接跳转服务（App Linking Kit）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/linking-kit-faq.md):常见问题
-- [问题处理与运维-开发与测试问题-应用服务开发-应用链接跳转服务（App Linking Kit）-常见问题-App Linking跳转失败问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/linking-kit-faq-0001.md):App Linking跳转失败问题排查
+- [问题处理与运维-开发与测试问题-应用服务开发-应用链接跳转服务（App Linking Kit）-常见问题-App Linking常见问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/linking-kit-faq-0001.md):App Linking常见问题排查
 - [问题处理与运维-开发与测试问题-应用服务开发-实况视图服务（Live View Kit）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/liveview-kit-faq.md):常见问题
 - [问题处理与运维-开发与测试问题-应用服务开发-实况视图服务（Live View Kit）-常见问题-系统服务自动接入实况窗常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/liveview-kit-faq-0001.md):系统服务自动接入实况窗常见问题
 - [问题处理与运维-开发与测试问题-应用服务开发-位置服务（Location Kit）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/location-kit-faq.md):常见问题
