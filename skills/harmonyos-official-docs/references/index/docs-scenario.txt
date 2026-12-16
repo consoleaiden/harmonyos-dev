@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-15T20:01:40.178033545Z
+update_time: 2026-12-16T20:01:43.261406797Z
 
 # Docs
 - [最佳实践-场景化开发-行业场景解决方案-影音娱乐-水印添加](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-add-watermark.md):水印添加
@@ -30,7 +30,7 @@ update_time: 2026-12-15T20:01:40.178033545Z
 - [最佳实践-场景化开发-行业场景解决方案-新闻阅读-阅读器翻页](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-reader-page-flip.md):阅读器翻页
 - [最佳实践-场景化开发-行业场景解决方案-社交通讯-实现富文本编辑器](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-rich-text-editor.md):实现富文本编辑器
 - [最佳实践-场景化开发-行业场景解决方案-出行导航-快捷骑行体验](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-shared-bicycle.md):快捷骑行体验
-- [最佳实践-场景化开发-行业场景解决方案-影音娱乐-全屏短视频自适应缩放和沉浸](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-short-video-base-adaptivevideo.md):全屏短视频自适应缩放和沉浸
+- [最佳实践-场景化开发-行业场景解决方案-影音娱乐-全屏短视频缩放和沉浸](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-short-video-base-adaptivevideo.md):全屏短视频缩放和沉浸
 - [最佳实践-场景化开发-行业场景解决方案-影音娱乐-在线短视频流畅切换](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-smooth-switching.md):在线短视频流畅切换
 - [最佳实践-场景化开发-行业场景解决方案-社交通讯](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-social-communications.md):社交通讯
 - [最佳实践-场景化开发-行业场景解决方案-影音娱乐-音质切换开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-sound-quality-switching.md):音质切换开发实践

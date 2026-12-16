@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-15T20:00:50.462480156Z
+update_time: 2026-12-16T20:00:50.752926218Z
 
 # Docs
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq.md):常见问题
@@ -7,7 +7,7 @@ update_time: 2026-12-15T20:00:50.462480156Z
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题-Context类型与关系常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0002.md):Context类型与关系常见问题
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题-拉起浏览器应用常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0003.md):拉起浏览器应用常见问题
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题-PC端应用关闭拦截与回调处理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0004.md):PC端应用关闭拦截与回调处理常见问题
-- [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题-Emitter与EventHub事件通信机制常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0005.md):Emitter与EventHub事件通信机制常见问题
+- [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题-事件通信使用与订阅注册常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0005.md):事件通信使用与订阅注册常见问题
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题-字体设置与效果常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0006.md):字体设置与效果常见问题
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题-应用流转对账号有什么要求](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0007.md):应用流转对账号有什么要求
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题-UIAbility间数据传递方法常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0008.md):UIAbility间数据传递方法常见问题
@@ -207,7 +207,7 @@ update_time: 2026-12-15T20:00:50.462480156Z
 - [问题处理与运维-开发与测试问题-元服务开发-常见问题-元服务启动入口](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/atomic-faq-0010.md):元服务启动入口
 - [问题处理与运维-开发与测试问题-媒体开发-音频和视频-音频（Audio）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq.md):常见问题
 - [问题处理与运维-开发与测试问题-媒体开发-音频和视频-音频（Audio）-常见问题-音频播放与通话场景投播及路由常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0001.md):音频播放与通话场景投播及路由常见问题
-- [问题处理与运维-开发与测试问题-媒体开发-音频和视频-音频（Audio）-常见问题-音频播放功能实现常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0002.md):音频播放功能实现常见问题
+- [问题处理与运维-开发与测试问题-媒体开发-音频和视频-音频（Audio）-常见问题-音视频后台播放会话及长时任务问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0002.md):音视频后台播放会话及长时任务问题排查
 - [问题处理与运维-开发与测试问题-媒体开发-音频和视频-音频（Audio）-常见问题-音频录制配置、权限设备与数据流问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0003.md):音频录制配置、权限设备与数据流问题排查
 - [问题处理与运维-开发与测试问题-媒体开发-音频和视频-音频（Audio）-常见问题-AudioRenderer播放控制与跳转帧接口常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0004.md):AudioRenderer播放控制与跳转帧接口常见问题
 - [问题处理与运维-开发与测试问题-媒体开发-音频和视频-音频（Audio）-常见问题-手机设置静音，重启时开机动画有声音](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0005.md):手机设置静音，重启时开机动画有声音
@@ -3775,7 +3775,7 @@ update_time: 2026-12-15T20:00:50.462480156Z
 - [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq.md):常见问题
 - [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题-图片压缩常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0001.md):图片压缩常见问题
 - [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题-ArkUI图片数据转换与显示问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0002.md):ArkUI图片数据转换与显示问题排查
-- [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题-PixelMap图片处理与转换常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0003.md):PixelMap图片处理与转换常见问题
+- [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题-图片数据转换裁剪与黑白处理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0003.md):图片数据转换裁剪与黑白处理常见问题
 - [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题-如何读取相册中的图片](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0004.md):如何读取相册中的图片
 - [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-常见问题-图片压缩转换与Base64处理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0005.md):图片压缩转换与Base64处理常见问题
 - [问题处理与运维-开发与测试问题-媒体开发-拍照和图片-图片处理（Image）-故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-troubleshooting.md):故障排查
