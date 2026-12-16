@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-13T20:00:27.048804315Z
+update_time: 2026-12-15T20:00:27.992625888Z
 
 # Docs
 - [指南与API参考-指南-系统-调测调优-Performance Analysis Kit（性能分析服务）-事件订阅-使用HiAppEvent订阅事件-系统事件-24h功耗器件分解统计事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/24-hour-battery-usage-event.md):24h功耗器件分解统计事件
@@ -2570,6 +2570,7 @@ update_time: 2026-12-13T20:00:27.048804315Z
 - [指南与API参考-指南-媒体-Media Kit（媒体服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-kit.md):Media Kit（媒体服务）
 - [指南与API参考-指南-媒体-Media Kit（媒体服务）-媒体开发指导(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-kit-dev--arkts.md):媒体开发指导(ArkTS)
 - [指南与API参考-指南-媒体-Media Kit（媒体服务）-媒体开发指导(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-kit-dev--c.md):媒体开发指导(C/C++)
+- [指南与API参考-指南-媒体-Media Kit（媒体服务）-Media Kit常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-kit-frequently-asked-questions.md):Media Kit常见问题
 - [指南与API参考-指南-媒体-Media Kit（媒体服务）-Media Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-kit-intro.md):Media Kit简介
 - [指南与API参考-指南-媒体-Media Library Kit（媒体文件管理服务）-Media Library Kit常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-library-kit-frequently-asked-questions.md):Media Library Kit常见问题
 - [指南与API参考-指南-媒体-Media Kit（媒体服务）-媒体开发指导(ArkTS)-播放](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-playback-arkts.md):播放
@@ -3389,7 +3390,7 @@ update_time: 2026-12-13T20:00:27.048804315Z
 - [指南与API参考-指南-系统-硬件-Sensor Service Kit（传感器服务）-传感器-传感器开发概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/sensor-overview.md):传感器开发概述
 - [指南与API参考-指南-系统-硬件-Sensor Service Kit（传感器服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/sensor-service-kit.md):Sensor Service Kit（传感器服务）
 - [指南与API参考-指南-系统-硬件-Sensor Service Kit（传感器服务）-Sensor Service Kit开发简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/sensorservice-kit-intro.md):Sensor Service Kit开发简介
-- [指南与API参考-指南-系统-基础功能-Basic Services Kit（基础服务）-串口通信服务-开发串口通信服务-串口通信开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/serial-guidelines.md):串口通信开发指导
+- [指南与API参考-指南-系统-基础功能-Basic Services Kit（基础服务）-串口通信服务-开发串口通信服务-串口通信服务开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/serial-guidelines.md):串口通信服务开发指导
 - [指南与API参考-指南-应用框架-ArkTS（方舟编程语言）-ArkTS并发-并发线程间通信-线程间通信对象-线程间通信对象概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/serializable-overview.md):线程间通信对象概述
 - [指南与API参考-指南-系统-网络-Service Collaboration Kit（协同服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/service-collaboration-kit-guide.md):Service Collaboration Kit（协同服务）
 - [指南与API参考-指南-系统-基础功能-Service Support Kit（服务与支持）-检测设备硬件一致性](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/service-support-devicedetection.md):检测设备硬件一致性
@@ -3547,8 +3548,8 @@ update_time: 2026-12-13T20:00:27.048804315Z
 - [指南与API参考-指南-应用服务-AppGallery Kit（应用市场服务）-AppGallery Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-introduction.md):AppGallery Kit简介
 - [指南与API参考-指南-应用服务-AppGallery Kit（应用市场服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-kit-guide.md):AppGallery Kit（应用市场服务）
 - [指南与API参考-指南-应用服务-AppGallery Kit（应用市场服务）-产品特性按需分发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall.md):产品特性按需分发
-- [指南与API参考-指南-应用服务-AppGallery Kit（应用市场服务）-产品特性按需分发-产品特性按需分发(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall_arkts.md):产品特性按需分发(ArkTS)
-- [指南与API参考-指南-应用服务-AppGallery Kit（应用市场服务）-产品特性按需分发-产品特性按需分发(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall_c.md):产品特性按需分发(C/C++)
+- [指南与API参考-指南-应用服务-AppGallery Kit（应用市场服务）-产品特性按需分发-产品特性按需分发(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall-arkts.md):产品特性按需分发(ArkTS)
+- [指南与API参考-指南-应用服务-AppGallery Kit（应用市场服务）-产品特性按需分发-产品特性按需分发(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall-c.md):产品特性按需分发(C/C++)
 - [指南与API参考-指南-应用服务-AppGallery Kit（应用市场服务）-隐私管理服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-privacy.md):隐私管理服务
 - [指南与API参考-指南-应用服务-AppGallery Kit（应用市场服务）-应用市场推荐](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-productview.md):应用市场推荐
 - [指南与API参考-指南-应用服务-AppGallery Kit（应用市场服务）-应用市场更新功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-update.md):应用市场更新功能

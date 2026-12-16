@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-14T20:00:04.674371091Z
+update_time: 2026-12-15T20:00:04.844603973Z
 
 # Docs
 - [开发与测试-元服务开发-元服务指南-ArkTS开发元服务-元服务开发指导-经营履约能力开发-账号-开发准备-配置Client ID](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/account-atomic-client-id.md):配置Client ID
@@ -354,6 +354,7 @@ update_time: 2026-12-14T20:00:04.674371091Z
 - [开发与测试-元服务开发-元服务API参考-ASCF框架API参考-组件-基础内容-icon](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-icon.md):icon
 - [开发与测试-元服务开发-元服务API参考-ASCF框架API参考-组件-媒体组件-image](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-image.md):image
 - [开发与测试-元服务开发-元服务API参考-ASCF框架API参考-组件-表单组件-input](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-input.md):input
+- [开发与测试-元服务开发-元服务API参考-ASCF框架API参考-组件-表单组件-keyboard-accessory](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-keyboard-accessory.md):keyboard-accessory
 - [开发与测试-元服务开发-元服务API参考-ASCF框架API参考-组件-表单组件-label](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-label.md):label
 - [开发与测试-元服务开发-元服务API参考-ASCF框架API参考-组件-地图-map](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-map.md):map
 - [开发与测试-元服务开发-元服务API参考-ASCF框架API参考-组件-地图](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-map-components.md):地图

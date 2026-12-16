@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-13T20:01:33.322261876Z
+update_time: 2026-12-15T20:01:34.118765663Z
 
 # Docs
 - [指南与API参考-API参考-系统-安全-Online Authentication Kit（在线认证服务）-C API-结构体-AuthenticationExtensionsClientOutputs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_authentication_extensions_client_outputs.md):AuthenticationExtensionsClientOutputs
@@ -181,7 +181,7 @@ update_time: 2026-12-13T20:01:33.322261876Z
 - [指南与API参考-API参考-系统-基础功能-Basic Services Kit（基础服务）-ArkTS API-账号管理-系统账号特权列表](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/appendix-osaccount-authorization-privileges.md):系统账号特权列表
 - [指南与API参考-API参考-标准库-附录](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/appendixes.md):附录
 - [指南与API参考-API参考-应用服务-AppGallery Kit（应用市场服务）-ArkTS API-appInfoManager（应用元数据管理服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/appgallery-appinfomanager.md):appInfoManager（应用元数据管理服务）
-- [指南与API参考-API参考-应用服务-AppGallery Kit（应用市场服务）-C API-头文件-module_install_v2.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/appgallery-c-module_install_v2.md):module_install_v2.h
+- [指南与API参考-API参考-应用服务-AppGallery Kit（应用市场服务）-C API-头文件-module_install_v2.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/appgallery-c-module-install-v2.md):module_install_v2.h
 - [指南与API参考-API参考-应用服务-AppGallery Kit（应用市场服务）-ArkTS API-commentManager（应用评论服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/appgallery-commentmanager.md):commentManager（应用评论服务）
 - [指南与API参考-API参考-应用服务-App Linking Kit（应用链接服务）-ArkTS API](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/applinking-arkts-api.md):ArkTS API
 - [指南与API参考-API参考-应用服务-App Linking Kit（应用链接服务）-ArkTS API-deferredLink (延迟链接能力)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/applinking-deferredlink-api.md):deferredLink (延迟链接能力)
@@ -4395,7 +4395,7 @@ update_time: 2026-12-13T20:01:33.322261876Z
 - [指南与API参考-API参考-应用服务-AppGallery Kit（应用市场服务）-C API](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-c.md):C API
 - [指南与API参考-API参考-应用服务-AppGallery Kit（应用市场服务）-C API-头文件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-c-h.md):头文件
 - [指南与API参考-API参考-应用服务-AppGallery Kit（应用市场服务）-C API-模块](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-c-module.md):模块
-- [指南与API参考-API参考-应用服务-AppGallery Kit（应用市场服务）-C API-头文件-module_install.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-c-module_install.md):module_install.h
+- [指南与API参考-API参考-应用服务-AppGallery Kit（应用市场服务）-C API-头文件-module_install.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-c-module-install.md):module_install.h
 - [指南与API参考-API参考-应用服务-AppGallery Kit（应用市场服务）-C API-模块-ModuleInstall](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-c-moduleinstall.md):ModuleInstall
 - [指南与API参考-API参考-应用服务-AppGallery Kit（应用市场服务）-ArkTS API-moduleInstallManager (产品特性按需分发)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-moduleinstallmanager.md):moduleInstallManager (产品特性按需分发)
 - [指南与API参考-API参考-应用服务-AppGallery Kit（应用市场服务）-ArkTS API-privacyManager（隐私管理服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-privacymanager.md):privacyManager（隐私管理服务）
