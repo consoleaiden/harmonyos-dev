@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-17T20:01:40.733964300Z
+update_time: 2026-12-18T20:01:40.957959210Z
 
 # Docs
 - [最佳实践-场景化开发-行业场景解决方案-影音娱乐-水印添加](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-add-watermark.md):水印添加
@@ -21,8 +21,8 @@ update_time: 2026-12-17T20:01:40.733964300Z
 - [最佳实践-场景化开发-行业场景解决方案-影音娱乐-K歌解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-karaoke-singing.md):K歌解决方案
 - [最佳实践-场景化开发-行业场景解决方案-影音娱乐-视频类应用横竖屏切换](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-landscape-and-portrait-development.md):视频类应用横竖屏切换
 - [最佳实践-场景化开发-行业场景解决方案-出行导航-锁屏沉浸实况窗](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-lock-screen-immersive-live-window.md):锁屏沉浸实况窗
+- [最佳实践-场景化开发-行业场景解决方案-新闻阅读-首页信息流体验优化](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-news-homepage.md):首页信息流体验优化
 - [最佳实践-场景化开发-行业场景解决方案-新闻阅读](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-news-reading.md):新闻阅读
-- [最佳实践-场景化开发-行业场景解决方案-新闻阅读-首页信息流体验优化](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-news_homepage.md):首页信息流体验优化
 - [最佳实践-场景化开发-行业场景解决方案-拍摄美化](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-photography-enhancement.md):拍摄美化
 - [最佳实践-场景化开发-行业场景解决方案-影音娱乐-图片预览器](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-picture-preview.md):图片预览器
 - [最佳实践-场景化开发-行业场景解决方案-拍摄美化-基于PixelMap与Canvas实现图片编辑](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-pixelmap-canvas-image-editing.md):基于PixelMap与Canvas实现图片编辑

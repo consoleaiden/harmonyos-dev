@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-17T20:01:05.883054466Z
+update_time: 2026-12-18T20:01:06.552810144Z
 
 # Docs
 - [行业解决方案-行业分类-公共关键技术方案-关键场景示例-应用间跳转解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/appjump-0000002791352650.md):应用间跳转解决方案
@@ -59,7 +59,7 @@ update_time: 2026-12-17T20:01:05.883054466Z
 - [行业解决方案-行业分类-汽车类行业解决方案-关键场景示例-附近地点查询与导航定位](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/nearby_gas_station-0000002342199206.md):附近地点查询与导航定位
 - [行业解决方案-行业分类-购物比价类行业解决方案-关键场景示例-新订单揽收语音播报解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/neworderspeaker-0000002719079580.md):新订单揽收语音播报解决方案
 - [行业解决方案-行业分类-实用工具类行业解决方案-关键场景示例-读写NFC标签解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/nfc_read_write-0000002299096544.md):读写NFC标签解决方案
-- [行业解决方案-行业分类-商务类行业解决方案-关键场景示例-企业办公VPN场景解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/officenetwork-0000002795541942.md):企业办公VPN场景解决方案
+- [行业解决方案-行业分类-商务类行业解决方案-关键场景示例-企业办公VPN](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/officenetwork-0000002795541942.md):企业办公VPN
 - [行业解决方案-行业分类-影音娱乐类行业解决方案-关键场景示例-视频弹幕](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/ohosdanmudemo-0000002758359425.md):视频弹幕
 - [行业解决方案-行业分类-商务类行业解决方案-关键场景示例-云端文档](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/online_sheet-0000002749548487.md):云端文档
 - [行业解决方案-行业分类-实用工具类行业解决方案-关键场景示例-多文件存储目录预加载解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/panpreload-0000002793146788.md):多文件存储目录预加载解决方案

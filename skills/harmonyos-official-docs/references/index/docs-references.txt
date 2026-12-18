@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-16T20:01:34.902743010Z
+update_time: 2026-12-18T20:01:34.729968698Z
 
 # Docs
 - [指南与API参考-API参考-系统-安全-Online Authentication Kit（在线认证服务）-C API-结构体-AuthenticationExtensionsClientOutputs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_authentication_extensions_client_outputs.md):AuthenticationExtensionsClientOutputs
@@ -2600,6 +2600,7 @@ update_time: 2026-12-16T20:01:34.902743010Z
 - [指南与API参考-API参考-媒体-Camera Kit（相机服务）-错误码-Camera错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-camera.md):Camera错误码
 - [指南与API参考-API参考-应用框架-ArkUI（方舟UI框架）-错误码-UI界面-Canvas组件错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-canvas.md):Canvas组件错误码
 - [指南与API参考-API参考-系统-硬件-Car Kit（车服务）-ArkTS API-ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-car.md):ArkTS API错误码
+- [指南与API参考-API参考-系统-硬件-Multimodal Awareness Kit（多模态融合感知服务）-错误码-车辆感知错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-carawareness.md):车辆感知错误码
 - [指南与API参考-API参考-系统-安全-Device Certificate Kit（设备证书服务）-错误码-证书错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-cert.md):证书错误码
 - [指南与API参考-API参考-系统-安全-Device Certificate Kit（设备证书服务）-错误码-证书管理错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-certmanager.md):证书管理错误码
 - [指南与API参考-API参考-系统-安全-Device Certificate Kit（设备证书服务）-错误码-证书管理对话框错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-certmanagerdialog.md):证书管理对话框错误码
@@ -3143,6 +3144,7 @@ update_time: 2026-12-16T20:01:34.902743010Z
 - [指南与API参考-API参考-应用服务-Ads Kit（广告服务）-ArkTS组件-@ohos.advertising.AutoAdComponent (轮播广告展示组件)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-autoadcomponent.md):@ohos.advertising.AutoAdComponent (轮播广告展示组件)
 - [指南与API参考-API参考-媒体-AVSession Kit（音视频播控服务）-ArkTS API-@ohos.multimedia.avCastPickerParam (投播组件参数)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-avcastpickerparam.md):@ohos.multimedia.avCastPickerParam (投播组件参数)
 - [指南与API参考-API参考-媒体-AVSession Kit（音视频播控服务）-ArkTS API-@ohos.multimedia.avsession (媒体会话管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-avsession.md):@ohos.multimedia.avsession (媒体会话管理)
+- [指南与API参考-API参考-系统-硬件-Multimodal Awareness Kit（多模态融合感知服务）-ArkTS API-@ohos.multimodalAwareness.carAwareness (车辆感知)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-carawareness.md):@ohos.multimodalAwareness.carAwareness (车辆感知)
 - [指南与API参考-API参考-系统-硬件-Multimodal Awareness Kit（多模态融合感知服务）-ArkTS API-@ohos.multimodalAwareness.deviceStatus (设备状态感知)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-devicestatus.md):@ohos.multimodalAwareness.deviceStatus (设备状态感知)
 - [指南与API参考-API参考-系统-硬件-Multimodal Awareness Kit（多模态融合感知服务）-ArkTS API-@ohos.multimodalAwareness.metadataBinding (元数据绑定)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-metadatabinding.md):@ohos.multimodalAwareness.metadataBinding (元数据绑定)
 - [指南与API参考-API参考-系统-硬件-Multimodal Awareness Kit（多模态融合感知服务）-ArkTS API-@ohos.multimodalAwareness.motion (动作感知能力)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-motion.md):@ohos.multimodalAwareness.motion (动作感知能力)

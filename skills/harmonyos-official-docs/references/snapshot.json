@@ -1,7 +1,7 @@
 {
-  "snapshot_date": "2026-12-17",
+  "snapshot_date": "2026-12-18",
   "staleness_days": 30,
-  "total_docs": 20319,
+  "total_docs": 20321,
   "collections": 25,
   "source": "https://developer.huawei.com/config/llms.txt",
   "mcp_endpoint": "https://connect-api.cloud.huawei.com/api/developerknowledge/mcp",
@@ -10,7 +10,7 @@
     {
       "collection": "docs-advanced-features",
       "docs": 43,
-      "source_update": "2026-12-17"
+      "source_update": "2026-12-18"
     },
     {
       "collection": "docs-app-quality",
@@ -20,7 +20,7 @@
     {
       "collection": "docs-app-security",
       "docs": 4,
-      "source_update": "2026-12-17"
+      "source_update": "2026-12-18"
     },
     {
       "collection": "docs-architecture",
@@ -30,7 +30,7 @@
     {
       "collection": "docs-atomic-service",
       "docs": 569,
-      "source_update": "2026-12-17"
+      "source_update": "2026-12-18"
     },
     {
       "collection": "docs-capabilities",
@@ -50,12 +50,12 @@
     {
       "collection": "docs-deveco-studio",
       "docs": 1285,
-      "source_update": "2026-12-16"
+      "source_update": "2026-12-18"
     },
     {
       "collection": "docs-distribution",
       "docs": 342,
-      "source_update": "2026-12-17"
+      "source_update": "2026-12-18"
     },
     {
       "collection": "docs-engineering-tools",
@@ -65,7 +65,7 @@
     {
       "collection": "docs-feature-dev",
       "docs": 48,
-      "source_update": "2026-12-17"
+      "source_update": "2026-12-18"
     },
     {
       "collection": "docs-games",
@@ -80,7 +80,7 @@
     {
       "collection": "docs-industry-solutions",
       "docs": 110,
-      "source_update": "2026-12-17"
+      "source_update": "2026-12-18"
     },
     {
       "collection": "docs-multi-device",
@@ -94,28 +94,28 @@
     },
     {
       "collection": "docs-references",
-      "docs": 4861,
-      "source_update": "2026-12-16"
+      "docs": 4863,
+      "source_update": "2026-12-18"
     },
     {
       "collection": "docs-release-notes",
       "docs": 1332,
-      "source_update": "2026-12-17"
+      "source_update": "2026-12-18"
     },
     {
       "collection": "docs-scenario",
       "docs": 35,
-      "source_update": "2026-12-17"
+      "source_update": "2026-12-18"
     },
     {
       "collection": "docs-submission",
       "docs": 308,
-      "source_update": "2026-12-17"
+      "source_update": "2026-12-18"
     },
     {
       "collection": "docs-testing",
       "docs": 61,
-      "source_update": "2026-12-16"
+      "source_update": "2026-12-18"
     },
     {
       "collection": "docs-tools-faq",
