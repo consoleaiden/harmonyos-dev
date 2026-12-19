@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-16T20:00:27.990572533Z
+update_time: 2026-12-18T20:00:27.591033261Z
 
 # Docs
 - [指南与API参考-指南-系统-调测调优-Performance Analysis Kit（性能分析服务）-事件订阅-使用HiAppEvent订阅事件-系统事件-24h功耗器件分解统计事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/24-hour-battery-usage-event.md):24h功耗器件分解统计事件
@@ -1075,6 +1075,8 @@ update_time: 2026-12-16T20:00:27.990572533Z
 - [指南与API参考-指南-系统-硬件-Car Kit（车服务）-开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-preparations.md):开发准备
 - [指南与API参考-指南-系统-硬件-Car Kit（车服务）-超级桌面应用接入分布式相机](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-superlauncher-camera-distributed.md):超级桌面应用接入分布式相机
 - [指南与API参考-指南-系统-硬件-Car Kit（车服务）-实现车机导航流转-下车步行导航流转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/car-walk-navi-hop.md):下车步行导航流转
+- [指南与API参考-指南-系统-硬件-Multimodal Awareness Kit（多模态融合感知服务）-车辆感知开发指导-车辆感知个人数据处理说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/carawareness-description-of-personal-data.md):车辆感知个人数据处理说明
+- [指南与API参考-指南-系统-硬件-Multimodal Awareness Kit（多模态融合感知服务）-车辆感知开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/carawareness-guidelines.md):车辆感知开发指导
 - [指南与API参考-指南-系统-调测调优-调试命令-cem工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cem-tool.md):cem工具
 - [指南与API参考-指南-系统-安全-Device Certificate Kit（设备证书服务）-证书算法库框架](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/certificate-framework.md):证书算法库框架
 - [指南与API参考-指南-系统-安全-Device Certificate Kit（设备证书服务）-证书算法库框架-证书算法库框架概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/certificate-framework-overview.md):证书算法库框架概述

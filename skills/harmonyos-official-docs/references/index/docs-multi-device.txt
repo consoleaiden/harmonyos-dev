@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-17T20:01:06.218078669Z
+update_time: 2026-12-18T20:01:06.884017821Z
 
 # Docs
 - [最佳实践-多设备开发-多设备体验进阶-手机](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-cell-phone.md):手机
@@ -38,11 +38,11 @@ update_time: 2026-12-17T20:01:06.218078669Z
 - [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-多设备窗口形态-窗口方向](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-direction.md):窗口方向
 - [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-多设备窗口形态-窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive.md):窗口沉浸式
 - [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-多设备窗口形态-窗口模式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode.md):窗口模式
+- [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-多设备界面开发案例-多设备游戏界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-game.md):多设备游戏界面
 - [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-多设备交互-多设备交互](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction.md):多设备交互
 - [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-多设备界面开发案例-多设备移动支付界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-mobile-payment.md):多设备移动支付界面
 - [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-多设备界面开发案例-多设备音乐界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-music-app-overview.md):多设备音乐界面
 - [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-多设备界面开发案例-多设备设置界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-settings-application-page.md):多设备设置界面
-- [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-多设备界面开发案例-多设备游戏界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi_game.md):多设备游戏界面
 - [最佳实践-多设备开发-多设备体验进阶-平板-平板应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-pad-guide.md):平板应用开发
 - [最佳实践-多设备开发-多设备体验进阶-电脑](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-pc.md):电脑
 - [最佳实践-多设备开发-多设备体验进阶-电脑-电脑应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-pc-guide.md):电脑应用开发

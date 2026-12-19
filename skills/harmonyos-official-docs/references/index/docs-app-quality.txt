@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-17T20:00:01.317758022Z
+update_time: 2026-12-18T20:00:01.486751422Z
 
 # Docs
 - [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃类问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-app-crash-in-develop.md):应用崩溃类问题分析
@@ -76,6 +76,7 @@ update_time: 2026-12-17T20:00:01.317758022Z
 - [最佳实践-应用质量-稳定性-稳定性检测-开发态稳定性检测-资源泄漏类问题检测-内存泄漏类问题检测方法-内存泄漏类问题检测方法概述](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-mem-leak-detection-overview.md):内存泄漏类问题检测方法概述
 - [最佳实践-应用质量-性能-性能分析-分析内存占用问题-内存基础知识](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-memory-basic-knowledge.md):内存基础知识
 - [最佳实践-应用质量-性能-性能场景优化案例-资源与存储优化-应用内存占用优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-memory-optimization.md):应用内存占用优化
+- [最佳实践-应用质量-性能-性能场景优化案例-资源与存储优化-应用按需加载方案](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-modules-on-demand-loading.md):应用按需加载方案
 - [最佳实践-应用质量-功耗-应用功耗优化-前台任务低功耗-前台资源合理使用-音乐播放场景低功耗规则](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-music-playback-scenarios.md):音乐播放场景低功耗规则
 - [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-资源泄漏类问题分析-开发态快速定位Native泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-native-leak-in-develop.md):开发态快速定位Native泄漏
 - [最佳实践-应用质量-稳定性-稳定性分析-运维态稳定性分析-资源泄漏类问题分析-运维态高效处理Native泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-native-leak-in-operation.md):运维态高效处理Native泄漏
