@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-18T20:01:44.892554629Z
+update_time: 2026-12-19T20:01:42.762348756Z
 
 # Docs
 - [问题处理与运维-工具问题-DevEco Studio-应用调试-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq.md):常见问题
