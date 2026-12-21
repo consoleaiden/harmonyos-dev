@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-19T20:01:42.762348756Z
+update_time: 2026-12-21T20:01:49.166975385Z
 
 # Docs
 - [问题处理与运维-工具问题-DevEco Studio-应用调试-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq.md):常见问题
@@ -17,8 +17,12 @@ update_time: 2026-12-19T20:01:42.762348756Z
 - [问题处理与运维-工具问题-DevEco Studio-应用调试-常见问题-真机设备识别常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0012.md):真机设备识别常见问题
 - [问题处理与运维-工具问题-DevEco Studio-应用调试-常见问题-HDC调试端口占用问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0013.md):HDC调试端口占用问题排查
 - [问题处理与运维-工具问题-DevEco Studio-应用调试-常见问题-DevEco Studio安装HAP报错FileTransfer Failed问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0014.md):DevEco Studio安装HAP报错FileTransfer Failed问题排查
+- [问题处理与运维-工具问题-DevEco Studio-应用调试-常见问题-云真机调试黑屏及告警问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0015.md):云真机调试黑屏及告警问题排查
+- [问题处理与运维-工具问题-DevEco Studio-应用调试-常见问题-Hypium中，如何判断当前屏幕为横屏或竖屏](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0016.md):Hypium中，如何判断当前屏幕为横屏或竖屏
+- [问题处理与运维-工具问题-DevEco Studio-应用调试-常见问题-如何搭建远程真机平台](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0017.md):如何搭建远程真机平台
 - [问题处理与运维-工具问题-DevEco Studio-应用调试-故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-troubleshooting.md):故障排查
 - [问题处理与运维-工具问题-DevEco Studio-应用调试-故障排查-真机安装HAP包失败故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-troubleshooting-0001.md):真机安装HAP包失败故障排查
+- [问题处理与运维-工具问题-DevEco Studio-应用调试-故障排查-OpenHarmony应用调试与运行报错故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-troubleshooting-0003.md):OpenHarmony应用调试与运行报错故障排查
 - [问题处理与运维-工具问题-DevEco Studio-应用运行-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-running-faq.md):常见问题
 - [问题处理与运维-工具问题-DevEco Studio-应用运行-常见问题-Windows x86模拟器三方C/C++库使用限制](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-running-faq-0001.md):Windows x86模拟器三方C/C++库使用限制
 - [问题处理与运维-工具问题-DevEco Studio-应用运行-常见问题-模拟器运行内存配置常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-running-faq-0002.md):模拟器运行内存配置常见问题
@@ -29,6 +33,8 @@ update_time: 2026-12-19T20:01:42.762348756Z
 - [问题处理与运维-工具问题-DevEco Studio-AI辅助编程-常见问题-应用UI生成插件解压APK文件报错问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/codegenie-faq-0001.md):应用UI生成插件解压APK文件报错问题排查
 - [问题处理与运维-工具问题-DevEco Studio-代码编辑-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/coding-faq.md):常见问题
 - [问题处理与运维-工具问题-DevEco Studio-代码编辑-常见问题-DevEco Studio代码编辑功能失效问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/coding-faq-0001.md):DevEco Studio代码编辑功能失效问题排查
+- [问题处理与运维-工具问题-DevEco Studio-命令行工具-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/command-line-tool-faq.md):常见问题
+- [问题处理与运维-工具问题-DevEco Studio-命令行工具-常见问题-OHPM依赖安装异常与使用常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/command-line-tool-faq-0001.md):OHPM依赖安装异常与使用常见问题
 - [问题处理与运维-工具问题-DevEco Studio-编译构建-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq.md):常见问题
 - [问题处理与运维-工具问题-DevEco Studio-编译构建-常见问题-App加固与代码混淆配置常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq-0001.md):App加固与代码混淆配置常见问题
 - [问题处理与运维-工具问题-DevEco Studio-编译构建-常见问题-HAR包编译脚本编写常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq-0002.md):HAR包编译脚本编写常见问题
@@ -63,8 +69,12 @@ update_time: 2026-12-19T20:01:42.762348756Z
 - [问题处理与运维-工具问题-DevEco Studio-编译构建-常见问题-HAP/HAR/HSP包编译常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq-0032.md):HAP/HAR/HSP包编译常见问题
 - [问题处理与运维-工具问题-DevEco Studio-编译构建-常见问题-构建任务与文件冲突报错](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq-0033.md):构建任务与文件冲突报错
 - [问题处理与运维-工具问题-DevEco Studio-编译构建-常见问题-如何解决编译报错“ Error: 'icon' value `$media:icons` invalid value.”的问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq-0034.md):如何解决编译报错“ Error: 'icon' value `$media:icons` invalid value.”的问题
+- [问题处理与运维-工具问题-DevEco Studio-编译构建-常见问题-HAP安装与元服务缓存清理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq-0035.md):HAP安装与元服务缓存清理常见问题
 - [问题处理与运维-工具问题-DevEco Studio-编译构建-故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-troubleshooting.md):故障排查
 - [问题处理与运维-工具问题-DevEco Studio-编译构建-故障排查-编译报错00308002问题汇总](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-troubleshooting-0001.md):编译报错00308002问题汇总
+- [问题处理与运维-工具问题-DevEco Studio-编译构建-故障排查-HAR构建打包与多环境问题排查与解决](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-troubleshooting-0002.md):HAR构建打包与多环境问题排查与解决
+- [问题处理与运维-工具问题-DevEco Studio-编译构建-故障排查-打包App报错：input module vendor is different](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-troubleshooting-0003.md):打包App报错：input module vendor is different
+- [问题处理与运维-工具问题-DevEco Studio-编译构建-故障排查-通过命令行获取profile文件中的bundleName信息失败怎么办](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-troubleshooting-0004.md):通过命令行获取profile文件中的bundleName信息失败怎么办
 - [问题处理与运维-工具问题-DevEco Studio-ArkTS语言-方舟编程语言（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/deveco-studio-arkts-faqs.md):方舟编程语言（ArkTS）
 - [问题处理与运维-工具问题-DevEco Testing-常见问题-DevEco Testing模拟器支持情况常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/deveco-testing-faq-0001.md):DevEco Testing模拟器支持情况常见问题
 - [问题处理与运维-工具问题-DevEco Testing-常见问题-DevEco Testing设备识别问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/deveco-testing-faq-0002.md):DevEco Testing设备识别问题排查
@@ -78,6 +88,8 @@ update_time: 2026-12-19T20:01:42.762348756Z
 - [问题处理与运维-工具问题-DevEco Studio-环境准备-常见问题-ohpm命令行使用与环境变量配置常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq-0008.md):ohpm命令行使用与环境变量配置常见问题
 - [问题处理与运维-工具问题-DevEco Studio-环境准备-常见问题-DevEco Studio启动问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq-0009.md):DevEco Studio启动问题排查
 - [问题处理与运维-工具问题-DevEco Studio-环境准备-常见问题-DevEco Studio环境配置常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq-0010.md):DevEco Studio环境配置常见问题
+- [问题处理与运维-工具问题-DevEco Studio-环境准备-常见问题-DevEco Studio无法登录成功](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq-0011.md):DevEco Studio无法登录成功
+- [问题处理与运维-工具问题-DevEco Studio-环境准备-常见问题-DevEco Studio快捷键配置与使用常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq-0012.md):DevEco Studio快捷键配置与使用常见问题
 - [问题处理与运维-工具问题-DevEco Studio-ArkTS语言](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/faq-arkts.md):ArkTS语言
 - [问题处理与运维-工具问题-DevEco Studio-模拟器](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/faq-simulator.md):模拟器
 - [问题处理与运维-工具问题-DevEco Studio-应用调试](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/faqs-app-debugging.md):应用调试
@@ -624,3 +636,6 @@ update_time: 2026-12-19T20:01:42.762348756Z
 - [问题处理与运维-工具问题-DevEco Studio-签名服务-故障排查-手动签名失败问题排查与解决](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/signature-service-troubleshooting-0002.md):手动签名失败问题排查与解决
 - [问题处理与运维-工具问题-DevEco Studio-模拟器-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/simulator-faq.md):常见问题
 - [问题处理与运维-工具问题-DevEco Studio-模拟器-常见问题-模拟器真机预览器调试差异常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/simulator-faq-0001.md):模拟器真机预览器调试差异常见问题
+- [问题处理与运维-工具问题-DevEco Studio-模拟器-常见问题-工程配置与API版本不匹配报错常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/simulator-faq-0002.md):工程配置与API版本不匹配报错常见问题
+- [问题处理与运维-工具问题-DevEco Studio-模拟器-故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/simulator-troubleshooting.md):故障排查
+- [问题处理与运维-工具问题-DevEco Studio-模拟器-故障排查-模拟器无法连接网络问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/simulator-troubleshooting-0001.md):模拟器无法连接网络问题定位

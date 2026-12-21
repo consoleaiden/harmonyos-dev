@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-19T20:00:57.177285226Z
+update_time: 2026-12-21T20:01:02.852583735Z
 
 # Docs
 - [最佳实践-功能开发-图形-空包](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/441.md):空包

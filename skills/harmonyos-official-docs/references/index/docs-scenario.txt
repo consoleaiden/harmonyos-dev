@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-19T20:01:39.061093361Z
+update_time: 2026-12-21T20:01:45.014245701Z
 
 # Docs
 - [最佳实践-场景化开发-行业场景解决方案-影音娱乐-水印添加](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-add-watermark.md):水印添加
