@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-21T20:00:01.419285156Z
+update_time: 2026-12-22T20:00:01.356620643Z
 
 # Docs
 - [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃类问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-app-crash-in-develop.md):应用崩溃类问题分析

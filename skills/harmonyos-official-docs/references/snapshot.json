@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-21",
+  "snapshot_date": "2026-12-22",
   "staleness_days": 30,
   "total_docs": 20724,
   "collections": 25,
@@ -15,7 +15,7 @@
     {
       "collection": "docs-app-quality",
       "docs": 276,
-      "source_update": "2026-12-21"
+      "source_update": "2026-12-22"
     },
     {
       "collection": "docs-app-security",
@@ -40,7 +40,7 @@
     {
       "collection": "docs-celia",
       "docs": 225,
-      "source_update": "2026-12-21"
+      "source_update": "2026-12-22"
     },
     {
       "collection": "docs-dev-faq",
@@ -50,12 +50,12 @@
     {
       "collection": "docs-deveco-studio",
       "docs": 1285,
-      "source_update": "2026-12-21"
+      "source_update": "2026-12-22"
     },
     {
       "collection": "docs-distribution",
       "docs": 342,
-      "source_update": "2026-12-21"
+      "source_update": "2026-12-22"
     },
     {
       "collection": "docs-engineering-tools",
@@ -65,7 +65,7 @@
     {
       "collection": "docs-feature-dev",
       "docs": 48,
-      "source_update": "2026-12-21"
+      "source_update": "2026-12-22"
     },
     {
       "collection": "docs-games",
@@ -75,7 +75,7 @@
     {
       "collection": "docs-getting-started",
       "docs": 201,
-      "source_update": "2026-12-20"
+      "source_update": "2026-12-21"
     },
     {
       "collection": "docs-industry-solutions",
@@ -90,7 +90,7 @@
     {
       "collection": "docs-operations",
       "docs": 288,
-      "source_update": "2026-12-19"
+      "source_update": "2026-12-21"
     },
     {
       "collection": "docs-references",
@@ -100,12 +100,12 @@
     {
       "collection": "docs-release-notes",
       "docs": 1332,
-      "source_update": "2026-12-21"
+      "source_update": "2026-12-22"
     },
     {
       "collection": "docs-scenario",
       "docs": 35,
-      "source_update": "2026-12-21"
+      "source_update": "2026-12-22"
     },
     {
       "collection": "docs-submission",
