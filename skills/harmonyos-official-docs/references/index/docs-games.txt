@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-21T20:01:09.293607137Z
+update_time: 2026-12-23T20:01:06.678247695Z
 
 # Docs
 - [开发与测试-游戏开发-游戏指南-HarmonyOS APP游戏专区-集成华为服务-多人联机-联机对战-HarmonyOS 开发者中心准备](https://developer.huawei.com/consumer/cn/doc/doccenter-games/agc-console-0000002361510556.md):HarmonyOS 开发者中心准备
@@ -925,6 +925,7 @@ update_time: 2026-12-21T20:01:09.293607137Z
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-打包测试-测试快游戏](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-runtime-test-0000002317894896.md):测试快游戏
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏服务接入指导](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-service-access-0000002784906911.md):快游戏服务接入指导
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏服务接入指导-社交互动](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-social-interaction-0000002784987083.md):社交互动
+- [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏服务接入指导-基础能力-启动优化](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-start-optimization-0000002791206156.md):启动优化
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏服务接入指导-基础能力-分包加载](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-subpackage-0000002317894828.md):分包加载
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-技术支持](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-support-0000002482746056.md):技术支持
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏开发者工具-发布-打包正式版本](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-build-formal-0000002317894976.md):打包正式版本
@@ -933,6 +934,7 @@ update_time: 2026-12-21T20:01:09.293607137Z
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏开发者工具-工具下载](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-download-0000002351893589.md):工具下载
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏开发者工具-项目向导](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-guide-0000002351933785.md):项目向导
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏开发者工具-生成睫毛图](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-icon-generation-0000002624643579.md):生成睫毛图
+- [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏开发者工具-调试与分析-画面调试](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-image-adjustment-0000002798589416.md):画面调试
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏开发者工具-简介](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-introduction-0000002317894812.md):简介
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏开发者工具-项目向导-打开项目](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-open-0000002317894968.md):打开项目
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏开发者工具-调试与分析-性能分析](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-performance-analysis-0000002513339582.md):性能分析
