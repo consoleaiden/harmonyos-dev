@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-23T20:01:42.896847657Z
+update_time: 2026-12-24T20:01:41.938737063Z
 
 # Docs
 - [版本说明-HarmonyOS版本-更多版本-26.0.0](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/2600.md):26.0.0
