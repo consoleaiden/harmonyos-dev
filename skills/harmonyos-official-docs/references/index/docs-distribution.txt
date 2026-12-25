@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-24T20:00:59.532602648Z
+update_time: 2026-12-25T20:00:59.346493932Z
 
 # Docs
 - [上架分发与运营-分发-应用市场-应用分类-鸿蒙元服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/ability-1.md):鸿蒙元服务
@@ -130,6 +130,7 @@ update_time: 2026-12-24T20:00:59.532602648Z
 - [上架分发与运营-分发-游戏中心-游戏测试](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-test-app-0000002792227127.md):游戏测试
 - [上架分发与运营-分发-游戏中心-游戏运营-用户运营](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-user-operation-app-0000002630049358.md):用户运营
 - [上架分发与运营-分发-游戏中心-游戏运营-圈子运营-攻略站](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-walkthrough-0000002630049380.md):攻略站
+- [上架分发与运营-分发-游戏中心-附录-HarmonyOS游戏运营违规行为及处罚措施](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-penalty-measures-0000002816042412.md):HarmonyOS游戏运营违规行为及处罚措施
 - [上架分发与运营-分发-游戏中心-游戏维护-下架应用](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-remove-0000002660208655.md):下架应用
 - [上架分发与运营-分发-游戏中心-游戏维护-回退版本](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-rollback-0000002629889472.md):回退版本
 - [上架分发与运营-分发-游戏中心-游戏维护-分阶段发布（仅支持应用市场）](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-stage-releasing-0000002660168713.md):分阶段发布（仅支持应用市场）

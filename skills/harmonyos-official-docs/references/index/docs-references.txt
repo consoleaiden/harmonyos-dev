@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-24T20:01:35.574497021Z
+update_time: 2026-12-25T20:01:34.922648084Z
 
 # Docs
 - [指南与API参考-API参考-系统-安全-Online Authentication Kit（在线认证服务）-C API-结构体-AuthenticationExtensionsClientOutputs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_authentication_extensions_client_outputs.md):AuthenticationExtensionsClientOutputs

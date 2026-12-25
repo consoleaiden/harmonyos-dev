@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-23T20:00:27.098874495Z
+update_time: 2026-12-25T20:00:26.726534795Z
 
 # Docs
 - [指南与API参考-指南-系统-调测调优-Performance Analysis Kit（性能分析服务）-事件订阅-使用HiAppEvent订阅事件-系统事件-24h功耗器件分解统计事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/24-hour-battery-usage-event.md):24h功耗器件分解统计事件
@@ -4132,7 +4132,6 @@ update_time: 2026-12-23T20:00:27.098874495Z
 - [指南与API参考-指南-应用框架-ArkUI（方舟UI框架）-窗口管理-其他开发场景-设置窗口动效 (ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-animation.md):设置窗口动效 (ArkTS)
 - [指南与API参考-指南-应用框架-ArkUI（方舟UI框架）-窗口管理-其他开发场景-控制窗口外观 (ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-appearance.md):控制窗口外观 (ArkTS)
 - [指南与API参考-指南-应用框架-ArkUI（方舟UI框架）-窗口管理-窗口基础能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-basic-capabilities.md):窗口基础能力
-- [指南与API参考-指南-应用框架-ArkUI（方舟UI框架）-窗口管理-ohos-window CLI工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-cli.md):ohos-window CLI工具
 - [指南与API参考-指南-应用框架-ArkUI（方舟UI框架）-窗口管理-窗口元数据配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-config-m.md):窗口元数据配置
 - [指南与API参考-指南-应用框架-ArkUI（方舟UI框架）-窗口管理-窗口开发常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-faqs.md):窗口开发常见问题
 - [指南与API参考-指南-应用框架-ArkUI（方舟UI框架）-窗口管理-窗口基础能力-窗口焦点](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-focus-guide.md):窗口焦点

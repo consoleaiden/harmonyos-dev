@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-23T20:00:52.746005740Z
+update_time: 2026-12-25T20:00:51.875141611Z
 
 # Docs
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq.md):常见问题
@@ -29,7 +29,7 @@ update_time: 2026-12-23T20:00:52.746005740Z
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题-包信息、已安装应用与MDM权限常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0024.md):包信息、已安装应用与MDM权限常见问题
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题-生产和调试签名的appIdentifier/fingerprint是否相同](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0025.md):生产和调试签名的appIdentifier/fingerprint是否相同
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting.md):故障排查
-- [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-故障排查-UIAbility生命周期与启动问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0001.md):UIAbility生命周期与启动问题定位
+- [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-故障排查-UIAbility启动退出问题排查与解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0001.md):UIAbility启动退出问题排查与解决
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-故障排查-应用图标名称显示异常问题排查与解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0002.md):应用图标名称显示异常问题排查与解决
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-故障排查-应用退到后台再打开，页面会回到首页](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0003.md):应用退到后台再打开，页面会回到首页
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-故障排查-应用内点击拉起第三方应用失败](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0004.md):应用内点击拉起第三方应用失败
@@ -4119,7 +4119,7 @@ update_time: 2026-12-23T20:00:52.746005740Z
 - [问题处理与运维-开发与测试问题-应用框架开发-NDK开发-NDK开发-常见问题-修改编译配置文件参数后导致so文件异常变大的问题如何处理](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-faq-0008.md):修改编译配置文件参数后导致so文件异常变大的问题如何处理
 - [问题处理与运维-开发与测试问题-应用框架开发-NDK开发-NDK开发-常见问题-如何避免调用napi_release_threadsafe_function释放tsfn后js_cb被再次执行](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-faq-0009.md):如何避免调用napi_release_threadsafe_function释放tsfn后js_cb被再次执行
 - [问题处理与运维-开发与测试问题-应用框架开发-NDK开发-NDK开发-故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-troubleshooting.md):故障排查
-- [问题处理与运维-开发与测试问题-应用框架开发-NDK开发-NDK开发-故障排查-NDK与Native开发问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-troubleshooting-0001.md):NDK与Native开发问题定位
+- [问题处理与运维-开发与测试问题-应用框架开发-NDK开发-NDK开发-故障排查-NDK与Native开发问题排查与解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-troubleshooting-0001.md):NDK与Native开发问题排查与解决
 - [问题处理与运维-开发与测试问题-应用框架开发-NDK开发-NDK开发-故障排查-下载任务切换到后台下载中断](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-troubleshooting-0002.md):下载任务切换到后台下载中断
 - [问题处理与运维-开发与测试问题-系统开发-网络-网络（Network）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq.md):常见问题
 - [问题处理与运维-开发与测试问题-系统开发-网络-网络（Network）-常见问题-WebSocket协议支持问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0001.md):WebSocket协议支持问题
@@ -4196,10 +4196,8 @@ update_time: 2026-12-23T20:00:52.746005740Z
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-运维-常见问题-如何解决Mac电脑不能识别hdc命令的问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-analysis-kit-faq-0012.md):如何解决Mac电脑不能识别hdc命令的问题
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-运维-常见问题-如何通过hdc命令清除手机中应用的缓存](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-analysis-kit-faq-0013.md):如何通过hdc命令清除手机中应用的缓存
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-运维-常见问题-待机低功耗模式特性常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-analysis-kit-faq-0014.md):待机低功耗模式特性常见问题
-- [问题处理与运维-开发与测试问题-应用质量-技术质量-性能-故障排查-Web页面点击响应慢](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshootin-0001.md):Web页面点击响应慢
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-性能-故障排查-点击页签，页面切换响应慢](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshootin-0002.md):点击页签，页面切换响应慢
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-性能-故障排查-ArkUI-Canvas组件图片放大卡顿问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshootin-0003.md):ArkUI-Canvas组件图片放大卡顿问题定位
-- [问题处理与运维-开发与测试问题-应用质量-技术质量-性能-故障排查-H5页面加载缓慢](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshootin-0004.md):H5页面加载缓慢
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-性能-故障排查-横竖屏切换卡顿问题排查与解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshootin-0005.md):横竖屏切换卡顿问题排查与解决
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-性能-故障排查-如何获取CPU使用率](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshootin-0006.md):如何获取CPU使用率
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-性能-故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshooting.md):故障排查
@@ -4251,9 +4249,9 @@ update_time: 2026-12-23T20:00:52.746005740Z
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-应用导入大量图片后卡死](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0004.md):应用导入大量图片后卡死
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-AVPlayer内存泄漏导致应用闪退问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0005.md):AVPlayer内存泄漏导致应用闪退问题定位
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-后台音频播放或录音应用闪退问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0006.md):后台音频播放或录音应用闪退问题定位
-- [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-应用闪退与崩溃问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0007.md):应用闪退与崩溃问题定位
+- [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-应用稳定性问题定位与故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0007.md):应用稳定性问题定位与故障排查
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-CppCrash问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0008.md):CppCrash问题定位
-- [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-应用卡死问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0009.md):应用卡死问题定位
+- [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-应用卡死全场景故障排查与解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0009.md):应用卡死全场景故障排查与解决
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-使用PersistenceV2.globalConnect获取持久化数据时应用闪退](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0010.md):使用PersistenceV2.globalConnect获取持久化数据时应用闪退
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-未申请JIT权限导致应用卡死在启动页](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0011.md):未申请JIT权限导致应用卡死在启动页
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-点击桌面图标跳转到设置界面](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0012.md):点击桌面图标跳转到设置界面

@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-24T20:01:43.531025721Z
+update_time: 2026-12-25T20:01:43.011016849Z
 
 # Docs
 - [开发与测试-测试-云调测-云调试](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/agc-help-clouddebug-0000002235870046.md):云调试
