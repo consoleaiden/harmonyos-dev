@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-25",
+  "snapshot_date": "2026-12-27",
   "staleness_days": 30,
   "total_docs": 20681,
   "collections": 25,
@@ -45,12 +45,12 @@
     {
       "collection": "docs-dev-faq",
       "docs": 4283,
-      "source_update": "2026-12-25"
+      "source_update": "2026-12-26"
     },
     {
       "collection": "docs-deveco-studio",
       "docs": 1285,
-      "source_update": "2026-12-25"
+      "source_update": "2026-12-26"
     },
     {
       "collection": "docs-distribution",
@@ -120,7 +120,7 @@
     {
       "collection": "docs-tools-faq",
       "docs": 637,
-      "source_update": "2026-12-25"
+      "source_update": "2026-12-26"
     },
     {
       "collection": "docs-ui-dev",
