@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-25T20:00:26.726534795Z
+update_time: 2026-12-28T20:00:28.285494155Z
 
 # Docs
 - [指南与API参考-指南-系统-调测调优-Performance Analysis Kit（性能分析服务）-事件订阅-使用HiAppEvent订阅事件-系统事件-24h功耗器件分解统计事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/24-hour-battery-usage-event.md):24h功耗器件分解统计事件
@@ -955,7 +955,7 @@ update_time: 2026-12-25T20:00:26.726534795Z
 - [指南与API参考-指南-AI-CANN Kit（CANN异构计算框架服务）-自定义算子开发-AscendC算子开发-附录-Tensor基础知识参考-数据排布格式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-data-layout-format.md):数据排布格式
 - [指南与API参考-指南-AI-CANN Kit（CANN异构计算框架服务）-端侧部署-部署性能优化-NPU维测调优](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-debugging-and-optimization.md):NPU维测调优
 - [指南与API参考-指南-AI-CANN Kit（CANN异构计算框架服务）-自定义算子开发-AscendC算子开发-AscendC算子部署](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-deploying-operators.md):AscendC算子部署
-- [指南与API参考-指南-AI-CANN Kit（CANN异构计算框架服务）-端侧部署-部署性能优化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-deployment-erformance-optimization.md):部署性能优化
+- [指南与API参考-指南-AI-CANN Kit（CANN异构计算框架服务）-端侧部署-部署性能优化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-deployment-performance-optimization.md):部署性能优化
 - [指南与API参考-指南-AI-CANN Kit（CANN异构计算框架服务）-自定义算子开发-AscendC算子开发-AscendC算子部署-AscendC算子入图（GE图）开发-开发流程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-development-process.md):开发流程
 - [指南与API参考-指南-AI-CANN Kit（CANN异构计算框架服务）-自定义算子开发-AscendC算子开发-附录-如何使用double buffer优化性能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-double-buffer.md):如何使用double buffer优化性能
 - [指南与API参考-指南-AI-CANN Kit（CANN异构计算框架服务）-自定义算子开发-AscendC算子开发-环境准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-environment-preparation.md):环境准备

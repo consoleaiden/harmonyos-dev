@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-25T20:00:59.626992066Z
+update_time: 2026-12-28T20:01:02.547245539Z
 
 # Docs
 - [最佳实践-功能开发-图形-空包](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/441.md):空包
@@ -12,7 +12,7 @@ update_time: 2026-12-25T20:00:59.626992066Z
 - [最佳实践-功能开发-媒体-音频和视频](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-and-video.md):音频和视频
 - [最佳实践-功能开发-媒体-音频和视频-音频焦点管理解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-focus-management.md):音频焦点管理解决方案
 - [最佳实践-功能开发-媒体-音频和视频-基于Audio能力实现音频耳返](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-in-ear-monitor.md):基于Audio能力实现音频耳返
-- [最佳实践-功能开发-媒体-音频和视频-音频播放系列开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-playback-series.md):音频播放系列开发实践
+- [最佳实践-功能开发-媒体-音频和视频-音频播放系列开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-playback-seriese.md):音频播放系列开发实践
 - [最佳实践-功能开发-媒体-音频和视频-音频录制系列开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-record.md):音频录制系列开发实践
 - [最佳实践-功能开发-媒体-音频和视频-音频录制系列开发实践-基于AudioCapturer录制PCM音频（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-record-base-on-audiocapturer.md):基于AudioCapturer录制PCM音频（ArkTS）
 - [最佳实践-功能开发-媒体-音频和视频-音频录制系列开发实践-基于AVRecorder录制格式化音频（C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-record-base-on-avrecorder.md):基于AVRecorder录制格式化音频（C++）
@@ -31,8 +31,8 @@ update_time: 2026-12-25T20:00:59.626992066Z
 - [最佳实践-功能开发-应用框架-输入法](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-input-method-framework.md):输入法
 - [最佳实践-功能开发-应用框架-输入法-软键盘布局适配](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-keyboard-layout-adapt.md):软键盘布局适配
 - [最佳实践-功能开发-应用框架-程序框架-应用间跳转实践概览](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-link-between-apps-overview.md):应用间跳转实践概览
-- [最佳实践-功能开发-应用框架-数据和文件](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-local-file.md):数据和文件
-- [最佳实践-功能开发-应用框架-数据和文件-多线程操作密集型关系型数据库和文件读写](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-local-file-and-data-multithreaded-io.md):多线程操作密集型关系型数据库和文件读写
+- [最佳实践-功能开发-应用框架-数据与文件](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-local-file.md):数据与文件
+- [最佳实践-功能开发-应用框架-数据与文件-多线程操作密集型关系型数据库和文件读写](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-local-file-and-data-multithreaded-io.md):多线程操作密集型关系型数据库和文件读写
 - [最佳实践-功能开发-媒体-音频和视频-管理音频输入设备开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-managing-audio-input-devices.md):管理音频输入设备开发实践
 - [最佳实践-功能开发-媒体-音频和视频-管理音频输出设备开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-managing-audio-output-devices.md):管理音频输出设备开发实践
 - [最佳实践-功能开发-应用框架-程序包结构](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-package-structure.md):程序包结构

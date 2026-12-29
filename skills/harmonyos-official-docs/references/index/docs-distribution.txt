@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-25T20:00:59.346493932Z
+update_time: 2026-12-28T20:01:02.265985623Z
 
 # Docs
 - [上架分发与运营-分发-应用市场-应用分类-鸿蒙元服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/ability-1.md):鸿蒙元服务
@@ -27,10 +27,12 @@ update_time: 2026-12-25T20:00:59.346493932Z
 - [上架分发与运营-分发-应用市场-应用分类](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/classification.md):应用分类
 - [上架分发与运营-分发-应用市场-应用分类-鸿蒙应用](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/classify-1.md):鸿蒙应用
 - [上架分发与运营-分发-应用服务-应用推广引擎-评论与评分](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/comment-management-0000002246992933.md):评论与评分
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-内容管理-内容源导入](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/content_import-0000002810156834.md):内容源导入
 - [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-内容管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/content_mgt-0000002651749734.md):内容管理
 - [上架分发与运营-分发-华为服务号-华为服务号规范-服务号入驻规范](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/content_specification-0000001053325353.md):服务号入驻规范
 - [上架分发与运营-分发-应用服务-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-换算规则描述-用户支付价格（含税）换算规则](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/conversion-0000001931995728.md):用户支付价格（含税）换算规则
 - [上架分发与运营-分发-华为服务号-咨询与合作](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/cooperation-0000001053724051.md):咨询与合作
+- [上架分发与运营-分发-华为服务号-服务商接入指南-开发者申请与服务商合作](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/cooperation-0000002771857936.md):开发者申请与服务商合作
 - [上架分发与运营-分发-应用服务-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-换算规则描述-币种美化/更正规则](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/correct-0000001931836348.md):币种美化/更正规则
 - [上架分发与运营-分发-应用服务-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-商品管理国家/地区、语言、币种表](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/countries-overview-0000002071714318.md):商品管理国家/地区、语言、币种表
 - [上架分发与运营-分发-应用服务-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-创建数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/create-digital-products-0000001958955105.md):创建数字商品
@@ -288,6 +290,7 @@ update_time: 2026-12-25T20:00:59.346493932Z
 - [上架分发与运营-分发-AirTouch-制作标签-制作标签](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/make-0000002148047737.md):制作标签
 - [上架分发与运营-分发-AirTouch-制作标签](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/make-label-0000002140931465.md):制作标签
 - [上架分发与运营-分发-AirTouch-制作标签-标签烧录工具](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/make-tool-0000002563220571.md):标签烧录工具
+- [上架分发与运营-分发-华为服务号-服务商接入指南-管理已授权服务号](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/management_hbm-0000002799424159.md):管理已授权服务号
 - [上架分发与运营-分发-应用服务-应用推广引擎-营销工具](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/marketing-tools-0000002211952994.md):营销工具
 - [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务号的发现与关注-会员卡增加关注服务号入口](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/membership_card_subscribe-0000002762866970.md):会员卡增加关注服务号入口
 - [上架分发与运营-分发-华为服务号-华为服务号接入指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/merchants_enter_process-0000001053604051.md):华为服务号接入指南
@@ -296,6 +299,7 @@ update_time: 2026-12-25T20:00:59.346493932Z
 - [上架分发与运营-分发-应用服务-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-创建数字商品-新增单个数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/new-0000001931836320.md):新增单个数字商品
 - [上架分发与运营-分发-应用服务-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-创建数字商品-新增单个数字商品-自动续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/non-subscription-0000001958955109.md):自动续期订阅商品
 - [上架分发与运营-分发-应用服务-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-创建数字商品-新增单个数字商品-消耗型/非消耗型/非续期订阅商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/non-subscription-0000001959074885.md):消耗型/非消耗型/非续期订阅商品
+- [上架分发与运营-分发-华为服务号-服务商接入指南-获取服务号授权](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/obtain_authorization-0000002799304157.md):获取服务号授权
 - [上架分发与运营-分发-应用服务-数字商品及联运服务-数字商品-开发者指导文档-配置数字商品服务-开通商户服务](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/open-0000001959074873.md):开通商户服务
 - [上架分发与运营-分发-应用服务-数字商品及联运服务-数字商品-开发者指导文档-技术操作指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/operation-guide-0000002381879945.md):技术操作指南
 - [上架分发与运营-分发-华为服务号-华为服务号规范-服务号运营规范](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/operation_rules-0000002686583994.md):服务号运营规范
@@ -334,6 +338,8 @@ update_time: 2026-12-25T20:00:59.346493932Z
 - [上架分发与运营-分发-智慧助手·今天-服务特点简介-功能简介](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/service-highlights-introduction-0000002505489674.md):功能简介
 - [上架分发与运营-分发-智慧助手·今天-服务特点简介-配置指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/service-highlights-settings-0000002537329447.md):配置指南
 - [上架分发与运营-分发-AirTouch-业务介绍-业务简介](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/service-overview-0000002140771877.md):业务简介
+- [上架分发与运营-分发-华为服务号-服务商接入指南-开通服务商](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/service_provider_apply-0000002770024262.md):开通服务商
+- [上架分发与运营-分发-华为服务号-服务商接入指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/service_provider_guide-0000002770021980.md):服务商接入指南
 - [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-内容管理-配置服务菜单](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/servicer_menu-0000002508947049.md):配置服务菜单
 - [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务管理](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/services-0000002681949409.md):服务管理
 - [上架分发与运营-分发-应用服务-应用推广引擎-服务概览](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/services-overview-0000002335984612.md):服务概览
@@ -342,7 +348,7 @@ update_time: 2026-12-25T20:00:59.346493932Z
 - [上架分发与运营-分发-应用服务-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-下架/重新上架数字商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/set-digital-products-off-shelf-0000002107836877.md):下架/重新上架数字商品
 - [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-设置与开发](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/settings-0000002682109229.md):设置与开发
 - [上架分发与运营-分发-应用服务-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-修改数字商品-修改单个商品](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/single-0000001931995708.md):修改单个商品
-- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务号的发现与关注-短信信息贴尾增加关注服务号入口](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/sms_subscribe-0000002762849300.md):短信信息贴尾增加关注服务号入口
+- [上架分发与运营-分发-华为服务号-华为服务号商家经营指南-服务号的发现与关注-短信贴尾增加关注服务号入口](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/sms_subscribe-0000002762849300.md):短信贴尾增加关注服务号入口
 - [上架分发与运营-分发-华为服务号-华为服务号规范](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/specification-0000001053205318.md):华为服务号规范
 - [上架分发与运营-分发-应用服务-应用推广引擎-关于应用推广引擎与隐私的声明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/statement-0000002338840754.md):关于应用推广引擎与隐私的声明
 - [上架分发与运营-分发-应用服务-数字商品及联运服务-数字商品-开发者指导文档-管理数字商品-提交数字商品审核](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/submit-digital-products-for-review-0000002107823817.md):提交数字商品审核

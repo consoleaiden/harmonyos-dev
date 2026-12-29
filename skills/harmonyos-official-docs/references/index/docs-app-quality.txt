@@ -1,17 +1,17 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-25T20:00:01.316458548Z
+update_time: 2026-12-28T20:00:01.527251447Z
 
 # Docs
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃类问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-app-crash-in-develop.md):应用崩溃类问题分析
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-app-crash-in-develop.md):应用崩溃问题分析
 - [最佳实践-应用质量-稳定性-稳定性分析-运维态稳定性分析-应用崩溃类问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-app-crash-in-operation.md):应用崩溃类问题分析
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用冻屏类问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-app-freeze-in-develop.md):应用冻屏类问题分析
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用冻屏问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-app-freeze-in-develop.md):应用冻屏问题分析
 - [最佳实践-应用质量-稳定性-稳定性分析-运维态稳定性分析-应用冻屏类问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-app-freeze-in-operation.md):应用冻屏类问题分析
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-资源泄漏类问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-resource-leak-in-develop.md):资源泄漏类问题分析
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-资源泄漏问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-resource-leak-in-develop.md):资源泄漏问题分析
 - [最佳实践-应用质量-稳定性-稳定性分析-运维态稳定性分析-资源泄漏类问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-resource-leak-in-operation.md):资源泄漏类问题分析
 - [最佳实践-应用质量-性能-性能分析-分析内存占用问题](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analyze-memory-problem.md):分析内存占用问题
 - [最佳实践-应用质量-性能-性能优化-动画帧率优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-animation-frame.md):动画帧率优化
 - [最佳实践-应用质量-稳定性-稳定性分析-运维态稳定性分析-应用崩溃类问题分析-运维态高效处理应用崩溃](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-app-crash-in-operation.md):运维态高效处理应用崩溃
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用冻屏类问题分析-开发态快速定位AppFreeze冻屏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-app-freeze-in-develop.md):开发态快速定位AppFreeze冻屏
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用冻屏问题分析-开发态快速定位AppFreeze冻屏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-app-freeze-in-develop.md):开发态快速定位AppFreeze冻屏
 - [最佳实践-应用质量-稳定性-稳定性分析-运维态稳定性分析-应用冻屏类问题分析-运维态高效处理应用冻屏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-app-freeze-in-operation.md):运维态高效处理应用冻屏
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-应用冻屏故障模式说明-应用主线程阻塞故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-app-main-thread-block.md):应用主线程阻塞故障模式说明
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-应用冻屏故障模式说明-应用主线程繁忙故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-app-main-thread-busy.md):应用主线程繁忙故障模式说明
@@ -21,7 +21,7 @@ update_time: 2026-12-25T20:00:01.316458548Z
 - [最佳实践-应用质量-功耗-应用功耗优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-power-optimization.md):应用功耗优化
 - [最佳实践-应用质量-功耗-应用功耗检测-开发态功耗检测-场景功耗测试](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-power-test.md):场景功耗测试
 - [最佳实践-应用质量-性能-性能分析-分析内存占用问题-分析ArkTS/JS内存](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkts-js-memory-analysis.md):分析ArkTS/JS内存
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-资源泄漏类问题分析-开发态快速定位ArkTS泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkts-leak-in-develop.md):开发态快速定位ArkTS泄漏
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-资源泄漏问题分析-开发态快速定位ArkTS泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkts-leak-in-develop.md):开发态快速定位ArkTS泄漏
 - [最佳实践-应用质量-稳定性-稳定性分析-运维态稳定性分析-资源泄漏类问题分析-运维态高效处理ArkTS泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkts-leak-in-operation.md):运维态高效处理ArkTS泄漏
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-应用冻屏故障模式说明-ArkWeb GPU进程卡死故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkweb-gpu-freeze.md):ArkWeb GPU进程卡死故障模式说明
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-ArkWeb OOM故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkweb-oom-fault-mode-description.md):ArkWeb OOM故障模式说明
@@ -44,7 +44,7 @@ update_time: 2026-12-25T20:00:01.316458548Z
 - [最佳实践-应用质量-性能-性能检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-detection.md):性能检测
 - [最佳实践-应用质量-性能-性能场景优化案例-界面渲染性能优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-developing-high-performance-ui.md):界面渲染性能优化
 - [最佳实践-应用质量-性能-性能场景优化案例-界面渲染性能优化-高负载场景分帧渲染](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-dispose-highly-loaded-component-render.md):高负载场景分帧渲染
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-资源泄漏类问题分析-开发态快速定位DMA泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-dma-leak-in-develop.md):开发态快速定位DMA泄漏
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-资源泄漏问题分析-开发态快速定位DMA泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-dma-leak-in-develop.md):开发态快速定位DMA泄漏
 - [最佳实践-应用质量-稳定性-稳定性分析-运维态稳定性分析-资源泄漏类问题分析-运维态高效处理FD资源泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-efficiently-handle-fd-leaks.md):运维态高效处理FD资源泄漏
 - [最佳实践-应用质量-性能-性能场景优化案例-资源与存储优化-文件上传下载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-file-upload-and-download-performance.md):文件上传下载优化
 - [最佳实践-应用质量-功耗-应用功耗分析-前台不可见动效问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-frontend-invisible-animation-analysis.md):前台不可见动效问题分析
@@ -57,8 +57,8 @@ update_time: 2026-12-25T20:00:01.316458548Z
 - [最佳实践-应用质量-性能-性能场景优化案例-对象序列化性能优化-高性能Protobuf解析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-high-performance-protobuf-parsing.md):高性能Protobuf解析
 - [最佳实践-应用质量-功耗-应用功耗分析-自渲染图层未使用硬件合成问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-hwc-self-rendering-layer-analysis.md):自渲染图层未使用硬件合成问题分析
 - [最佳实践-应用质量-性能-性能场景优化案例-专项问题解决方案-Image白块解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-image-white-lump-solution.md):Image白块解决方案
+- [最佳实践-应用质量-性能-性能场景优化案例-界面渲染性能优化-Grid组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-improve-grid-performance.md):Grid组件加载丢帧优化
 - [最佳实践-应用质量-性能-性能优化-运行效率提高](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-improve-running-efficiency.md):运行效率提高
-- [最佳实践-应用质量-性能-性能场景优化案例-界面渲染性能优化-Grid组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-improve_grid_performance.md):Grid组件加载丢帧优化
 - [最佳实践-应用质量-性能-性能分析-文件IO性能问题定位指导](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-io-performance-issue-localization.md):文件IO性能问题定位指导
 - [最佳实践-应用质量-稳定性-稳定性检测-开发态稳定性检测-资源泄漏类问题检测-内存泄漏类问题检测方法-JsLeakWatcher开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-js-leak-watcher.md):JsLeakWatcher开发实践
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-JSVM OOM故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-jsvm-oom-fault-mode-description.md):JSVM OOM故障模式说明
@@ -66,7 +66,7 @@ update_time: 2026-12-25T20:00:01.316458548Z
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-JSVM OOM故障模式说明-JS对象被Native持有导致内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-jsvm-oom-js-object-held-by-native.md):JS对象被Native持有导致内存泄漏故障模式说明
 - [最佳实践-应用质量-性能-性能分析-分析内存占用问题-分析内核态内存](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-kernel-memory-analysis.md):分析内核态内存
 - [最佳实践-应用质量-性能-性能场景优化案例-界面渲染性能优化-懒加载优化性能](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-lazyforeach-optimization.md):懒加载优化性能
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃类问题分析-开发态快速定位应用崩溃](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-locate-application-crashes.md):开发态快速定位应用崩溃
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃问题分析-开发态快速定位应用崩溃](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-locate-application-crashes.md):开发态快速定位应用崩溃
 - [最佳实践-应用质量-功耗-应用功耗优化-后台任务低功耗](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-low-power-consumption-of-background-tasks.md):后台任务低功耗
 - [最佳实践-应用质量-功耗-应用功耗优化-前台任务低功耗](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-low-power-consumption-of-foreground-tasks.md):前台任务低功耗
 - [最佳实践-应用质量-功耗-应用功耗优化-前台任务低功耗-省电和深色模式下低功耗设计](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-low-power-design-in-dark-mode.md):省电和深色模式下低功耗设计
@@ -78,7 +78,7 @@ update_time: 2026-12-25T20:00:01.316458548Z
 - [最佳实践-应用质量-性能-性能场景优化案例-资源与存储优化-应用内存占用优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-memory-optimization.md):应用内存占用优化
 - [最佳实践-应用质量-性能-性能场景优化案例-资源与存储优化-应用按需加载方案](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-modules-on-demand-loading.md):应用按需加载方案
 - [最佳实践-应用质量-功耗-应用功耗优化-前台任务低功耗-前台资源合理使用-音乐播放场景低功耗规则](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-music-playback-scenarios.md):音乐播放场景低功耗规则
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-资源泄漏类问题分析-开发态快速定位Native泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-native-leak-in-develop.md):开发态快速定位Native泄漏
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-资源泄漏问题分析-开发态快速定位Native泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-native-leak-in-develop.md):开发态快速定位Native泄漏
 - [最佳实践-应用质量-稳定性-稳定性分析-运维态稳定性分析-资源泄漏类问题分析-运维态高效处理Native泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-native-leak-in-operation.md):运维态高效处理Native泄漏
 - [最佳实践-应用质量-性能-性能分析-分析内存占用问题-分析native内存](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-native-memory-analysis.md):分析native内存
 - [最佳实践-应用质量-功耗-应用功耗优化-前台任务低功耗-前台资源合理使用-导航定位场景低功耗规则](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-navigation-scenarios.md):导航定位场景低功耗规则
@@ -104,7 +104,7 @@ update_time: 2026-12-25T20:00:01.316458548Z
 - [最佳实践-应用质量-功耗-应用功耗检测-开发态功耗检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-power-consumption-develop-analysis.md):开发态功耗检测
 - [最佳实践-应用质量-功耗-应用功耗体验](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-power-consumption-experience.md):应用功耗体验
 - [最佳实践-应用质量-功耗-应用功耗检测-运行态功耗检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-power-consumption-runtime-analysis.md):运行态功耗检测
-- [最佳实践-应用质量-功耗-功耗概览](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-power_overview.md):功耗概览
+- [最佳实践-应用质量-功耗-功耗概览](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-power-overview.md):功耗概览
 - [最佳实践-应用质量-性能-性能优化-组件绘制优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-pptimized-component-drawing.md):组件绘制优化
 - [最佳实践-应用质量-性能-性能优化-资源提前加载](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-preloading-resources.md):资源提前加载
 - [最佳实践-应用质量-功耗-应用功耗优化-前台任务低功耗-前台资源合理使用](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-properly-use-foreground-resources.md):前台资源合理使用
@@ -136,8 +136,8 @@ update_time: 2026-12-25T20:00:01.316458548Z
 - [最佳实践-应用质量-性能-性能场景优化案例-专项问题解决方案-应用闪屏解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-screen-flicker-solution.md):应用闪屏解决方案
 - [最佳实践-应用质量-性能-性能体验设计](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-smooth-application-design.md):性能体验设计
 - [最佳实践-应用质量-性能-性能场景优化案例-专项问题解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-solutions-to-special-issues.md):专项问题解决方案
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃类问题分析-地址越界类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-illegal-way.md):地址越界类问题分析方法
-- [最佳实践-应用质量-稳定性-稳定性检测-开发态稳定性检测-地址越界类问题检测-地址越界经典问题类型](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-category.md):地址越界经典问题类型
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃问题分析-地址越界类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-illegal-way.md):地址越界类问题分析方法
+- [最佳实践-应用质量-稳定性-稳定性检测-开发态稳定性检测-地址越界类问题检测-地址越界经典问题类型](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-catagory.md):地址越界经典问题类型
 - [最佳实践-应用质量-稳定性-稳定性检测-开发态稳定性检测-地址越界类问题检测-适配常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-faq.md):适配常见问题
 - [最佳实践-应用质量-稳定性-稳定性优化-地址越界类问题优化建议](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-opt.md):地址越界类问题优化建议
 - [最佳实践-应用质量-稳定性-稳定性检测-开发态稳定性检测-地址越界类问题检测-地址越界检测能力概述](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-overview.md):地址越界检测能力概述
@@ -148,15 +148,15 @@ update_time: 2026-12-25T20:00:01.316458548Z
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-RSS内存泄漏故障模式说明-匿名映射过大导致内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-anon-fault-mode.md):匿名映射过大导致内存泄漏故障模式说明
 - [最佳实践-应用质量-稳定性-稳定性检测-开发态稳定性检测-应用体检](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-analyzer.md):应用体检
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-ASHMEM内存泄漏故障模式说明-应用ASHMEM内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-ashmemleak-fault-mode.md):应用ASHMEM内存泄漏故障模式说明
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃类问题分析-CppCrash类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-cpp-way.md):CppCrash类问题分析方法
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃类问题分析-JS Crash类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-js-way.md):JS Crash类问题分析方法
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃问题分析-CppCrash类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-cpp-way.md):CppCrash类问题分析方法
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃问题分析-JS Crash类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-js-way.md):JS Crash类问题分析方法
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-DMA内存泄漏故障模式说明-应用DMA内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-dmaleak-fault-mode.md):应用DMA内存泄漏故障模式说明
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-泛PSS内存泄漏故障模式说明-应用泛PSS内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-extpssleak-fault-mode.md):应用泛PSS内存泄漏故障模式说明
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-句柄泄漏故障模式说明-应用句柄泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-fdleak-fault-mode.md):应用句柄泄漏故障模式说明
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用冻屏类问题分析-栈顶在方舟运行时的应用冻屏问题定位实践](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-ark-runtime.md):栈顶在方舟运行时的应用冻屏问题定位实践
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用冻屏问题分析-栈顶在方舟运行时的应用冻屏问题定位实践](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-ark-runtime.md):栈顶在方舟运行时的应用冻屏问题定位实践
 - [最佳实践-应用质量-稳定性-稳定性优化-应用冻屏类问题优化建议](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-opt.md):应用冻屏类问题优化建议
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用冻屏类问题分析-应用冻屏问题排查方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-way.md):应用冻屏问题排查方法
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃类问题分析-应用被查杀类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-killed-way.md):应用被查杀类问题分析方法
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用冻屏问题分析-应用冻屏问题排查方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-way.md):应用冻屏问题排查方法
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-应用崩溃问题分析-应用被查杀类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-killed-way.md):应用被查杀类问题分析方法
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-线程泄漏故障模式说明-应用线程泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-threadleak-fault-mode.md):应用线程泄漏故障模式说明
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-应用冻屏故障模式说明-应用冻屏故障检测机制及规格说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-appfreeze-fault-detection-mechanism.md):应用冻屏故障检测机制及规格说明
 - [最佳实践-应用质量-稳定性-稳定性检测-开发态稳定性检测-方舟类问题检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ark-detection.md):方舟类问题检测
@@ -185,7 +185,7 @@ update_time: 2026-12-25T20:00:01.316458548Z
 - [最佳实践-应用质量-稳定性-稳定性检测-开发态稳定性检测-稳定性测试-使用DevEco Testing进行稳定性测试](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-deveco-testing.md):使用DevEco Testing进行稳定性测试
 - [最佳实践-应用质量-稳定性-稳定性检测-开发态稳定性检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-develop-detection.md):开发态稳定性检测
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-DMA内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode.md):DMA内存泄漏故障模式说明
-- [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-DMA内存泄漏故障模式说明-DMA内存泄漏故障模式概述](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md):DMA内存泄漏故障模式概述
+- [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-DMA内存泄漏故障模式说明-应用DMA内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md):应用DMA内存泄漏故障模式说明
 - [最佳实践-应用质量-稳定性-稳定性优化-应用异常退出类问题优化建议](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-exception-exit-opt.md):应用异常退出类问题优化建议
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-泛PSS内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-extpssleak-fault-mode.md):泛PSS内存泄漏故障模式说明
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-泛PSS内存泄漏故障模式说明-泛PSS内存泄漏故障模式概述](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-extpssleak-fault-mode-overreview.md):泛PSS内存泄漏故障模式概述
@@ -207,7 +207,7 @@ update_time: 2026-12-25T20:00:01.316458548Z
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-JS Crash故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-jscrash-fault-mode.md):JS Crash故障模式说明
 - [最佳实践-应用质量-稳定性-稳定性检测-开发态稳定性检测-资源泄漏类问题检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-detection.md):资源泄漏类问题检测
 - [最佳实践-应用质量-稳定性-稳定性优化-资源泄漏类问题优化建议](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-opt.md):资源泄漏类问题优化建议
-- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-资源泄漏类问题分析-其他资源泄漏问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way.md):其他资源泄漏问题分析方法
+- [最佳实践-应用质量-稳定性-稳定性分析-开发态稳定性分析-资源泄漏问题分析-其他资源泄漏问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way.md):其他资源泄漏问题分析方法
 - [最佳实践-应用质量-稳定性-稳定性优化-日志打印规范](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-log-standard.md):日志打印规范
 - [最佳实践-应用质量-稳定性-稳定性优化-日志打印规范-HiLog打印规范](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-log-standard-hilog.md):HiLog打印规范
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-ArkTS内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memleak-arkts-fault-mode.md):ArkTS内存泄漏故障模式说明
@@ -233,10 +233,10 @@ update_time: 2026-12-25T20:00:01.316458548Z
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-RSS内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode.md):RSS内存泄漏故障模式说明
 - [最佳实践-应用质量-稳定性-稳定性分析-稳定性故障模式说明-内存泄漏故障模式说明-RSS内存泄漏故障模式说明-RSS内存泄漏故障模式概述](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md):RSS内存泄漏故障模式概述
 - [最佳实践-应用质量-稳定性-稳定性检测-运行态稳定性检测-地址越界类问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-address-sanitizer-detection.md):地址越界类问题检测方法
-- [最佳实践-应用质量-稳定性-稳定性检测-运行态稳定性检测-应用异常退出类问题检测方法-应用被终止问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-appkilled-detection.md):应用被终止问题检测方法
-- [最佳实践-应用质量-稳定性-稳定性检测-运行态稳定性检测-应用异常退出类问题检测方法-应用崩溃问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-crash-detection.md):应用崩溃问题检测方法
+- [最佳实践-应用质量-稳定性-稳定性检测-运行态稳定性检测-应用异常退出问题检测方法-应用被终止问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-appkilled-detection.md):应用被终止问题检测方法
+- [最佳实践-应用质量-稳定性-稳定性检测-运行态稳定性检测-应用异常退出问题检测方法-应用崩溃问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-crash-detection.md):应用崩溃问题检测方法
 - [最佳实践-应用质量-稳定性-稳定性检测-运行态稳定性检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-detection.md):运行态稳定性检测
-- [最佳实践-应用质量-稳定性-稳定性检测-运行态稳定性检测-应用异常退出类问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-exception-exit-detection.md):应用异常退出类问题检测方法
+- [最佳实践-应用质量-稳定性-稳定性检测-运行态稳定性检测-应用异常退出问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-exception-exit-detection.md):应用异常退出问题检测方法
 - [最佳实践-应用质量-稳定性-稳定性检测-运行态稳定性检测-应用冻屏类问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-freeze-detection.md):应用冻屏类问题检测方法
 - [最佳实践-应用质量-稳定性-稳定性检测-运行态稳定性检测-资源泄漏类问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-leak-detection.md):资源泄漏类问题检测方法
 - [最佳实践-应用质量-稳定性-稳定性检测-运行态稳定性检测-资源泄漏类问题检测方法-资源泄漏类问题检测方法概述](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-leak-detection-overview.md):资源泄漏类问题检测方法概述
@@ -254,7 +254,7 @@ update_time: 2026-12-25T20:00:01.316458548Z
 - [最佳实践-应用质量-性能-性能场景优化案例-应用启动与响应优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-startup-response-optimization.md):应用启动与响应优化
 - [最佳实践-应用质量-性能-性能优化-状态刷新控制](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-state-refresh.md):状态刷新控制
 - [最佳实践-应用质量-功耗-应用功耗优化-前台任务低功耗-前台资源合理使用-静态场景低功耗规则](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-static-scenarios.md):静态场景低功耗规则
-- [最佳实践-应用质量-性能-性能场景优化案例-界面渲染性能优化-Swiper组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-swiper_high_performance_development_guide.md):Swiper组件加载丢帧优化
+- [最佳实践-应用质量-性能-性能场景优化案例-界面渲染性能优化-Swiper组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-swiper-high-performance-development-guide.md):Swiper组件加载丢帧优化
 - [最佳实践-应用质量-性能-性能场景优化案例-资源与存储优化-图片资源加载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-texture-compression-improve-performance.md):图片资源加载优化
 - [最佳实践-应用质量-性能-性能分析-跨线程序列化耗时问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-threads-serialization-timeout-analysis.md):跨线程序列化耗时问题分析
 - [最佳实践-应用质量-性能-性能场景优化案例-界面渲染性能优化-主线程耗时操作优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md):主线程耗时操作优化
