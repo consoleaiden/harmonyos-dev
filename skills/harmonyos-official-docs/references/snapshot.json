@@ -1,7 +1,7 @@
 {
   "snapshot_date": "2026-12-29",
   "staleness_days": 30,
-  "total_docs": 20686,
+  "total_docs": 20687,
   "collections": 25,
   "source": "https://developer.huawei.com/config/llms.txt",
   "mcp_endpoint": "https://connect-api.cloud.huawei.com/api/developerknowledge/mcp",
@@ -15,7 +15,7 @@
     {
       "collection": "docs-app-quality",
       "docs": 276,
-      "source_update": "2026-12-28"
+      "source_update": "2026-12-29"
     },
     {
       "collection": "docs-app-security",
@@ -49,8 +49,8 @@
     },
     {
       "collection": "docs-deveco-studio",
-      "docs": 1285,
-      "source_update": "2026-12-27"
+      "docs": 1286,
+      "source_update": "2026-12-29"
     },
     {
       "collection": "docs-distribution",
@@ -80,7 +80,7 @@
     {
       "collection": "docs-industry-solutions",
       "docs": 61,
-      "source_update": "2026-12-28"
+      "source_update": "2026-12-29"
     },
     {
       "collection": "docs-multi-device",
@@ -105,7 +105,7 @@
     {
       "collection": "docs-scenario",
       "docs": 35,
-      "source_update": "2026-12-28"
+      "source_update": "2026-12-29"
     },
     {
       "collection": "docs-submission",
@@ -125,7 +125,7 @@
     {
       "collection": "docs-ui-dev",
       "docs": 10,
-      "source_update": "2026-12-28"
+      "source_update": "2026-12-29"
     },
     {
       "collection": "docs-ux-design",

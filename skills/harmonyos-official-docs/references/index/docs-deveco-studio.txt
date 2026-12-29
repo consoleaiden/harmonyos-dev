@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-27T20:00:57.683435331Z
+update_time: 2026-12-29T20:00:59.128140946Z
 
 # Docs
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-开发环境搭建-工程创建-模块管理-端云一体化开发-开发准备-注册华为开发者账号并实名认证](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/agc-harmonyos-clouddev-account.md):注册华为开发者账号并实名认证
@@ -72,6 +72,7 @@ update_time: 2026-12-27T20:00:57.683435331Z
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-开发自测试-应用与元服务体检-附录-体检规则-规则总览](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-all-rules.md):规则总览
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-开发自测试-应用与元服务体检-附录](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-appendix.md):附录
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-开发自测试-应用与元服务体检-上架前体检](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-before-appgallery.md):上架前体检
+- [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-开发自测试-应用与元服务体检-应用与元服务体检常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-faqs.md):应用与元服务体检常见问题
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-开发自测试-应用与元服务体检-管理体检报告](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-history-reports.md):管理体检报告
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-开发自测试-应用与元服务体检-体检概述](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-overview.md):体检概述
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-开发自测试-应用与元服务体检-规则体检](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-rules.md):规则体检
@@ -826,7 +827,7 @@ update_time: 2026-12-27T20:00:57.683435331Z
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-代码编辑-代码检查-Code Scanner代码检查规则-CPP代码检查规则-JSVM_Env API Not Paired](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-jsvm_env-api-not-paired.md):JSVM_Env API Not Paired
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-代码编辑-代码检查-Code Scanner代码检查规则-CPP代码检查规则-JSVM_EnvScope API Not Paired](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-jsvm_envscope-api-not-paired.md):JSVM_EnvScope API Not Paired
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-代码编辑-代码检查-Code Scanner代码检查规则-CPP代码检查规则-JSVM_Reference API Not Paired](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-jsvm_reference-api-not-paired.md):JSVM_Reference API Not Paired
-- [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-代码编辑-代码检查-Code Scanner代码检查规则-CPP代码检查规则-JSVM_Reference_Conut API Not Paired](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-jsvm_reference_conut-api-not-paired.md):JSVM_Reference_Conut API Not Paired
+- [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-代码编辑-代码检查-Code Scanner代码检查规则-CPP代码检查规则-JSVM_Reference_Count API Not Paired](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-jsvm_reference_conut-api-not-paired.md):JSVM_Reference_Count API Not Paired
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-代码编辑-代码检查-Code Linter代码检查规则-ArkTS代码风格规则@hw-stylistic-@hw-stylistic/keyword-spacing](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-keyword-spacing-stylistic.md):@hw-stylistic/keyword-spacing
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-代码编辑-快速插入场景化代码片段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-kit-assistant.md):快速插入场景化代码片段
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-优化应用性能-卡顿丢帧分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-lag-and-frame-loss.md):卡顿丢帧分析
@@ -1017,7 +1018,7 @@ update_time: 2026-12-27T20:00:57.683435331Z
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-开发环境搭建-工程创建-工程介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-project-overview.md):工程介绍
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-开发环境搭建-工程创建-工程目录结构介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-project-structure.md):工程目录结构介绍
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-使用AI智能辅助编程（不推荐）-自定义智能体配置-自定义提示词库（Prompts）配置](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-prompts.md):自定义提示词库（Prompts）配置
-- [工具-开发工具-DevEco Studio（Windows/macOS版）-发布应用-发布应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app.md):发布应用
+- [工具-开发工具-DevEco Studio（Windows/macOS版）-发布应用-发布应用到AGC](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app.md):发布应用到AGC
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-开发自测试-应用与元服务体检-附录-体检规则-启动加载完成快](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-quick-completion-for-boot.md):启动加载完成快
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-开发自测试-应用与元服务体检-附录-体检规则-点击操作完成快](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-quick-completion-for-click-0404.md):点击操作完成快
 - [工具-开发工具-DevEco Studio（Windows/macOS版）-编写与调试应用-开发自测试-应用与元服务体检-附录-体检规则-点击操作响应快](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-quick-response-for-click-0403.md):点击操作响应快
