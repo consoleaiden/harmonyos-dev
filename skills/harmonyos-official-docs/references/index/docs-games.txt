@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-28T20:01:08.872167624Z
+update_time: 2026-12-30T20:01:06.090567678Z
 
 # Docs
 - [开发与测试-游戏开发-游戏指南-HarmonyOS APP游戏专区-集成华为服务-多人联机-联机对战-HarmonyOS 开发者中心准备](https://developer.huawei.com/consumer/cn/doc/doccenter-games/agc-console-0000002361510556.md):HarmonyOS 开发者中心准备
@@ -103,7 +103,6 @@ update_time: 2026-12-28T20:01:08.872167624Z
 - [开发与测试-游戏开发-游戏API参考-联机对战-C# SDK-对象定义-帧数据对象](https://developer.huawei.com/consumer/cn/doc/doccenter-games/frame-csharp-0000002395356013.md):帧数据对象
 - [开发与测试-游戏开发-游戏API参考-联机对战-JS SDK-对象定义-帧数据对象](https://developer.huawei.com/consumer/cn/doc/doccenter-games/frame-js-0000002395196033.md):帧数据对象
 - [开发与测试-游戏开发-游戏指南-HarmonyOS APP游戏专区-游戏的多终端适配](https://developer.huawei.com/consumer/cn/doc/doccenter-games/game-center-access-0000002358833174.md):游戏的多终端适配
-- [开发与测试-游戏开发-游戏指南-激励与扶持政策介绍-独立游戏（扶持政策）](https://developer.huawei.com/consumer/cn/doc/doccenter-games/game-center-independency-0000002382867088.md):独立游戏（扶持政策）
 - [开发与测试-游戏开发-游戏指南-HarmonyOS APP游戏专区-集成华为服务-多人联机](https://developer.huawei.com/consumer/cn/doc/doccenter-games/game-center-setup-project-0000002320626317.md):多人联机
 - [开发与测试-游戏开发-游戏API参考-游戏多媒体-C#-C#（小游戏）-GameMediaEngineForMiniGames](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gamemediaengineforminigames-csharp-minigame-0000002358963772.md):GameMediaEngineForMiniGames
 - [开发与测试-游戏开发-游戏API参考-游戏多媒体-C#-C#（Native）-Model-语音消息-AudioMsgFileInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gamemme-audiomsgfileinfo-csharp-native-0000002358963760.md):AudioMsgFileInfo
@@ -595,7 +594,6 @@ update_time: 2026-12-28T20:01:08.872167624Z
 - [开发与测试-游戏开发-游戏指南-HarmonyOS APP游戏专区-游戏性能分析与提升-二进制优化服务-准备工作-hdc工具配置](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-binary-optimization-tool-config-0000002343110256.md):hdc工具配置
 - [开发与测试-游戏开发-游戏指南-HarmonyOS APP游戏专区](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-center-0000002287181133.md):HarmonyOS APP游戏专区
 - [开发与测试-游戏开发-游戏指南-附录-鸿蒙游戏生态发展报告](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-center-ecology-report-0000002591802068.md):鸿蒙游戏生态发展报告
-- [开发与测试-游戏开发-游戏指南-鸿蒙游戏服务介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-center-introduction-0000002320553253.md):鸿蒙游戏服务介绍
 - [开发与测试-游戏开发-游戏指南-HarmonyOS APP游戏专区-游戏的系统适配-Cocos Creator引擎游戏的系统适配-游戏适配-游戏代码适配](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-creator-code-0000002349749837.md):游戏代码适配
 - [开发与测试-游戏开发-游戏指南-HarmonyOS APP游戏专区-游戏的系统适配-Cocos Creator引擎游戏的系统适配-（可选）提升性能](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-creator-improve-0000002348493172.md):（可选）提升性能
 - [开发与测试-游戏开发-游戏指南-HarmonyOS APP游戏专区-游戏的系统适配-Cocos Creator引擎游戏的系统适配-使用Cocos Creator概述](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-creator-introduction-0000002290792033.md):使用Cocos Creator概述
@@ -824,12 +822,6 @@ update_time: 2026-12-28T20:01:08.872167624Z
 - [开发与测试-游戏开发-游戏指南-HarmonyOS APP游戏专区-游戏性能分析与提升-花瓣游戏加速器（PGA）](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-pga-0000002252405176.md):花瓣游戏加速器（PGA）
 - [开发与测试-游戏开发-游戏指南-HarmonyOS APP游戏专区-游戏性能分析与提升-花瓣游戏数据驱动（PGD）](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-pgd-0000002516029213.md):花瓣游戏数据驱动（PGD）
 - [开发与测试-游戏开发-游戏指南-HarmonyOS APP游戏专区-游戏性能分析与提升-花瓣游戏管线（PGP）](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-pgp-0000002677521432.md):花瓣游戏管线（PGP）
-- [开发与测试-游戏开发-游戏指南-激励与扶持政策介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-policy-0000002382196629.md):激励与扶持政策介绍
-- [开发与测试-游戏开发-游戏指南-激励与扶持政策介绍-鲸鸿动能激励政策（广告激励）](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-policy-ads-0000002430513337.md):鲸鸿动能激励政策（广告激励）
-- [开发与测试-游戏开发-游戏指南-激励与扶持政策介绍-2026鸿蒙应用开发者激励计划（现金激励）](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-policy-cash-0000002397073642.md):2026鸿蒙应用开发者激励计划（现金激励）
-- [开发与测试-游戏开发-游戏指南-激励与扶持政策介绍-激励与扶持政策概述](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-policy-introduction-0000002405351708.md):激励与扶持政策概述
-- [开发与测试-游戏开发-游戏指南-激励与扶持政策介绍-全场景接入与创新能力（资源激励）](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-policy-resources-0000002430393413.md):全场景接入与创新能力（资源激励）
-- [开发与测试-游戏开发-游戏指南-激励与扶持政策介绍-激励与扶持政策咨询](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-policy-support-0000002482666080.md):激励与扶持政策咨询
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-0000002252405184.md):小游戏（快游戏）专区
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏服务接入指导-接入流程](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-access-process-0000002755508060.md):接入流程
 - [开发与测试-游戏开发-游戏指南-小游戏（快游戏）专区-开发快游戏-快游戏服务接入指导-登录（必选）-防沉迷](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-anti-indulgence-0000002318054660.md):防沉迷

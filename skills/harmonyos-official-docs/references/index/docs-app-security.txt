@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-28T20:00:01.571647621Z
+update_time: 2026-12-30T20:00:01.385201299Z
 
 # Docs
 - [最佳实践-应用安全-应用安全-ArkWeb组件安全开发](https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-arkweb-component-security.md):ArkWeb组件安全开发

@@ -1,7 +1,7 @@
 {
-  "snapshot_date": "2026-12-29",
+  "snapshot_date": "2026-12-30",
   "staleness_days": 30,
-  "total_docs": 20687,
+  "total_docs": 20682,
   "collections": 25,
   "source": "https://developer.huawei.com/config/llms.txt",
   "mcp_endpoint": "https://connect-api.cloud.huawei.com/api/developerknowledge/mcp",
@@ -10,32 +10,32 @@
     {
       "collection": "docs-advanced-features",
       "docs": 42,
-      "source_update": "2026-12-28"
+      "source_update": "2026-12-30"
     },
     {
       "collection": "docs-app-quality",
       "docs": 276,
-      "source_update": "2026-12-29"
+      "source_update": "2026-12-30"
     },
     {
       "collection": "docs-app-security",
       "docs": 4,
-      "source_update": "2026-12-28"
+      "source_update": "2026-12-30"
     },
     {
       "collection": "docs-architecture",
       "docs": 74,
-      "source_update": "2026-12-28"
+      "source_update": "2026-12-30"
     },
     {
       "collection": "docs-atomic-service",
-      "docs": 569,
-      "source_update": "2026-12-28"
+      "docs": 572,
+      "source_update": "2026-12-30"
     },
     {
       "collection": "docs-capabilities",
       "docs": 4180,
-      "source_update": "2026-12-28"
+      "source_update": "2026-12-30"
     },
     {
       "collection": "docs-celia",
@@ -55,7 +55,7 @@
     {
       "collection": "docs-distribution",
       "docs": 355,
-      "source_update": "2026-12-28"
+      "source_update": "2026-12-30"
     },
     {
       "collection": "docs-engineering-tools",
@@ -69,8 +69,8 @@
     },
     {
       "collection": "docs-games",
-      "docs": 1316,
-      "source_update": "2026-12-28"
+      "docs": 1308,
+      "source_update": "2026-12-30"
     },
     {
       "collection": "docs-getting-started",
@@ -80,12 +80,12 @@
     {
       "collection": "docs-industry-solutions",
       "docs": 61,
-      "source_update": "2026-12-29"
+      "source_update": "2026-12-30"
     },
     {
       "collection": "docs-multi-device",
       "docs": 63,
-      "source_update": "2026-12-27"
+      "source_update": "2026-12-29"
     },
     {
       "collection": "docs-operations",
@@ -95,17 +95,17 @@
     {
       "collection": "docs-references",
       "docs": 4863,
-      "source_update": "2026-12-28"
+      "source_update": "2026-12-30"
     },
     {
       "collection": "docs-release-notes",
       "docs": 1332,
-      "source_update": "2026-12-27"
+      "source_update": "2026-12-30"
     },
     {
       "collection": "docs-scenario",
       "docs": 35,
-      "source_update": "2026-12-29"
+      "source_update": "2026-12-30"
     },
     {
       "collection": "docs-submission",
@@ -120,7 +120,7 @@
     {
       "collection": "docs-tools-faq",
       "docs": 637,
-      "source_update": "2026-12-28"
+      "source_update": "2026-12-30"
     },
     {
       "collection": "docs-ui-dev",
@@ -130,7 +130,7 @@
     {
       "collection": "docs-ux-design",
       "docs": 167,
-      "source_update": "2026-12-27"
+      "source_update": "2026-12-30"
     }
   ]
 }

@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-28T20:00:04.756399557Z
+update_time: 2026-12-30T20:00:04.414463189Z
 
 # Docs
 - [开发与测试-元服务开发-元服务指南-ArkTS开发元服务-元服务开发指导-经营履约能力开发-账号-开发准备-配置Client ID](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/account-atomic-client-id.md):配置Client ID
@@ -465,7 +465,7 @@ update_time: 2026-12-28T20:00:04.756399557Z
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Plugin-ASCF引擎没有自动升级到最新版本](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-plugin-not-upgraded.md):ASCF引擎没有自动升级到最新版本
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Plugin-在DevEco Studio中找不到创建ASCF元服务项目模板](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-plugin-template-not-found.md):在DevEco Studio中找不到创建ASCF元服务项目模板
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Plugin-不支持ASCF的语法检查和提示](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-plugin-unsupported-syntax.md):不支持ASCF的语法检查和提示
-- [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-下载安装快应用加载器](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-quickapp-loader-manual-installation.md):下载安装快应用加载器
+- [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-手动下载安装快应用加载器](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-quickapp-loader-manual-installation.md):手动下载安装快应用加载器
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-异步引用主包或本包组件，无法显示](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-referenced-asynchronously-displayed.md):异步引用主包或本包组件，无法显示
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF运行时-ASCF元服务冷启动慢](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-runtime-cold-start-trace.md):ASCF元服务冷启动慢
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF运行时-模拟器运行问题处理](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-runtime-emulator.md):模拟器运行问题处理
@@ -477,16 +477,19 @@ update_time: 2026-12-28T20:00:04.756399557Z
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF运行时-自定义组件未定义properties属性，传参为空](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-runtime-properties-not-defined.md):自定义组件未定义properties属性，传参为空
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF运行时-文件写入类API接口调用失败](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-runtime-sandbox-no-space.md):文件写入类API接口调用失败
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF运行时-点击跳转分包页面无响应](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-runtime-subpackage-load-error.md):点击跳转分包页面无响应
+- [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-如何基于元服务源码生成AI可用的skills分包](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-ascf-skills-generate.md):如何基于元服务源码生成AI可用的skills分包
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-报错ERROR: build-profile.json5 file not found](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-build-profile-not-found.md):报错ERROR: build-profile.json5 file not found
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-报错ERROR: XXX contains error, please check it.](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-contains-error.md):报错ERROR: XXX contains error, please check it.
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-devtool工具手动安装](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-devtool-manual-installation.md):devtool工具手动安装
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-报错ERROR: unknown option '--serve'](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-error-unknown-option-serve.md):报错ERROR: unknown option '--serve'
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-报错：Failed to execute 'createElement' on 'Document'](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-failed-execute-createelement.md):报错：Failed to execute 'createElement' on 'Document'
+- [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-元服务在HarmonyOS 4及以下设备上运行异常或功能不可用](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-hmos-ascf-adapter-hm4.md):元服务在HarmonyOS 4及以下设备上运行异常或功能不可用
+- [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-元服务工程引入ASCF AI后构建报错：00301010、00604006、byteCodeHar not supported、Failed to resolve OhmUrl](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-hmos-migrate-ohmurl.md):元服务工程引入ASCF AI后构建报错：00301010、00604006、byteCodeHar not supported、Failed to resolve OhmUrl
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-报错error: Failed to install the HAP or HSP because the dependent module does not exist.](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-install-hsp-faild.md):报错error: Failed to install the HAP or HSP because the dependent module does not exist.
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-转换小程序源码时报错Output path is error](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-output-path-error.md):转换小程序源码时报错Output path is error
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-路径不可用报错](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-path-received-undefined.md):路径不可用报错
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-报错TypeError: Cannot read properties of undefined (reading 'hxml')](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-properties-undefined.md):报错TypeError: Cannot read properties of undefined (reading 'hxml')
-- [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-require的用法，出现功能失效的情况。](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-require-invalid.md):require的用法，出现功能失效的情况。
+- [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-require的用法，出现功能失效的情况](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-require-invalid.md):require的用法，出现功能失效的情况
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-其他问题-uni-App转换ASCF常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-uniapp-ascf.md):uni-App转换ASCF常见问题
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF Toolkit-uniapp调试生成sourcemap的问题](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-uniapp-sourcemap-generation.md):uniapp调试生成sourcemap的问题
 - [开发与测试-元服务开发-元服务指南-ASCF框架开发元服务-常见问题-ASCF运行时-video组件全屏播放时出现被页面内容遮挡的情况](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-video-fullscreen-issue.md):video组件全屏播放时出现被页面内容遮挡的情况

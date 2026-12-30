@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-27T20:01:07.824779617Z
+update_time: 2026-12-29T20:01:08.928567039Z
 
 # Docs
 - [最佳实践-多设备开发-多设备体验进阶-手机](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-cell-phone.md):手机
@@ -13,8 +13,8 @@ update_time: 2026-12-27T20:01:07.824779617Z
 - [最佳实践-多设备开发-多设备体验进阶-智慧屏-智慧屏应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-matetv-guide.md):智慧屏应用开发
 - [最佳实践-多设备开发-多设备体验进阶-手机-三折叠应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-matext-guide.md):三折叠应用开发
 - [最佳实践-多设备开发-一次开发，多端部署-多设备功能开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device.md):多设备功能开发
-- [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-界面元素自适应变化](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive.md):界面元素自适应变化
-- [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-界面元素自适应变化-自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout.md):自适应布局
+- [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-界面元素适应性变化](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive.md):界面元素适应性变化
+- [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-界面元素适应性变化-适应性布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout.md):适应性布局
 - [最佳实践-多设备开发-一次开发，多端部署-AI辅助多设备应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-ai-adaptation.md):AI辅助多设备应用开发
 - [最佳实践-多设备开发-一次开发，多端部署-多设备功能开发-相机硬件差异](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-camera.md):相机硬件差异
 - [最佳实践-多设备开发-一次开发，多端部署-多设备界面开发-界面布局响应式变化-组件布局场景](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-component-layout.md):组件布局场景
