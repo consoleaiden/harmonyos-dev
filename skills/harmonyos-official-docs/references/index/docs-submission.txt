@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-31T20:01:44.880387516Z
+update_time: 2027-01-01T20:01:45.092016923Z
 
 # Docs
 - [上架分发与运营-上架-审核政策-审核政策总览](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50000.md):审核政策总览

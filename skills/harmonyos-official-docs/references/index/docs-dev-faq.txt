@@ -1,5 +1,5 @@
 # HarmonyOS Developer Documentation
-update_time: 2026-12-29T20:00:53.355308082Z
+update_time: 2027-01-01T20:00:53.881353830Z
 
 # Docs
 - [问题处理与运维-开发与测试问题-应用框架开发-程序框架-程序框架（Ability）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq.md):常见问题
@@ -353,6 +353,7 @@ update_time: 2026-12-29T20:00:53.355308082Z
 - [问题处理与运维-开发与测试问题-元服务开发-常见问题-元服务隐私模式防截屏未生效排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/atomic-faq-0008.md):元服务隐私模式防截屏未生效排查
 - [问题处理与运维-开发与测试问题-元服务开发-常见问题-HarmonyOS元服务Charles抓包调试配置](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/atomic-faq-0009.md):HarmonyOS元服务Charles抓包调试配置
 - [问题处理与运维-开发与测试问题-元服务开发-常见问题-元服务启动入口](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/atomic-faq-0010.md):元服务启动入口
+- [问题处理与运维-开发与测试问题-元服务开发-故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/atomic-troubleshooting.md):故障排查
 - [问题处理与运维-开发与测试问题-媒体开发-音频和视频-音频（Audio）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq.md):常见问题
 - [问题处理与运维-开发与测试问题-媒体开发-音频和视频-音频（Audio）-常见问题-音频播放与通话场景投播及路由常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0001.md):音频播放与通话场景投播及路由常见问题
 - [问题处理与运维-开发与测试问题-媒体开发-音频和视频-音频（Audio）-常见问题-音视频后台播放会话及长时任务问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0002.md):音视频后台播放会话及长时任务问题排查
@@ -563,7 +564,7 @@ update_time: 2026-12-29T20:00:53.355308082Z
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-截屏操作耗时较长，多次截屏操作后出现无响应的现象](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-stability-25.md):截屏操作耗时较长，多次截屏操作后出现无响应的现象
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-应用在6.0版本系统上启动时发生闪退，5.0版本启动正常](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-stability-26.md):应用在6.0版本系统上启动时发生闪退，5.0版本启动正常
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-应用启动时一直闪退，无法打开](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-stability-28.md):应用启动时一直闪退，无法打开
-- [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-使用手机验证码登录帐号后，应用闪退](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-stability-29.md):使用手机验证码登录帐号后，应用闪退
+- [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-使用手机验证码登录账号后，应用闪退](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-stability-29.md):使用手机验证码登录账号后，应用闪退
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-应用在弹窗消失后页面暗屏，点击侧滑无响应](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-stability-30.md):应用在弹窗消失后页面暗屏，点击侧滑无响应
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-点击拍照按钮后，页面上所有按钮点击无效](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-stability-31.md):点击拍照按钮后，页面上所有按钮点击无效
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-应用使用过程中自动退出](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-stability-32.md):应用使用过程中自动退出
@@ -781,7 +782,6 @@ update_time: 2026-12-29T20:00:53.355308082Z
 - [问题处理与运维-开发与测试问题-AI功能开发-计算平台-智能体框架（Agent Framework）-如何查看智能体AgentID](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-agent-framework-5.md):如何查看智能体AgentID
 - [问题处理与运维-开发与测试问题-AI功能开发-计算平台-智能体框架（Agent Framework）-小艺开放平台云插件调用云函数报错“域名只支持HTTPS和WSS协议，且须为公网地址”如何解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-agent-framework-6.md):小艺开放平台云插件调用云函数报错“域名只支持HTTPS和WSS协议，且须为公网地址”如何解决
 - [问题处理与运维-开发与测试问题-AI功能开发-计算平台-智能体框架（Agent Framework）-智能体如何在真机上显示markdown格式文档](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-agent-framework-7.md):智能体如何在真机上显示markdown格式文档
-- [问题处理与运维-开发与测试问题-AI功能开发-计算平台-智能体框架（Agent Framework）-智能体如何在真机上显示markdown格式文档](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-agent-framework-8.md):智能体如何在真机上显示markdown格式文档
 - [问题处理与运维-开发与测试问题-AI功能开发-计算平台-智能体框架（Agent Framework）](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-agent-framework-kit.md):智能体框架（Agent Framework）
 - [问题处理与运维-开发与测试问题-应用框架开发-一次开发多端部署](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-app-framework-multi-device.md):一次开发多端部署
 - [问题处理与运维-开发与测试问题-应用框架开发-一次开发多端部署-三折叠设备未适配，页面出现错乱、重叠、拉伸、截断等异常情况](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-app-framework-multi-device-1.md):三折叠设备未适配，页面出现错乱、重叠、拉伸、截断等异常情况
@@ -3018,15 +3018,12 @@ update_time: 2026-12-29T20:00:53.355308082Z
 - [问题处理与运维-开发与测试问题-应用框架开发-输入法框架-输入法开发（IME）-常见问题-实现小艺输入法的输入效果](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-kit-faq-0001.md):实现小艺输入法的输入效果
 - [问题处理与运维-开发与测试问题-应用框架开发-输入法框架-输入法开发（IME）-常见问题-如何实现悬浮键盘的拖动效果](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-kit-faq-0002.md):如何实现悬浮键盘的拖动效果
 - [问题处理与运维-开发与测试问题-元服务开发-产品-常见服务通知接入问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access.md):常见服务通知接入问题
-- [问题处理与运维-开发与测试问题-元服务开发-产品-常见服务通知接入问题-一次性订阅消息的订阅面板上，为什么不展示“总是保持以上选择”？](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access-1.md):一次性订阅消息的订阅面板上，为什么不展示“总是保持以上选择”？
-- [问题处理与运维-开发与测试问题-元服务开发-产品-常见服务通知接入问题-长期订阅消息从什么版本开始支持？](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access-2.md):长期订阅消息从什么版本开始支持？
 - [问题处理与运维-开发与测试问题-元服务开发-产品-常见服务通知接入问题-开发者如何获取用户的模板订阅状态？](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access-3.md):开发者如何获取用户的模板订阅状态？
 - [问题处理与运维-开发与测试问题-元服务开发-产品-常见服务通知接入问题-我的元服务不属于“公共服务”，可以使用长期订阅消息吗？](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access-4.md):我的元服务不属于“公共服务”，可以使用长期订阅消息吗？
 - [问题处理与运维-开发与测试问题-元服务开发-产品-常见服务通知接入问题-一次性订阅消息、长期订阅消息是否可以在营销类场景使用？](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access-5.md):一次性订阅消息、长期订阅消息是否可以在营销类场景使用？
 - [问题处理与运维-开发与测试问题-元服务开发-产品-常见服务通知接入问题-发起订阅消息时，如何处理标题相同的模板？](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access-7.md):发起订阅消息时，如何处理标题相同的模板？
 - [问题处理与运维-开发与测试问题-元服务开发-产品-常见服务通知接入问题-元服务场景下如何通过Push Kit推送消息](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access-8.md):元服务场景下如何通过Push Kit推送消息
-- [问题处理与运维-开发与测试问题-元服务开发-产品-常见服务通知接入问题-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access-faq.md):常见问题
-- [问题处理与运维-开发与测试问题-元服务开发-产品-常见服务通知接入问题-常见问题-元服务Push Kit消息推送问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access-faq-0001.md):元服务Push Kit消息推送问题排查
+- [问题处理与运维-开发与测试问题-元服务开发-常见问题-元服务Push Kit消息推送问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access-faq-0001.md):元服务Push Kit消息推送问题排查
 - [问题处理与运维-开发与测试问题-系统开发-基础功能-多模输入（Input）](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-input.md):多模输入（Input）
 - [问题处理与运维-开发与测试问题-系统开发-基础功能-多模输入（Input）-大写字母键无效](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-input-1.md):大写字母键无效
 - [问题处理与运维-开发与测试问题-系统开发-基础功能-多模输入（Input）-如何设置鼠标指针样式和光标大小](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-input-3.md):如何设置鼠标指针样式和光标大小
@@ -3106,7 +3103,7 @@ update_time: 2026-12-29T20:00:53.355308082Z
 - [问题处理与运维-开发与测试问题-应用框架开发-本地数据和文件-本地数据库管理-关于数据库存储的位置，以及存储的区别](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-local-database-management-5.md):关于数据库存储的位置，以及存储的区别
 - [问题处理与运维-开发与测试问题-应用框架开发-本地数据和文件-本地数据库管理-preferences实现数据跨进程读取](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-local-database-management-50.md):preferences实现数据跨进程读取
 - [问题处理与运维-开发与测试问题-应用框架开发-本地数据和文件-本地数据库管理-非持久化存储导致数据丢失问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-local-database-management-52.md):非持久化存储导致数据丢失问题
-- [问题处理与运维-开发与测试问题-应用框架开发-本地数据和文件-本地数据库管理-PersistentStorage、Preferences、键值型数据库、关系型数据库的区别及适用场景](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-local-database-management-53.md):PersistentStorage、Preferences、键值型数据库、关系型数据库的区别及适用场景
+- [问题处理与运维-开发与测试问题-应用框架开发-本地数据和文件-本地数据库管理-数据持久化存储方案的区别及适用场景](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-local-database-management-53.md):数据持久化存储方案的区别及适用场景
 - [问题处理与运维-开发与测试问题-应用框架开发-本地数据和文件-本地数据库管理-如何解决传入错误的上下文对象而导致获取首选项实例失败的问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-local-database-management-54.md):如何解决传入错误的上下文对象而导致获取首选项实例失败的问题
 - [问题处理与运维-开发与测试问题-应用框架开发-本地数据和文件-本地数据库管理-如何解决Preferences存储时报错的问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-local-database-management-55.md):如何解决Preferences存储时报错的问题
 - [问题处理与运维-开发与测试问题-应用框架开发-本地数据和文件-本地数据库管理-如何导出并查看数据库文件](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-local-database-management-56.md):如何导出并查看数据库文件
@@ -4261,19 +4258,17 @@ update_time: 2026-12-29T20:00:53.355308082Z
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-内存泄漏-ion(KERNEL_MEMORY)问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0016.md):内存泄漏-ion(KERNEL_MEMORY)问题排查
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-OOM内存溢出多场景问题排查与解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0017.md):OOM内存溢出多场景问题排查与解决
 - [问题处理与运维-开发与测试问题-应用质量-技术质量-稳定性-故障排查-应用多场景异常信号闪退问题排查与解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0018.md):应用多场景异常信号闪退问题排查与解决
-- [问题处理与运维-开发与测试问题-元服务开发-技术-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq.md):常见问题
-- [问题处理与运维-开发与测试问题-元服务开发-技术-常见问题-元服务如何将PixelMap数据保存到系统相册中](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0001.md):元服务如何将PixelMap数据保存到系统相册中
-- [问题处理与运维-开发与测试问题-元服务开发-技术-常见问题-应用与元服务拉起跳转及运行模式常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0002.md):应用与元服务拉起跳转及运行模式常见问题
-- [问题处理与运维-开发与测试问题-元服务开发-技术-常见问题-ASCF元服务IAP Kit接入常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0003.md):ASCF元服务IAP Kit接入常见问题
-- [问题处理与运维-开发与测试问题-元服务开发-技术-常见问题-元服务沙箱文件查看与模拟器支持常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0004.md):元服务沙箱文件查看与模拟器支持常见问题
-- [问题处理与运维-开发与测试问题-元服务开发-技术-常见问题-元服务胶囊位置尺寸获取与覆盖问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0005.md):元服务胶囊位置尺寸获取与覆盖问题排查
-- [问题处理与运维-开发与测试问题-元服务开发-技术-常见问题-元服务web-view与H5交互适配问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0006.md):元服务web-view与H5交互适配问题排查
-- [问题处理与运维-开发与测试问题-元服务开发-技术-常见问题-元服务ArkTS与H5交互跳转常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0008.md):元服务ArkTS与H5交互跳转常见问题
-- [问题处理与运维-开发与测试问题-元服务开发-技术-常见问题-元服务卡片数据刷新问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0009.md):元服务卡片数据刷新问题排查
-- [问题处理与运维-开发与测试问题-元服务开发-技术-故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-troubleshooting.md):故障排查
-- [问题处理与运维-开发与测试问题-元服务开发-技术-故障排查-元服务加载H5页面白屏如何解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-troubleshooting-0001.md):元服务加载H5页面白屏如何解决
-- [问题处理与运维-开发与测试问题-元服务开发-技术-故障排查-服务卡片加载图片不显示](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-troubleshooting-0003.md):服务卡片加载图片不显示
-- [问题处理与运维-开发与测试问题-元服务开发-技术-故障排查-uniapp框架适配ASCF元服务后，服务直达卡片无法跳转至指定页面](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-troubleshooting-0004.md):uniapp框架适配ASCF元服务后，服务直达卡片无法跳转至指定页面
+- [问题处理与运维-开发与测试问题-元服务开发-常见问题-元服务如何将PixelMap数据保存到系统相册中](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0001.md):元服务如何将PixelMap数据保存到系统相册中
+- [问题处理与运维-开发与测试问题-元服务开发-常见问题-应用与元服务拉起跳转及运行模式常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0002.md):应用与元服务拉起跳转及运行模式常见问题
+- [问题处理与运维-开发与测试问题-元服务开发-常见问题-ASCF元服务IAP Kit接入常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0003.md):ASCF元服务IAP Kit接入常见问题
+- [问题处理与运维-开发与测试问题-元服务开发-常见问题-元服务沙箱文件查看与模拟器支持常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0004.md):元服务沙箱文件查看与模拟器支持常见问题
+- [问题处理与运维-开发与测试问题-元服务开发-常见问题-元服务胶囊位置尺寸获取与覆盖问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0005.md):元服务胶囊位置尺寸获取与覆盖问题排查
+- [问题处理与运维-开发与测试问题-元服务开发-常见问题-元服务web-view与H5交互适配问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0006.md):元服务web-view与H5交互适配问题排查
+- [问题处理与运维-开发与测试问题-元服务开发-常见问题-元服务ArkTS与H5交互跳转常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0008.md):元服务ArkTS与H5交互跳转常见问题
+- [问题处理与运维-开发与测试问题-元服务开发-常见问题-元服务卡片数据刷新问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0009.md):元服务卡片数据刷新问题排查
+- [问题处理与运维-开发与测试问题-元服务开发-故障排查-元服务加载H5页面白屏如何解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-troubleshooting-0001.md):元服务加载H5页面白屏如何解决
+- [问题处理与运维-开发与测试问题-元服务开发-故障排查-服务卡片加载图片不显示](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-troubleshooting-0003.md):服务卡片加载图片不显示
+- [问题处理与运维-开发与测试问题-元服务开发-故障排查-uniapp框架适配ASCF元服务后，服务直达卡片无法跳转至指定页面](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-troubleshooting-0004.md):uniapp框架适配ASCF元服务后，服务直达卡片无法跳转至指定页面
 - [问题处理与运维-开发与测试问题-系统开发-网络-蜂窝通信（Telephony）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/telephony-kit-faq.md):常见问题
 - [问题处理与运维-开发与测试问题-系统开发-网络-蜂窝通信（Telephony）-常见问题-蜂窝通信服务API编译告警问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/telephony-kit-faq-0001.md):蜂窝通信服务API编译告警问题排查
 - [问题处理与运维-开发与测试问题-系统开发-安全-用户身份认证（User Authentication）-常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/user-authentication-kit-faq.md):常见问题
